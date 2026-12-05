@@ -1,0 +1,89 @@
+id: REF-020
+identity:
+  site: "Gabrun (perspective mockup of the REF-019 design)"
+  site_confidence: VERIFIED (same copy as REF-019)
+  url: null
+  category: fintech-payments
+  source_type: design-concept
+  files: {original: "descarga.png", tiles_dir: "research/tiles/REF-020", overview: "research/overviews/REF-020_overview.jpg", crops: ["research/crops/REF-020/REF-020_hero_rotation.png", "research/crops/REF-020/REF-020_mid_section.png"]}
+  viewport: {width_css: 604, confidence: WEAK (page frame at 0.655x of REF-019's 922; not a viewport)}
+  page_height_px: 2048
+aesthetic:
+  primary: [atmospheric-sky, glass-3d]
+  secondary: [clean-light-saas]
+  mode: light
+  one_line: "The Gabrun long design as a slightly rotated paper-on-white mockup, cut before its closing band; a thumbnail test of what survives downscale."
+hero:
+  composition: centered-stack-atmospheric
+  alignment: center
+  dominant_focal_point: "Blue hero slab at the top of the strip; centre card stack below"
+  eye_path: ["Blue hero panel with white headline", "Raised blue Freelancers card (value jump survives the downscale)", "Black Get Started button"]
+  headline: {text: "Make Your Business Payment Fast and Secure, with Gabrun", lines: 2, cap_height_px: 21, font_size_est_px: 30, line_height_est: 1.25, max_width_px: 427, confidence: "STRONG (derived from REF-019 x0.655)"}
+  subheadline: {text: "none", font_size_est_px: 0, max_width_px: 0}
+  ctas: [{label: "Get Started", role: primary, style: "black pill inside email field", height_px: 33, radius: "full"}]
+  nav: {style: other:logo-plus-menu-pill, height_px: 33, items: 1, cta_in_nav: "Menu pill", logo: "blue disc + Gabrun"}
+  fold: "Image ends at y2048 inside the Collect All Payments section (about 81 percent of the design); no CTA band or footer."
+typography:
+  display: {classification: geometric-sans, character: "same as REF-019, softened by resampling", weight_est: "500-600", tracking: normal, case: "Title Case"}
+  body: {classification: geometric-sans, size_est_px: 8, line_height_est: 1.36, color: "unreadable at this scale"}
+  accents: ["blue phrase per H2 (still readable)"]
+  scale_observed_px: [30, 26, 24, 14, 8]
+  candidate_fonts: []
+  confidence: "STRONG relative to REF-019; UNKNOWN family"
+color:
+  background: ["#ffffff canvas", "#d8dcde grey artboard canvas", "#fdfdff page", "hero blue as REF-019"]
+  text: ["#121212 headings"]
+  accents: ["blue #2464d6 range"]
+  gradients: ["hero light-to-deep blue as REF-019"]
+  distribution: "Blue is a single slab at the top of the strip; the rest is white and grey, so at thumbnail size the page reads white with one blue band."
+  confidence: VERIFIED (sampled)
+layout:
+  container_px: 604
+  content_width_px: 540
+  grid: "as REF-019, centred"
+  gutter_px: 10
+  section_padding_px: [33, 62]
+  density_profile: "as REF-019"
+  rhythm: "as REF-019, compressed by 0.655"
+sections:
+  - {order: 1, y: [45, 470], type: hero, summary: "Hero panel with headline, email pill, card stacks", composition: "centred stack", why_here: "as REF-019"}
+  - {order: 2, y: [490, 600], type: logo-wall, summary: "Trusted By More Than +10,000 Users; chip marquee", composition: "centred", why_here: "as REF-019"}
+  - {order: 3, y: [630, 960], type: use-cases, summary: "Audience tab chips and raised Freelancers card", composition: "card trio", why_here: "as REF-019"}
+  - {order: 4, y: [1000, 1400], type: product-showcase, summary: "Rewards H2 and invoice card", composition: "centred", why_here: "as REF-019"}
+  - {order: 5, y: [1450, 1700], type: feature-card-grid, summary: "Security diagram with avatar chips", composition: "diagram", why_here: "as REF-019"}
+  - {order: 6, y: [1750, 2048], type: feature-alternating, summary: "Collect All Payments Within Minutes, cut mid-section", composition: "split", why_here: "as REF-019"}
+visual_assets:
+  - {type: device-mockup, where: "whole image", purpose: "Presentation wrapper: white void, rotation about 0.8 degrees, no chrome", essential: false, creation_hypothesis: "Mockup template applying a 2D rotation to the exported artboard", implementation_candidates: ["not part of a site"], confidence: STRONG}
+surfaces: {radii_px: [10, 15], shadows: "as REF-019, softened", borders: "as REF-019", glass: "as REF-019", textures: "resampling blur from rotation"}
+motion:
+  observed: false
+  inferred: []
+capture_artifacts: ["artboard rotated about 0.8 degrees (edge x259 to x231 over 2020 px, width constant 671 px)", "content downsampled to 0.655x: body copy and chips unreadable", "cut at y2048 mid-section"]
+copy:
+  headline_formula: "as REF-019"
+  voice: "as REF-019"
+  cta_language: ["Get Started", "Learn More"]
+  proof_devices: ["+10,000 users claim", "logo row"]
+  narrative_arc: "as REF-019 up to section 6"
+signature_moves:
+  - "The raised blue centre card still reads at 0.655x"
+expensive_because:
+  - "inherits REF-019; the mockup itself adds only the clean white void"
+removable_without_harm:
+  - "the mockup wrapper"
+essential_to_identity:
+  - "blue slab, raised centre card, black headings (what survives downscale)"
+weaknesses:
+  - "Resampling blur makes this unusable for copy, spacing or contrast measurement"
+  - "Omits the final CTA band and footer"
+reusable_principles:
+  - "Thumbnail test: identity must survive at 0.65x; keep large value jumps (blue slab, selected card) as the carriers"
+reference_specific:
+  - "Gabrun layout"
+implementation_complexity: high
+observation_ids: [OBS-020-001, OBS-020-002, OBS-020-003, OBS-020-004, OBS-020-005, OBS-020-006, OBS-020-007, OBS-020-008, OBS-020-009, OBS-020-010, OBS-020-011, OBS-020-012]
+limitations:
+  - "Design concept; presentation mockup only"
+  - "CROSS-LINK: REF-019 is the full-resolution source of the same design; REF-030 is the hero at 1.173x. Use REF-019 for all measurements."
+  - "What this variant adds: presentation skin (white void, slight rotation) and a thumbnail-survival test; it removes the CTA band and footer."
+  - "NOT CHECKED: whether the mock is perspective or only rotation beyond edge coordinates (rotation only measured)"

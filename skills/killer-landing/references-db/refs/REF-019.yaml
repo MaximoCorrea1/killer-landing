@@ -1,0 +1,115 @@
+id: REF-019
+identity:
+  site: "Gabrun (concept)"
+  site_confidence: VERIFIED (wordmark and headline read)
+  url: null
+  category: fintech-payments
+  source_type: design-concept
+  files: {original: "original-fc34f65b45cf1163f5a416cc6fbdcbc5.webp", tiles_dir: "research/tiles/REF-019", overview: "research/overviews/REF-019_overview.jpg", crops: ["research/crops/REF-019/REF-019_hero_cards.png", "research/crops/REF-019/REF-019_hero_top.png", "research/crops/REF-019/REF-019_logo_wall.png", "research/crops/REF-019/REF-019_card_stack.png", "research/crops/REF-019/REF-019_secure_diagram.png", "research/crops/REF-019/REF-019_cta_footer.png"]}
+  viewport: {width_css: 922, confidence: WEAK (page frame of a Dribbble-style artboard, not a browser viewport; 1440-frame values are x1.562)}
+  page_height_px: 3771
+aesthetic:
+  primary: [atmospheric-sky, glass-3d]
+  secondary: [clean-light-saas]
+  mode: light
+  one_line: "A saturated blue hero with white frosted-glass UI cards that melt into the blue at the crop edge, then an almost white page of floating glass tiles; one hue, one surface recipe."
+hero:
+  composition: centered-stack-atmospheric
+  alignment: center
+  dominant_focal_point: "Three stacks of white glass cards at the bottom of the blue panel, centre card tallest; the white headline above is the first read but low in contrast"
+  eye_path: ["White 2-line headline with inline logo disc (x186-838, y220-315)", "Email glass pill with black Get Started button (y354-405)", "Centre white card with $3,050.00 (x385-638, y452+)"]
+  headline: {text: "Make Your Business Payment Fast and Secure, with [logo] Gabrun", lines: 2, cap_height_px: 32, font_size_est_px: 46, line_height_est: 1.25, max_width_px: 652, confidence: "VERIFIED cap/width at artboard scale; font size STRONG; ~71 px at 1440 (WEAK)"}
+  subheadline: {text: "none; the email pill follows the headline directly", font_size_est_px: 0, max_width_px: 0}
+  ctas: [{label: "Get Started (inside email pill)", role: primary, style: "black glossy pill with cursor-in-ring icon inside a frosted white-glass email field", height_px: 51, radius: "full"}, {label: "Menu", role: secondary, style: "black pill with grid icon, top right", height_px: 35, radius: "full"}]
+  nav: {style: other:logo-plus-menu-pill, height_px: 50, items: 1, cta_in_nav: "Menu pill only", logo: "blue disc glyph + ghost-white wordmark Gabrun (low contrast)"}
+  fold: "Hero panel ends at y692 (625 tall, ~976 @1440); the lower card stacks are cropped by the panel edge and fade into the blue, so the fold cuts through the product."
+typography:
+  display: {classification: geometric-sans, character: "wide, round bowls, medium weight, near-uniform strokes; 'a' double-storey", weight_est: "500-600", tracking: normal, case: "Title Case headlines"}
+  body: {classification: geometric-sans, size_est_px: 12, line_height_est: 1.36, color: "#84868a (approx., antialiased small text; 3.6:1 on #fefdff)"}
+  accents: ["one phrase per H2 in blue #2464d6 (Easy to Use, Rewarding, Always, Minutes, +10,000)", "eyebrow chips with icon + label above each H2", "inline logo disc inside hero headline"]
+  scale_observed_px: [46, 40, 37, 22, 14, 12, 8, 6]
+  candidate_fonts: []
+  confidence: "STRONG for sizes (artboard px); UNKNOWN for the family; no candidate named because stroke detail is soft in the webp"
+color:
+  background: ["#fefdff page", "#d8dce0 canvas", "hero gradient #d3e7f9 top, #7ab7f2 mid, #4179db bottom", "CTA band #b1d6f7 top, #62a8ef mid, #3795f0 bottom"]
+  text: ["#121212 headings", "#84868a body", "#ffffff on hero", "#a9abad sub-labels"]
+  accents: ["#2464d6 (H218 S83 V84) accent phrases and selected card", "#1f5fd5 on +10,000", "green and red micro status chips only"]
+  gradients: ["hero: vertical light-to-deep #d3e7f9 to #4179db with diagonal beams from top centre", "selected card: top-left #a3cbf0 to bottom-right #2f6fdc", "CTA band: top light to bottom deeper blue"]
+  distribution: "Blue-hue pixels are 19% of the page frame and 56% of the hero panel; everything between is near-white with blue limited to one phrase per H2, icons and the selected card."
+  confidence: VERIFIED (sampled, JPEG/webp +-3)
+layout:
+  container_px: 922
+  content_width_px: 830
+  grid: "centred single axis; one split section (left text, right card) at y2657-3080; cards are centred stacks"
+  gutter_px: 16
+  section_padding_px: [51, 94]
+  density_profile: "Dense at the hero card cluster and card stack; airy around H2 blocks; even rhythm without a big pause."
+  rhythm: "Repeated opener (eyebrow chip, H2 with one blue phrase, grey 2-line body) then one large glass visual; seven blocks of roughly equal weight."
+sections:
+  - {order: 1, y: [67, 692], type: hero, summary: "Blue panel with nav, eyebrow chip, headline, email pill, three cropped card stacks", composition: "centred stack over atmosphere", why_here: "Peak of colour and promise"}
+  - {order: 2, y: [752, 874], type: logo-wall, summary: "Trusted By More Than +10,000 Users, clipped chip marquee of third-party marks", composition: "centred heading over pill row", why_here: "Instant credibility after the hero (placeholder)"}
+  - {order: 3, y: [952, 1468], type: use-cases, summary: "Get The Most Powerful and Easy to Use Payment Software; tab chips; 3-card stack with raised Freelancers card", composition: "centred H2 then overlapping card trio", why_here: "Audience self-selection"}
+  - {order: 4, y: [1536, 2066], type: product-showcase, summary: "Rewards That are Endlessly Rewarding; large invoice glass card with Pay Invoice bar", composition: "centred H2 then one wide card", why_here: "Show the core action"}
+  - {order: 5, y: [2160, 2574], type: feature-card-grid, summary: "Keep Your Money Secure Always; balance card with four avatar chips on orthogonal lines", composition: "diagram around centre card", why_here: "Security claim as a picture"}
+  - {order: 6, y: [2657, 3080], type: feature-alternating, summary: "Collect All Payments Within Minutes; left text, right payment card + success toast; 4 benefit chips", composition: "split text-left, card-right", why_here: "Only left-aligned relief section"}
+  - {order: 7, y: [3131, 3434], type: final-cta, summary: "Blue band repeating hero DNA: Start Accepting Payments in Just 4 Minutes + email pill", composition: "centred stack in blue band", why_here: "Close with the hero's action"}
+  - {order: 8, y: [3450, 3719], type: footer, summary: "Blurb + big logo, Home and Company columns, social buttons, framed copyright pill", composition: "4 columns", why_here: "Navigation and legal plate"}
+visual_assets:
+  - {type: glass-3d, where: "all UI cards, chips and pills", purpose: "Product stand-in and visual language", essential: true, creation_hypothesis: "Figma-built frosted components with gradient fills, double strokes and layered shadows", implementation_candidates: ["CSS backdrop-filter + 1px inner/outer borders + layered box-shadow", "SVG gradient strokes"], confidence: STRONG}
+  - {type: gradient-mesh, where: "hero panel and CTA band", purpose: "Atmosphere and peak colour", essential: true, creation_hypothesis: "Linear gradient plus soft diagonal light beams (white at low opacity)", implementation_candidates: ["CSS linear-gradient + conic/linear overlay masks", "pre-rendered PNG for rays"], confidence: STRONG}
+  - {type: avatars, where: "section 5 diagram, hero profile card", purpose: "Humanise the diagram", essential: false, creation_hypothesis: "3D avatar renders from an icon pack", implementation_candidates: ["static PNG/WebP"], confidence: STRONG}
+  - {type: logo-wall, where: "section 2", purpose: "Borrowed trust", essential: false, creation_hypothesis: "Third-party brand marks as placeholders", implementation_candidates: ["SVG marquee"], confidence: STRONG}
+  - {type: grid-paper-texture, where: "hero and section backgrounds", purpose: "Tech texture at under 10 percent contrast", essential: false, creation_hypothesis: "Hairline CSS grid", implementation_candidates: ["CSS background-image repeating-linear-gradient"], confidence: STRONG}
+surfaces: {radii_px: [14, 16, 22, 999], shadows: "long soft blue-grey shadows below white tiles (about 0 20 40 low alpha), none on text", borders: "double stroke on cards: inner light stroke plus outer pale stroke; chips share the recipe", glass: "frosted white tiles over blue; lower hero cards become translucent downward", textures: "faint grid lines and light beams in hero and CTA band"}
+motion:
+  observed: false
+  inferred:
+    - {pattern: "horizontal logo marquee", evidence: "pill row clipped at both page edges (PayPal, C...)", confidence: WEAK}
+    - {pattern: "tab or carousel state on the audience cards", evidence: "segmented chip row plus raised centre card with clipped neighbours", confidence: WEAK}
+capture_artifacts: ["Dribbble-style canvas and frame around the page; no browser chrome", "lower hero cards cropped by the panel edge (design crop, not lazy load)", "page cut by the artboard bottom with no second viewport"]
+copy:
+  headline_formula: "Make Your [noun] [adjective pair] with [Brand]"
+  voice: "generic fintech promise; template residue"
+  cta_language: ["Get Started", "Learn More", "Pay Invoice", "Menu"]
+  proof_devices: ["+10,000 users claim", "borrowed brand logo row", "24K+ User Around The World chips"]
+  narrative_arc: "Promise > trust > who it is for > rewards > security > speed > close"
+signature_moves:
+  - "White glass cards that dissolve into the blue at the hero crop edge"
+  - "Raised blue centre card overlapping pale clipped neighbours"
+  - "One blue phrase per H2 and one eyebrow chip per section"
+  - "Brand glyph set inline inside the hero headline"
+expensive_because:
+  - "One hue and one surface recipe applied everywhere"
+  - "Even spacing, soft long shadows, generous radii"
+  - "Peak colour in the hero then a calm white page"
+removable_without_harm:
+  - "grid hairlines and ghost tilted cards in the hero"
+  - "circuit connector lines in the rewards section"
+  - "eyebrow chips on at least two sections"
+  - "the second instance of the PayPal payment card"
+essential_to_identity:
+  - "blue hero to white release"
+  - "dissolving card stack at the hero edge"
+  - "single-hue, single-surface discipline"
+weaknesses:
+  - "Headline is white on #b4d7f5 to #9fccf4: 1.5 to 1.7:1, below the 3:1 large-text floor"
+  - "Hero headline is only 1.18x the H2 size, so hierarchy is flat"
+  - "Body grey about 3.6:1 and about 19 px @1440; sub-labels 2.3:1"
+  - "Invented numbers, borrowed logos, leftover copy (Runway, 'a a passion', 'Your purpose Plan') prove nothing"
+  - "No pricing, FAQ, testimonial or real product screen despite a $99 plan card"
+reusable_principles:
+  - "Crop the hero product at the panel edge and let the lower cards fade into the field"
+  - "Spend saturation on the hero panel only and release to near-white below"
+  - "Show selection as elevation: a raised centre card over clipped neighbours"
+  - "Repeat one opener template (chip, H2 with one accent phrase, grey body) for rhythm"
+reference_specific:
+  - "inline Gabrun logo glyph in the headline"
+  - "payment-card vocabulary (PayPal card, balance, invoice)"
+implementation_complexity: high
+observation_ids: [OBS-019-001, OBS-019-002, OBS-019-003, OBS-019-004, OBS-019-005, OBS-019-006, OBS-019-007, OBS-019-008, OBS-019-009, OBS-019-010, OBS-019-011, OBS-019-012, OBS-019-013, OBS-019-014, OBS-019-015, OBS-019-016, OBS-019-017, OBS-019-018, OBS-019-019, OBS-019-020, OBS-019-021, OBS-019-022, OBS-019-023, OBS-019-024, OBS-019-025, OBS-019-026, OBS-019-027, OBS-019-028, OBS-019-029, OBS-019-030]
+limitations:
+  - "Design concept: no responsive proof, no hover or focus states, no second viewport, no real data"
+  - "Sizes are artboard px; 1440 values (x1.562) are WEAK"
+  - "Font family UNKNOWN; motion inferred only"
+  - "CROSS-LINK: same design as REF-020 (perspective mockup, content cut before the CTA band) and REF-030 (hero only at 1.173x resolution). This record is the in-depth analysis; REF-020 adds a thumbnail test, REF-030 adds micro-label legibility."
+  - "NOT CHECKED: tile image of the footer at native zoom beyond the 1x crop"

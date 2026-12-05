@@ -1,0 +1,144 @@
+id: REF-011
+identity:
+  site: "Appdeck"
+  site_confidence: STRONG   # logo, nav, footer and hero legible; inventory confirmed
+  url: null                 # 'getappdeck.com' appears (tiny) inside the hero dashboard mock; not a page URL
+  category: "ai-saas"       # agentic ops/analytics layer for indie apps; also dev-tool
+  source_type: live-capture
+  files:
+    original: "full-page-screenshot (10).jpeg"
+    tiles_dir: "research/tiles/REF-011"
+    overview: "research/overviews/REF-011_overview.jpg"
+    crops:
+      - research/crops/REF-011/REF-011_nav-hero-head_y0-760.jpg
+      - research/crops/REF-011/REF-011_hero-dashboard_y760-1800.jpg
+      - research/crops/REF-011/REF-011_stepper_y2260-2950.jpg
+      - research/crops/REF-011/REF-011_module-showcase_y6500-7720.jpg
+      - research/crops/REF-011/REF-011_brain-orbit_y11780-12420.jpg
+      - research/crops/REF-011/REF-011_brain-bento_y13630-14500.jpg
+      - research/crops/REF-011/REF-011_dark-card-smalls_y14500-15420.jpg
+      - research/crops/REF-011/REF-011_pricing_y15540-16520.jpg
+      - research/crops/REF-011/REF-011_faq_y16640-17960.jpg
+      - research/crops/REF-011/REF-011_final-cta-footer_y18050-19185.jpg
+  viewport: {width_css: 1920, confidence: STRONG}
+  page_height_px: 19185     # VERIFIED; ~8,900 px (46%) of it is empty in the capture (see capture_artifacts)
+aesthetic:
+  primary: [clean-light-saas, minimal-typographic]
+  secondary: [apple-product-marketing, painterly-illustrative]
+  mode: light
+  one_line: "A near-monochrome white page with two-tone black/slate headlines and black pills, where the only richness is a pixel-mosaic landscape used as a bezel around white product UI."
+hero:
+  composition: "input-cta-hero"
+  alignment: center
+  dominant_focal_point: "96 px two-tone headline 'Your apps, / run by agents.' (black over slate grey)"
+  eye_path: ["Headline line 1 black (y299-366)", "Input pill + black 'Connect my app' button (y624-689)", "Perspective dashboard in mosaic frame (y784+)"]
+  headline: {text: "Your apps, run by agents.", lines: 2, cap_height_px: 68, font_size_est_px: 96, line_height_est: 0.96, max_width_px: 578, confidence: "STRONG (cap VERIFIED, size derived)"}
+  subheadline: {text: "AI made building apps possible for anyone. Running them is still a challenge. Appdeck is an agentic brain that knows your app inside out and grows it to your next revenue goal.", font_size_est_px: 20, max_width_px: 603}
+  ctas:
+    - {label: "Connect my app ->", role: primary, style: "black pill inside a white search-style input pill (placeholder 'Your app's name')", height_px: 48, radius: "full pill"}
+  nav: {style: "floating-pill", height_px: 88, items: 5, cta_in_nav: "black pill 'Connect my app ->' + text 'Sign in'", logo: "32 px glossy black rounded-square mark + 'Appdeck', left x432"}
+  fold: "y1080 cuts the dashboard at ~28% of its height; headline, sub, input and micro-line all sit above the fold, with the product art below."
+typography:
+  display: {classification: "grotesque", character: "tight tracking, medium-heavy weight; two-tone: line 1 near-black, line 2 slate grey (#7a838a); period-terminated", weight_est: "500-600", tracking: tight, case: "Sentence case"}
+  body: {classification: "grotesque", size_est_px: 17, line_height_est: 1.5, color: "#303437 hero sub; #444-#555 section copy; #828483 fine print"}
+  accents: ["two-tone H2 pattern repeated on every section heading", "mono label 'appdeck mcp' inside a terminal card", "pill chips with green status text"]
+  scale_observed_px: [96, 60, 56, 50, 38, 30, 24, 20, 17, 15, 12, 10]
+  candidate_fonts: []       # UNKNOWN
+  confidence: "STRONG for classification, UNKNOWN for family"
+color:
+  background: ["#ffffff page", "#f2f2f4 cards/stepper panel/pricing cards", "#1c2127 night-photo card", "#bcc2ce final CTA field (flat)"]
+  text: ["#000000/#111 headlines", "#7a838a slate secondary headline", "#303437 body", "#828483 fine print", "#ffffff on final CTA with dark glow"]
+  accents: ["#1a9360-ish green (score gauge, '2 months free', checks)", "mosaic landscape blues/greens/oranges (frames only)", "purple brain 3D emoji + glow"]
+  gradients:
+    - "hero frame mosaic: #2c98e8 sky top -> olive/yellow/red field bottom (blurred pixel-mosaic photo)"
+    - "brain glow: radial lilac behind white 164 px circle"
+  distribution: "Colour appears only in mosaic frames (hero dashboard, module showcase), green status chips and purple brain. Everything else is white/grey/black; CTAs are black, not branded."
+  confidence: "VERIFIED (sampled, JPEG +-3)"
+layout:
+  container_px: 1180        # content 370-1550; nav 1060 (432-1492); pricing/FAQ 1120 (400-1520); hero frame 1165 (377-1542)
+  content_width_px: 1180
+  grid: "centred headings; 2-col stepper; 3-col bento with 2/3 + 1/3 and 1/3 x3 rows; 3-col pricing; FAQ 4/8 split"
+  gutter_px: 16
+  section_padding_px: [130, 165]
+  density_profile: "Dense: brain bento (y13640-15404, 9 cards) and FAQ (18 rows). Airy: hero, stepper, module showcase. Empty: three tall blank spans in the capture (2926-6520, 7740-11792, 12378-13640)."
+  rhythm: "In the capture: compact top (0-2926) -> blank 3594 -> module section -> blank 4052 -> brain -> blank 1262 -> bento -> pricing -> FAQ -> grey CTA. Design intent: alternating long pinned scroll stages (stepper, module tabs, brain fill) and short static sections."
+sections:
+  - {order: 1, y: [0, 1800], type: "hero", summary: "Nav, 2-tone headline, sub, name-input CTA, perspective dashboard in mosaic bezel, integrations strip", composition: "centred stack over tilted product", why_here: "Input-first conversion plus proof of dashboard"}
+  - {order: 2, y: [1716, 1763], type: "logo-wall", summary: "'Plugs into the tools you already use' + 9 grey logos (edge faded)", composition: "centred label + marquee", why_here: "Integration trust"}
+  - {order: 3, y: [1935, 2926], type: "how-it-works-steps", summary: "'Add your app in minutes. / Watch it grow for months.' 4-step vertical stepper + 744x640 grey demo panel (1/4)", composition: "left stepper / right demo panel", why_here: "Reduce effort fear"}
+  - {order: 4, y: [2926, 6520], type: "other:blank-pinned-track", summary: "No content in capture (3,594 px)", composition: "n/a", why_here: "Likely scroll-driven stepper track (STRONG)"}
+  - {order: 5, y: [6525, 7668], type: "product-showcase", summary: "'Every module your app needs.' + tabbed module showcase in a mosaic frame, first tab (Support) shown", composition: "centred heading + 1236x781 framed tabbed card", why_here: "Core product: 8 agent modules"}
+  - {order: 6, y: [7740, 11792], type: "other:blank-pinned-track", summary: "No content in capture (4,052 px)", composition: "n/a", why_here: "Likely module-tab scroll track (STRONG)"}
+  - {order: 7, y: [11790, 12378], type: "interactive-demo", summary: "'Nine modules. One brain.' arc of 9 emoji tiles feeding a 3D brain; chip '0 of 9 modules connected'", composition: "centred orbit diagram", why_here: "Concept metaphor"}
+  - {order: 8, y: [12378, 13640], type: "other:blank-pinned-track", summary: "No content in capture (1,262 px)", composition: "n/a", why_here: "Likely brain-fill scroll animation (STRONG)"}
+  - {order: 9, y: [13640, 15404], type: "feature-bento", summary: "Brain bento: score, ask-it, goal path, night-photo 'works while you sleep', MCP terminal, approvals, brief, 'every app you run'", composition: "3-col bento 1180 wide with mixed spans", why_here: "Cash-out of 'brain' idea via concrete cards"}
+  - {order: 10, y: [15560, 16500], type: "pricing", summary: "'Every module on every plan. / Pick the size that fits.' Solo $48 / Studio $150 / Scale $450", composition: "3 cards 363 wide, middle white w/ black border", why_here: "One-axis pricing (size), all modules in all"}
+  - {order: 11, y: [16652, 17960], type: "faq", summary: "'Questions? / Answered.' + 17 hairline accordion rows + 'Ask anything else...' AI input", composition: "4/8 split", why_here: "Objection handling at length"}
+  - {order: 12, y: [18105, 19185], type: "final-cta", summary: "White curtain ends with rounded corners and shadow; flat grey-blue field with glowing white 'Bring the whole fleet aboard.' + white pill CTA + 1-line footer", composition: "centred stack on reveal footer", why_here: "Closing CTA"}
+visual_assets:
+  - {type: "photography", where: "hero dashboard frame, module showcase frame (pixel-mosaic landscape bezel), night photo card", purpose: "Rich frame that sets a white UI off; softens a data-heavy product", essential: true, creation_hypothesis: "Blurred landscape photo run through a mosaic/halftone grid filter, used as a rounded bezel with the UI inset", implementation_candidates: ["pre-processed WebP with dot-grid overlay", "CSS mask grid over photo"], confidence: "STRONG for look; UNKNOWN for process"}
+  - {type: "product-ui-html", where: "hero dashboard, stepper panel, module cards, score gauge, goal timeline, pricing", purpose: "Real numbers and states ($5,377, 95/100, $10K MRR path)", essential: true, creation_hypothesis: "HTML/CSS components reproduced with real data", implementation_candidates: ["HTML components with sample data"], confidence: "STRONG"}
+  - {type: "icon-set-3d", where: "module tiles (lifebuoy, shop, ship, ladybug, potion, clipboard, people, laptop) and brain", purpose: "Module identities", essential: true, creation_hypothesis: "Apple-emoji-style 3D glyphs on rounded white glass tiles", implementation_candidates: ["emoji or 3D PNG set"], confidence: "STRONG"}
+  - {type: "device-mockup", where: "module 1 iPhone chat", purpose: "Show in-app support", essential: false, creation_hypothesis: "HTML phone frame", implementation_candidates: ["CSS phone + chat bubbles"], confidence: "STRONG"}
+surfaces:
+  radii_px: [12, 22, 34, 40, 48]   # inner UI cards ~12-16; bento ~22-24; stepper panel ~34; showcase frame ~40; curtain bottom ~48; buttons full pills
+  shadows: "Large soft shadows under hero dashboard (blur ~80, offset ~40), curtain, and black pills; most cards flat"
+  borders: "Hairlines in FAQ (1px) and inside cards; Studio pricing card 2px black"
+  glass: "Translucent UI inside the mosaic frame; pill tabs on white"
+  textures: "Dot-grid mosaic over the landscape photo"
+motion:
+  observed: false
+  inferred:
+    - {pattern: "Scroll-pinned sticky sections with scroll-linked state (stepper 1/4, module tabs, '0 of 9 modules connected')", evidence: "Three blank spans totalling 8,908 px; sections show only their first state; counters at initial values", confidence: "STRONG"}
+    - {pattern: "Perspective tilt and blur on the hero dashboard tied to scroll", evidence: "Perspective-skewed frame with blur gradient and a visible horizontal seam at y~1080", confidence: "WEAK"}
+    - {pattern: "Footer reveal (fixed field under a content curtain)", evidence: "Rounded-bottom white curtain with heavy shadow above a flat grey field", confidence: "STRONG"}
+    - {pattern: "Auto-play typing/terminal/list animations", evidence: "Empty chat input, empty '>' terminal, empty brief list and an empty 'Every app you run.' card", confidence: "STRONG"}
+capture_artifacts:
+  - "Blank spans 2926-6520, 7740-11792, 12378-13640 (8,908 px = 46% of page): scroll-track for pinned sections; the capture shows no content"
+  - "Four bento cards render in empty/initial state (animations unfired)"
+  - "Horizontal seam at y~1080 in the hero dashboard (tile stitch with blur transform)"
+  - "Final CTA field is flat #bcc2ce with a glowing white headline: likely a background image/video that did not load (contrast of sub 2:1)"
+  - "Module showcase shows only 1 of 8 tabs"
+copy:
+  headline_formula: "Two sentences, the second in slate: 'Add your app in minutes. / Watch it grow for months.' Pattern: action line + outcome line; 'Questions? / Answered.'"
+  voice: "Confident, spare, founder-direct; benefit statements as card titles ('Works while you sleep.', 'Nothing big ships without you.')"
+  cta_language: ["Connect my app ->", "Add app", "Approve / Decline", "Ask anything else about Appdeck..."]
+  proof_devices: ["Real dashboard numbers inside UI", "Named integrations (Supabase, Superwall, GitHub, Vercel, Resend, OpenAI, Gemini)", "'7 days free, no card' trust row", "Agent approval flow shown (Decline/Approve) as a safety proof"]
+  narrative_arc: "Promise (agents run your app) -> add it in minutes -> 8 modules (each its own agent) -> one brain -> what the brain does (bento) -> price by size -> FAQ -> join."
+signature_moves:
+  - "Two-tone (black + slate) headline on every section"
+  - "Pixel-mosaic landscape as a bezel around white UI"
+  - "Name-your-app input as the primary hero CTA, with a faux cursor/tooltip"
+  - "Pinned-scroll narrative (stepper, modules, brain) as the page's spine"
+  - "Content-curtain footer reveal"
+expensive_because:
+  - "Monochrome discipline: white, grey, black only; the mosaic frames are the single luxury"
+  - "Perspective-tilted blurred dashboard feels spatial and dimensional"
+  - "Real, specific UI data in every panel"
+  - "Consistent heading type system and black pill buttons with soft shadows"
+removable_without_harm:
+  - "Second near-identical black CTA pills inside module cards"
+  - "Integration logos strip (also repeated in FAQ)"
+  - "The 17-row FAQ can be cut by half"
+weaknesses:
+  - "Capture shows ~46% empty: if pinned tracks are heavy/slow for the reader the page may feel endless; key promises (modules, brain) are hidden behind scroll-jacking"
+  - "Final CTA contrast is very weak in the capture (white on #bcc2ce, subhead 2:1) and footer text 1.7:1"
+  - "Bento has four near-empty cards in capture, grey-on-grey with little hierarchy"
+  - "Hero UI type 9-12 px; blur on the dashboard lower half makes the product hard to read"
+  - "Black pills everywhere: no brand colour, so the page leans on the mosaic for identity"
+reusable_principles:
+  - "Use a two-tone headline (near-black + one mid-grey) to give every section a claim and a payoff without colour"
+  - "Make the hero CTA a task input, not a button"
+  - "Frame product UI in a textured image bezel so white UI keeps its edge on a white page"
+  - "Show agent safety in the UI (approve/decline) instead of a separate security claim"
+  - "Provide a static fallback for every pinned scroll stage"
+reference_specific:
+  - "Pixel-mosaic landscape bezel and emoji module tiles"
+  - "Agent/brain metaphor and name-your-app flow"
+implementation_complexity: very-high
+observation_ids: [OBS-011-001, OBS-011-002, OBS-011-003, OBS-011-004, OBS-011-005, OBS-011-006, OBS-011-007, OBS-011-008, OBS-011-009, OBS-011-010, OBS-011-011, OBS-011-012, OBS-011-013, OBS-011-014, OBS-011-015, OBS-011-016, OBS-011-017, OBS-011-018, OBS-011-019, OBS-011-020, OBS-011-021, OBS-011-022, OBS-011-023, OBS-011-024, OBS-011-025, OBS-011-026, OBS-011-027, OBS-011-028, OBS-011-029, OBS-011-030, OBS-011-031, OBS-011-032, OBS-011-033, OBS-011-034, OBS-011-035, OBS-011-036, OBS-011-037]
+limitations:
+  - "Pinned-scroll sections (8,908 px) are blank in the capture: 7 of 8 module tabs, stepper steps 2-4, brain animation end-state NOT inspected"
+  - "Still image: motion inferred only; fonts UNKNOWN"
+  - "Final CTA real background not visible"
+  - "Radii estimated (+-4 px)"

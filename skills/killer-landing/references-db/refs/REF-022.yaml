@@ -1,0 +1,98 @@
+id: REF-022
+identity:
+  site: "WorkOS (Atlas)"
+  site_confidence: VERIFIED (logo and eyebrow read)
+  url: null
+  category: dev-tool
+  source_type: live-capture
+  files: {original: "Captura.PNG", tiles_dir: null, overview: null, crops: ["research/crops/REF-022/REF-022_hero_text_ctas.png", "research/crops/REF-022/REF-022_pill_border_grid.png", "research/crops/REF-022/REF-022_atlas_tile.png", "research/crops/REF-022/REF-022_wireframe_tiles_badges.png"]}
+  viewport: {width_css: 1853, confidence: STRONG (DPR 1; includes a 1 px window border)}
+  page_height_px: 990
+aesthetic:
+  primary: [clean-light-saas, apple-product-marketing]
+  secondary: [minimal-typographic]
+  mode: light
+  one_line: "Near-black tight headline on a warm-white wash that cools to periwinkle, over a grid of frosted app-icon tiles that act out a security state."
+hero:
+  composition: centered-stack-over-product
+  alignment: center
+  dominant_focal_point: "2-line black headline (565 px wide), then the Atlas tile in the icon grid"
+  eye_path: ["Headline Vibe-code anything. Secure everything.", "Black Request early access pill", "Navy Atlas tile inside the green-outlined grid"]
+  headline: {text: "Vibe-code anything. Secure everything.", lines: 2, cap_height_px: 46, font_size_est_px: 66, line_height_est: 0.95, max_width_px: 565, confidence: "VERIFIED cap; font STRONG; fluid: scales with viewport"}
+  subheadline: {text: "Build internal software with AI. Atlas secures every app with SSO, role-based access and audit logs.", font_size_est_px: 22, max_width_px: 507}
+  ctas: [{label: "Request early access", role: primary, style: "black pill 175x44", height_px: 44, radius: "full"}, {label: "Watch the keynote", role: secondary, style: "light grey pill 179x44 with play icon", height_px: 44, radius: "full"}, {label: "Sign in", role: secondary, style: "outlined pill ~86x36 in nav", height_px: 36, radius: "full"}]
+  nav: {style: transparent-over-hero, height_px: 84, items: 5, cta_in_nav: "outlined Sign in", logo: "WorkOS glyph + wordmark 126x24"}
+  fold: "Viewport 990 cuts the icon grid after row 3 (grid y625-990, 37 percent of the viewport) so the product visibly continues."
+typography:
+  display: {classification: neo-grotesque, character: "bold, very tight tracking, near-solid word spacing", weight_est: "650-700", tracking: tight, case: "sentence case"}
+  body: {classification: neo-grotesque, size_est_px: 22, line_height_est: 1.32, color: "#727272 (4.3:1 on #f0f1f2)"}
+  accents: ["grey eyebrow WorkOS Atlas 18 px", "green check pill Private network only"]
+  scale_observed_px: [66, 22, 18, 16, 15]
+  candidate_fonts: []
+  confidence: "STRONG sizes (DPR 1); UNKNOWN family"
+color:
+  background: ["#fcfcfc top", "#f6f5f4 y200", "#eff0f2 y400", "#e6eaf2 y560", "#dce1f1 y700", "#cad5ef y985"]
+  text: ["#010101 headline", "#727272 sub", "#666 eyebrow"]
+  accents: ["green check pill fill #c1efce, green outline around grid", "navy gradient Atlas tile #c7c1c4 top to #3e5183 bottom"]
+  gradients: ["page: warm-neutral white to periwinkle top to bottom", "Atlas tile: light taupe to navy"]
+  distribution: "Chroma arrives only with the state change (green perimeter, navy tile); CTAs are neutral; 0.4 percent of pixels are blue-hue."
+  confidence: VERIFIED (sampled)
+layout:
+  container_px: 1200
+  content_width_px: 565
+  grid: "1200 container; icon grid 1136 wide, 10 columns, hairline cell dividers, 2x2 centre tile"
+  gutter_px: 113
+  section_padding_px: [29, 93]
+  density_profile: "Airy copy block, dense product grid"
+  rhythm: "eyebrow-headline 29, headline-sub 24, sub-CTA 33, CTA-visual 93"
+sections:
+  - {order: 1, y: [0, 990], type: hero, summary: "Nav, eyebrow, headline, sub, two pills, security-state icon grid", composition: "centred stack over product", why_here: "Capture is one viewport"}
+visual_assets:
+  - {type: icon-set-3d, where: "icon grid tiles", purpose: "App-launcher metaphor for Atlas internal apps", essential: true, creation_hypothesis: "emoji-style glyphs on frosted squares, plus keyline wireframe tiles with small round brand badges", implementation_candidates: ["HTML grid of CSS-frosted tiles", "Lottie or CSS keyframes for swap states"], confidence: STRONG}
+  - {type: product-ui-html, where: "Atlas tile and Private network only pill", purpose: "Narrate the secured state", essential: true, creation_hypothesis: "live HTML animated state", implementation_candidates: ["CSS transitions on border and fill"], confidence: WEAK}
+surfaces: {radii_px: [16, 22, 999], shadows: "soft tile shadows, frosted highlight on top edge", borders: "hairline cell grid; green outline on secured state", glass: "frosted tiles on a pale wash", textures: "none"}
+motion:
+  observed: false
+  inferred:
+    - {pattern: "icons swap and the Atlas tile activates; security outline appears", evidence: "different icon set, ghost-to-navy tile and green perimeter versus REF-002 of the same page", confidence: STRONG}
+    - {pattern: "viewport-scaled headline type", evidence: "headline width 565 vs 584 (0.967 = 1853/1920) while container and button widths are identical", confidence: STRONG}
+capture_artifacts: ["1 px window border at x0", "viewport capture not full page", "animation frame differs from REF-002 (state, icons, empty cells)"]
+copy:
+  headline_formula: "Verb phrase. Verb phrase. (parallel imperatives)"
+  voice: "terse, confident, developer-adjacent"
+  cta_language: ["Request early access", "Watch the keynote", "Sign in"]
+  proof_devices: ["Private network only status pill"]
+  narrative_arc: "Claim > what it does > access request"
+signature_moves:
+  - "Icon grid that visibly changes state to prove the headline"
+  - "Tight near-black headline at 18.9:1"
+  - "Colour spent on one green moment only"
+expensive_because:
+  - "restraint: neutral CTAs, no decoration, one accent event"
+  - "tight tracking and leading at large size"
+  - "wash that cools toward the product"
+removable_without_harm:
+  - "eyebrow WorkOS Atlas if the nav carries the brand"
+  - "grid hairlines"
+essential_to_identity:
+  - "grid-as-OS metaphor with state change"
+  - "headline setting"
+weaknesses:
+  - "Emoji tiles read as placeholder for real product screens"
+  - "Sub copy mid-grey 4.3:1; secondary pill similar weight to primary at a glance"
+  - "Hero state is a single frame, the story needs motion that is not verifiable"
+reusable_principles:
+  - "Make the headline claim visible as a state change in the hero visual"
+  - "Keep CTAs neutral and spend chroma on one proof event"
+  - "Scale display type with the viewport but fix the UI container width"
+  - "Let the fold cut the product so it reads as continuing"
+reference_specific:
+  - "app-icon grid and Atlas tile"
+  - "WorkOS Private network only state"
+implementation_complexity: high
+observation_ids: [OBS-022-001, OBS-022-002, OBS-022-003, OBS-022-004, OBS-022-005, OBS-022-006, OBS-022-007, OBS-022-008, OBS-022-009, OBS-022-010, OBS-022-011, OBS-022-012, OBS-022-013, OBS-022-014, OBS-022-015, OBS-022-016]
+limitations:
+  - "Not full page; below y990 unseen"
+  - "CROSS-LINK: REF-002 (analyst A1) is the same page at 1920 in a different animation state; differences recorded in OBS-022-010..012"
+  - "Motion inferred from state differences between two captures, never observed"
+  - "No JS library or font identity from a screenshot"

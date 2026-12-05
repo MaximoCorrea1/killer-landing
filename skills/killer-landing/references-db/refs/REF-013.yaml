@@ -1,0 +1,164 @@
+id: REF-013
+identity:
+  site: "Bevel"
+  site_confidence: VERIFIED   # wordmark "Bevel" in nav/footer, "Finerpoint, Inc. 2026" in footer; inventory headline "Your Connected Health Coach" matches
+  url: null
+  category: "health-fitness"
+  source_type: live-capture
+  files:
+    original: "full-page-screenshot (12).jpeg"
+    tiles_dir: "research/tiles/REF-013"
+    overview: "research/overviews/REF-013_overview.jpg"
+    crops:
+      - "research/crops/REF-013/REF-013_nav-hero_y0-1110.jpg"
+      - "research/crops/REF-013/REF-013_works-with-laurels_y1150-1700.jpg"
+      - "research/crops/REF-013/REF-013_story-strip-headline_y1500-2160.jpg"
+      - "research/crops/REF-013/REF-013_metric-cards_y2290-3380.jpg"
+      - "research/crops/REF-013/REF-013_bento-understand_y3380-4800.jpg"
+      - "research/crops/REF-013/REF-013_dark-intelligence_y4940-6300.jpg"
+      - "research/crops/REF-013/REF-013_dark-cards-end_y7560-8440.jpg"
+      - "research/crops/REF-013/REF-013_features-list-phone_y8560-9290.jpg"
+      - "research/crops/REF-013/REF-013_privacy-mosaic_y9590-11260.jpg"
+      - "research/crops/REF-013/REF-013_reviews-flatlay-footer_y11400-13964.jpg"
+  viewport: {width_css: 1920, confidence: STRONG}
+  page_height_px: 13964       # VERIFIED (PIL image size)
+aesthetic:
+  primary: [clean-light-saas, atmospheric-sky]
+  secondary: [iridescent-holographic, apple-product-marketing]
+  mode: mixed                 # white page with an inset sky hero and one 3,469 px charcoal block
+  one_line: "A bright, rounded, pastel health app page: inset cloud-and-rainbow hero, 1440 px pastel cards with huge bold grotesque titles, one charcoal AI chapter, and a real-objects flat-lay to close."
+hero:
+  composition: "centered-stack-over-product"   # headline + badge above phone+watch composite
+  alignment: center
+  dominant_focal_point: "80 px near-black bold headline on soft sky, then the black App Store badge and the tilted phone with watch."
+  eye_path: ["'Your Connected Health Coach' (y114-252)", "black App Store badge (y383-434)", "phone + watch composite with floating cards (y500-1080)"]
+  headline:
+    text: "Your Connected Health Coach"
+    lines: 2
+    cap_height_px: 58
+    font_size_est_px: 80
+    line_height_est: 1.0
+    max_width_px: 588
+    confidence: "STRONG (cap 58 px VERIFIED by PIL, size = cap/0.73, +-8%)"
+  subheadline: {text: "Make sense of your health data, from wearables to bloodwork, and everything in between.", font_size_est_px: 25, max_width_px: 585}
+  ctas:
+    - {label: "Download on the App Store", role: primary, style: "official black badge", height_px: 52, radius: "~8"}
+    - {label: "Download App (nav)", role: primary, style: "black pill in white pill nav", height_px: 37, radius: "full"}
+    - {label: "Download for iOS (QR tile)", role: secondary, style: "black rounded tile with QR code, bottom right of hero", height_px: 80, radius: "~16"}
+  nav: {style: "floating-pill", height_px: 54, items: 3, cta_in_nav: "Download App (black pill)", logo: "black 'b' mark + 'Bevel' wordmark"}
+  fold: "y=1080 falls on the phone's bottom edge, which is already fading into the cream hero base; the QR tile and phone straddle the fold, and the hero card ends at 1100."
+typography:
+  display: {classification: "neo-grotesque", character: "Inter-like bold grotesque, tight tracking, line-height about 1.0", weight_est: "700 (headlines) / 600 (all supporting text)", tracking: tight, case: "title case in hero and final CTA, sentence case elsewhere"}
+  body: {classification: "neo-grotesque", size_est_px: 24, line_height_est: 1.3, color: "#5f6470-ish grey (darkest stroke px #394253, JPEG)"}
+  accents:
+    - "all supporting copy is 24 px at weight ~600 in grey, unusually heavy"
+    - "two-tone dark-section heading: grey 'Go deeper with' over white 'Bevel Intelligence'"
+    - "gradient-green numerals in app UI"
+  scale_observed_px: [80, 64, 60, 40, 25, 24, 22, 18, 17, 13]
+  candidate_fonts:
+    - {name: "Inter (look-alike only, not confirmed)", reason: "letterforms (single-storey 't' cut, 'g', numerals) resemble Inter at semibold/bold; cannot be verified from a still"}
+  confidence: "STRONG for classes, UNKNOWN for families"
+color:
+  background: ["#ffffff page (VERIFIED)", "hero sky #dbeaff to cream #f8f3ed (VERIFIED)", "dark section #18171c (VERIFIED, y4956-8425)", "card fill #e5ecf6 (VERIFIED)", "review card #dce2eb", "privacy card #1b2f2d to corner glow #215244"]
+  text: ["#191a1e headings (VERIFIED)", "grey #5f6470-ish supporting", "#f6f6f7 headings on dark", "#8f8f94 grey lead on dark"]
+  accents: ["black buttons #18181c", "orange stars (~#f77f00)", "pastel blobs: violet #cfc6fa, peach, pink, teal #b5e5e5", "rainbow streak in hero (blue/teal/magenta/yellow)"]
+  gradients:
+    - "hero: sky #dbeaff top to cream #f8f3ed bottom, with horizontal iridescent streak y480-900"
+    - "bento cards: #e5ecf6 base with one radial blob per card (violet/peach/pink/teal) at bottom-centre-right"
+    - "'Understand what you eat': #e6eaf6 to #cfc6fa vertical"
+    - "privacy card: corners glow green #215244 into #1b2f2d"
+  distribution: "White-dominant page with pastel blue-grey cards; each card gets one soft accent blob so colour rotates but stays low saturation. Saturated colour appears only in the hero streak, UGC photography, orange stars and app UI."
+  confidence: VERIFIED (sampled)
+layout:
+  container_px: 1920
+  content_width_px: 1440      # cards x240-1680 across all bento sections; text columns 600-870; footer 240-1680
+  grid: "1440 px card column with 32 px gaps; 3-up card row 459 wide; 2-col inside cards (text left x320, visual right); story strip and review carousel run wider and bleed off edges"
+  gutter_px: 32
+  section_padding_px: [32, 378]   # 32 between stacked cards; 160-190 around the dark chapter; 334-378 before privacy/mosaic/footer
+  density_profile: "Moderate throughout; densest in 'Understand what you eat' (UI collage) and the 4 AI cards' left halves; emptiest: dark card right halves and the 360 px above the footer."
+  rhythm: "White -> pastel cards -> 3,469 px dark block of four identical 620 px cards -> white with accordion/phone -> dark-green card -> photo mosaic -> reviews -> flat-lay. Headline sizes repeat at 64 px so rhythm comes from container colour changes, not type."
+sections:
+  - {order: 1, y: [0, 1100], type: "hero", summary: "Inset 1904x1092 sky card, nav pill, 80 px headline, App Store badge with rating, tilted phone and watch, two floating insight cards, QR download tile.", composition: "centred stack over product composite", why_here: "App-store conversion with product atmosphere."}
+  - {order: 2, y: [1100, 1330], type: "logo-wall", summary: "'Works with' Apple Watch, Oura, Garmin, Amazfit, Google Health in black monochrome.", composition: "centred logo row", why_here: "Compatibility as proof."}
+  - {order: 3, y: [1420, 2150], type: "testimonial-wall", summary: "Apple laurels, 'Join over 2.5 million members on their health journey' and a strip of Instagram-story UGC tiles.", composition: "centred heading + bleeding tile strip", why_here: "Social proof in numbers and real faces."}
+  - {order: 4, y: [2290, 3360], type: "feature-card-grid", summary: "'Start the day with confidence' and three metric cards (Strain, Sleep, Recovery), each with phone mock.", composition: "3-up cards 459 wide, phone cropped at card bottom", why_here: "Core metrics."}
+  - {order: 5, y: [3387, 4076], type: "feature-bento", summary: "'Understand what you eat' 1440x689 card: text left, nutrition UI collage right.", composition: "wide card, text-left", why_here: "Nutrition feature with dense UI."}
+  - {order: 6, y: [4108, 4795], type: "feature-bento", summary: "'Connect your health records': phone left, arcs with 8 floating lab/provider icons, text right.", composition: "wide card, text-right (mirrored)", why_here: "Integrations/records feature."}
+  - {order: 7, y: [4956, 8425], type: "feature-bento", summary: "Dark chapter 'Go deeper with Bevel Intelligence': three coach orbs and four stacked 1440x620 pastel cards (answers, check-ins, sources, plans); right halves empty in capture.", composition: "centred intro + four identical stacked cards", why_here: "AI chapter set apart by colour inversion."}
+  - {order: 8, y: [8425, 9300], type: "feature-tabs", summary: "'And that's not all': accordion of 4 features with arrow buttons, single phone at right.", composition: "left accordion, right device", why_here: "Long-tail features, compact."}
+  - {order: 9, y: [9604, 10254], type: "security-compliance", summary: "'Built for privacy' dark-green card with embossed padlock; HIPAA/SOC 2 badges only in footer.", composition: "centred text on 1440x650 card", why_here: "Health data trust moment."}
+  - {order: 10, y: [10632, 11830], type: "testimonial-wall", summary: "14-tile portrait photo mosaic (8 columns, 151 px wide) around 'Crafted with Care Loved Everywhere', then a carousel of 5-star App Store reviews (Spanish).", composition: "arch mosaic + card carousel", why_here: "Emotional proof then verbal proof."}
+  - {order: 11, y: [12150, 13200], type: "final-cta", summary: "'Ready When You Are' 64 px, sub, App Store badge, flat-lay of 8 real objects with the app on a phone at centre.", composition: "centred heading over full-bleed flat-lay", why_here: "Lifestyle context to close."}
+  - {order: 12, y: [13520, 13964], type: "footer", summary: "Logo/copyright, 4 link columns (Company appears twice), social icons, HIPAA and SOC 2 badges.", composition: "4 columns right, logo left", why_here: "Compliance and navigation."}
+visual_assets:
+  - {type: "sky-clouds", where: "hero card", purpose: "Airy, optimistic mood", essential: true, creation_hypothesis: "Sky photo/render with painted rainbow streak", implementation_candidates: ["WebP background image"], confidence: WEAK}
+  - {type: "device-mockup", where: "hero, metric cards, features list, final CTA", purpose: "Show app", essential: true, creation_hypothesis: "Rendered iPhone/Watch mockups with real UI screens", implementation_candidates: ["PNG/WebP with alpha", "CSS device frame"], confidence: STRONG}
+  - {type: "photography", where: "UGC stories strip, 12-tile mosaic, final flat-lay", purpose: "Human proof and lifestyle context", essential: true, creation_hypothesis: "User photos plus cut-out product photography on white", implementation_candidates: ["img", "cut-out PNG with shadow"], confidence: STRONG}
+  - {type: "3d-render-object", where: "three coach avatars (Commander, Friend, Guardian) in dark section", purpose: "Personify AI", essential: false, creation_hypothesis: "3D renders with blur depth", implementation_candidates: ["PNG", "video loop"], confidence: WEAK}
+  - {type: "gradient-mesh", where: "pastel radial blobs inside four AI cards and the metric cards", purpose: "Distinct accent per card", essential: true, creation_hypothesis: "CSS radial gradients", implementation_candidates: ["CSS radial-gradient"], confidence: STRONG}
+  - {type: "product-ui-screenshot", where: "nutrition collage, records phone, 'Biological Age' phone", purpose: "Feature proof", essential: true, creation_hypothesis: "App screenshots on transparent background", implementation_candidates: ["PNG/WebP"], confidence: STRONG}
+  - {type: "logo-wall", where: "'Works with' row", purpose: "Compatibility proof", essential: true, creation_hypothesis: "Monochrome SVG logos", implementation_candidates: ["SVG"], confidence: STRONG}
+surfaces:
+  radii_px: [30, 28, 24, 20, 8]   # hero ~30, cards ~28, mosaic ~24, story tiles ~20, badge ~8, nav/buttons full
+  shadows: "Cards are flat (no shadow). Soft drop shadows only under the flat-lay objects; a hard dark ellipse under the 'Biological Age' phone (y~9250)."
+  borders: "None on cards; hairlines absent. Hero card inset 8 px from viewport edge, no stroke."
+  glass: "Frosted translucent white nav pill; dark frosted pills for avatar labels."
+  textures: "Soft radial colour blobs, cloud photo texture; no grain."
+motion:
+  observed: false
+  inferred:
+    - {pattern: "lazy or scroll-triggered reveal of AI-card visuals", evidence: "right half of each of the four dark-section cards (about 720x620) is empty while only text is rendered", confidence: STRONG}
+    - {pattern: "horizontal carousels", evidence: "UGC story strip and reviews are cut at both edges, outer story tiles faded by mask", confidence: STRONG}
+    - {pattern: "accordion/tab switcher", evidence: "'And that's not all' list has one expanded active item with spinner ring and three collapsed items", confidence: STRONG}
+    - {pattern: "floating/tilted hero cards animate", evidence: "phone tilted about -5 degrees and two cards rotated", confidence: WEAK}
+capture_artifacts:
+  - "AI chapter: four 1440x620 cards show only left text; right halves empty (STRONG: lazy/reveal not fired)."
+  - "Nav not repeated in later tiles; not visibly sticky."
+  - "Recovery card taller than siblings (3355 vs 3324) is real layout (4-line copy), not a capture issue (STRONG)."
+copy:
+  headline_formula: "Short outcome statements, mostly 2 lines: 'Start the day with confidence', 'Understand what you eat', 'Ready When You Are'; one benefit sentence in 24 px grey beneath."
+  voice: "Friendly, plain, reassuring; health jargon avoided."
+  cta_language: ["Download on the App Store", "Download App", "Download for iOS"]
+  proof_devices: ["4.8 / 64.7k ratings", "2.5 million members", "Apple Watch Spotlight and New and Noteworthy laurels", "UGC stories", "App Store reviews", "HIPAA and SOC 2 badges", "Works with device logos"]
+  narrative_arc: "download promise -> compatibility -> social proof -> core metrics -> nutrition -> records -> AI chapter -> extra features -> privacy -> community proof -> download again"
+signature_moves:
+  - "Inset rounded hero card with cloud sky and iridescent streak"
+  - "Uniform 1440 px pastel cards with one coloured blob each"
+  - "64-80 px bold grotesque headlines with 1.0 line height"
+  - "Single full-bleed charcoal AI chapter between white sections"
+  - "Real-object flat-lay with the app as the central device"
+  - "Phones cropped at card bottoms and overlapping floating info cards"
+expensive_because:
+  - "Generous radii (28-30 px) and calm pastel fills, no borders"
+  - "Large, tight, confident type at 64-80 px"
+  - "Real photography (UGC mosaic, flat-lay) rather than icons"
+  - "Colour inversion of the AI chapter creates a clear moment"
+removable_without_harm:
+  - "QR tile in hero (duplicates both CTAs)"
+  - "Laurel badges row or Works-with row (one is enough above the fold)"
+  - "One of the four AI cards"
+  - "Spanish reviews untranslated"
+weaknesses:
+  - "All supporting copy is 24 px at weight 600 in grey: heavy, hard to scan, and competes with titles."
+  - "In the capture, the four AI cards are half empty (right 50% blank) so the dark section reads as 3,469 px of repeated text blocks."
+  - "Row of three metric cards has ragged bottoms (Recovery 31 px taller)."
+  - "Shadow language inconsistent: flat cards, no shadow hero phone, hard black ellipse under the late phone."
+  - "Footer lists 'Company' twice; reviews appear in Spanish on an English page."
+  - "Many repeated CTAs (nav, hero badge, hero QR, closing badge) but no mid-page CTA."
+reusable_principles:
+  - "Inset the hero as a rounded card with a visible margin so the page frame reads as a product."
+  - "Use one container width (1440) and one radius (28) for all feature cards, and rotate accent colour not layout."
+  - "Invert background for the highest-value chapter to create a pacing break."
+  - "Close with real-world objects around the product to give lifestyle context."
+  - "Pair rating count with the primary CTA directly beneath it."
+reference_specific:
+  - "Coach avatars (Commander, Friend, Guardian)"
+  - "Biological Age score UI"
+  - "Rainbow streak horizon"
+implementation_complexity: high
+observation_ids: ["OBS-013-001 to OBS-013-038"]
+limitations:
+  - "Motion NOT CHECKED. Empty AI-card halves may be lazy-load artifacts (not verified)."
+  - "Fonts UNKNOWN; Inter is only a look-alike candidate."
+  - "Supporting grey estimated from stroke pixels (JPEG), flagged +-6."
+  - "Radii estimated from corner scans (+-4 px)."

@@ -1,0 +1,149 @@
+id: REF-016
+identity:
+  site: "Dockset"                       # wordmark "Dockset" + octopus icon visible in nav and footer
+  site_confidence: VERIFIED
+  url: null
+  category: consumer-app                # macOS utility (Dock layouts + widgets); borders on productivity
+  source_type: live-capture
+  files:
+    original: "full-page-screenshot (15).jpeg"
+    tiles_dir: "research/tiles/REF-016"
+    overview: "research/overviews/REF-016_overview.jpg"
+    crops:
+      - research/crops/REF-016/REF-016_nav_y10-90.jpg
+      - research/crops/REF-016/REF-016_hero-type_y370-830.jpg
+      - research/crops/REF-016/REF-016_hero-floaters_y120-560.jpg
+      - research/crops/REF-016/REF-016_split-cards_y3080-3480.jpg
+      - research/crops/REF-016/REF-016_widget-panel_y3640-4100.jpg
+      - research/crops/REF-016/REF-016_switching_y4200-4500.jpg
+      - research/crops/REF-016/REF-016_feature-cards_y4690-5010.jpg
+      - research/crops/REF-016/REF-016_testimonials-faq_y5500-5920.jpg
+      - research/crops/REF-016/REF-016_final-cta_y6500-6930.jpg
+      - research/crops/REF-016/REF-016_footer_y6920-7072.jpg
+  viewport: {width_css: 1920, confidence: STRONG}
+  page_height_px: 7072                  # VERIFIED (image size)
+aesthetic:
+  primary: [clean-light-saas, minimal-typographic]
+  secondary: [warm-paper-tactile]
+  mode: light
+  one_line: "White page, a serif headline and the product's own tiny UI cards scattered at angles like paper clippings; near-monochrome, with one beige-lilac grain band at the very end."
+hero:
+  composition: centered-stack-floating-objects
+  alignment: center
+  dominant_focal_point: "Two-line serif headline 'Your Dock. Reimagined.' at the geometric centre of the viewport (x=960, y 390-550), ringed by 9 rotated widget and app-icon cards."
+  eye_path:
+    - "Headline (largest, darkest, centred)"
+    - "Black 'Get Dockset' button (the only solid dark block in the viewport)"
+    - "Tilted floating widgets (Finder icon, music card, yellow sticky) read as product proof by peripheral scan"
+  headline: {text: "Your Dock. Reimagined.", lines: 2, cap_height_px: 57, font_size_est_px: 84, line_height_est: 81, max_width_px: 435, confidence: "cap 57 px measured on D and R (VERIFIED); size = cap/0.68 for a serif, STRONG +-10 %"}
+  subheadline: {text: "Save and switch your macOS Dock layouts, or add a separate Dock with widgets.", font_size_est_px: 20, max_width_px: 440}
+  ctas:
+    - {label: "Get Dockset", role: primary, style: "solid near-black #19181d, white label, Apple glyph, 148x47 px", height_px: 47, radius: "~10 px"}
+    - {label: "14-day money-back guarantee", role: secondary, style: "underlined micro-link under a price line", height_px: 14, radius: "n/a"}
+  nav: {style: "full-width-bar, transparent, borderless; no repeat in later tiles (sticky not evidenced)", height_px: 87, items: 3, cta_in_nav: "Get Dockset (grey pill #efefee, 135x40, Apple glyph)", logo: "octopus app icon (blue tile ~30 px) + 'Dockset' semibold"}
+  fold: "At y=1080 the hero is intact (last floater ends y=1033; a 45 px scroll-arrow circle at y 776-821 invites scrolling). Nothing below is visible in the capture."
+typography:
+  display: {classification: "transitional-serif", character: "high-contrast text serif, tight tracking, period-terminated sentences", weight_est: "regular-medium (400-500)", tracking: tight, case: "sentence case"}
+  body: {classification: "neo-grotesque", size_est_px: 16, line_height_est: 24, color: "#4e4e50 hero sub, #3f3f3f darkest feature/FAQ text, secondary ~#6b6b6b"}
+  accents:
+    - "serif H2s paired with semibold grotesque H3 card titles (~20 px)"
+    - "tiny grotesque eyebrow labels ~12-13 px ('For your Custom Dock', 'The little things, taken care of')"
+    - "underlined inline links; blue arrow-links in the two-mode block"
+  scale_observed_px: [84, 40, 34, 30, 20, 18, 16, 13, 12]
+  candidate_fonts:
+    - {name: "Inter-like grotesque (candidate only)", reason: "open apertures and numerals typical of Inter in UI text; not verifiable from a raster"}
+  confidence: "STRONG for classes, UNKNOWN for families"
+color:
+  background: ["#ffffff page (hero and all sections)", "#efefef feature and testimonial cards", "#e3e3e4 widgets panel", "#e3ded8 top-left -> #dcd7d9 bottom-right -> #c2bfba octopus region in the CTA band"]
+  text: ["#1a191f headline", "#19181d button", "#3f3f3f body dark", "#4e4e50 hero sub"]
+  accents: ["blue text links (~#2255c8, estimated)", "product-UI colours only inside widgets (green rings, orange, yellow sticky, red badge)"]
+  gradients: ["CTA band: warm greige #e3ded8 (top-left) to lilac-grey #dcd7d9 (bottom-right) with noise grain; darker octopus silhouette bleeding off the right edge"]
+  distribution: "Page chrome is achromatic; all saturation lives inside product widgets (hero floaters, widget panel), so colour equals product. Only the final band introduces a tint."
+  confidence: VERIFIED (sampled, JPEG +-3)
+layout:
+  container_px: 1080                    # cards 420-1500; nav 370-1550 (1180)
+  content_width_px: 1080
+  grid: "centred 1080 container; 3-col card grid (344 px cards, 24 px gutter); FAQ 2-col (title left at 420, list 823-1500); centred narrow text for H2s"
+  gutter_px: 24
+  section_padding_px: [145, 150]        # card-grid / testimonials / FAQ / CTA gaps measured; hero-to-next gap ~1980 is an artifact
+  density_profile: "Densest = widgets panel (15 mini-widgets in a 1040x420 box) and FAQ list; airiest = hero ring of floaters and the 1980 px blank gap."
+  rhythm: "Centred headings alternate with left/right asymmetric blocks (switching, FAQ); uniform grey-card grids; closes on a tinted band."
+sections:
+  - {order: 1, y: [0, 1080], type: hero, summary: "Centred serif headline, subline, black Apple-glyph CTA, price + guarantee micro-line, scroll arrow; 9 tilted product cards orbit the text.", composition: "centred stack + scattered object field", why_here: "Shows the product's output (widgets) before explaining it."}
+  - {order: 2, y: [1080, 3000], type: "other:blank-capture-gap", summary: "About 1920 px of pure white in the capture.", composition: "none visible", why_here: "Capture artifact: probably a scroll-pinned or reveal-on-scroll scene that never rendered (mechanism WEAK)."}
+  - {order: 3, y: [3016, 3500], type: feature-card-grid, summary: "'A little more your Mac.' then two centred columns: Add a Custom Dock / Keep your familiar Dock; pill tags, blue text links.", composition: "centred H2 then two centred columns", why_here: "Clarifies the two modes of the product before the widget catalogue."}
+  - {order: 4, y: [3570, 4130], type: product-showcase, summary: "'Lots of widgets. All included.' with 15 labelled widgets inside a rounded grey panel 1040 px wide.", composition: "eyebrow + centred H2 + contained panel", why_here: "Catalogue-as-proof; the density is the argument."}
+  - {order: 5, y: [4200, 4500], type: feature-alternating, summary: "'Your day changes. Your Dock can too.' text left, mini-dock UI illustration with shortcut badge right.", composition: "text left 452-800, visual right 1050-1432", why_here: "Breaks the centred rhythm; explains switching."}
+  - {order: 6, y: [4650, 5370], type: feature-card-grid, summary: "'The little things, taken care of': 2x3 grey cards (344x200) with mini-illustrations; bold grotesque title and 2-line description under each.", composition: "3-col x 2-row, 24 px gutter, 158 px row pitch gap", why_here: "Long-tail features without overselling."}
+  - {order: 7, y: [5500, 5760], type: testimonial-wall, summary: "'What people are saying.' three grey cards (351x172) with short quotes and @handles.", composition: "3-col", why_here: "Cheap, honest social proof (3 quotes, no logos)."}
+  - {order: 8, y: [5880, 6380], type: faq, summary: "'A few things to know.' left title + 'Get in touch'; right 9-row accordion with hairline dividers (53 px pitch).", composition: "2-col asymmetric", why_here: "Objection handling before the last ask."}
+  - {order: 9, y: [6513, 6924], type: final-cta, summary: "Full-bleed grain gradient band, 'Make yourself at home.', subline, black button, price line, giant octopus silhouette bleeding off right.", composition: "centred stack + off-canvas mascot", why_here: "Only tinted block on the page; marks the end and humanises."}
+  - {order: 10, y: [6924, 7072], type: footer, summary: "Logo + 7 text links right-aligned, copyright line, 'Payments by paddle'.", composition: "two rows within 448-1472", why_here: "Minimal legal footer."}
+visual_assets:
+  - {type: product-ui-html, where: "hero floaters (9), widgets panel (15), switching mini-dock, feature-card illustrations", purpose: "Show real output of the app as small tilted cards", essential: true, creation_hypothesis: "Widget UIs rebuilt as HTML/CSS or exported PNG/SVG from the app, rotated roughly 3-12 degrees with a soft shadow", implementation_candidates: ["HTML/CSS components with CSS rotate", "SVG/PNG exports"], confidence: "STRONG that they are product-derived; WEAK on HTML vs raster"}
+  - {type: character-mascot, where: "logo and CTA band silhouette", purpose: "Warmth and brand memory", essential: false, creation_hypothesis: "Flat vector octopus, darker than the band, cropped off the right edge", implementation_candidates: ["SVG with opacity"], confidence: STRONG}
+  - {type: grain-texture, where: "CTA band", purpose: "Tactile end-of-page", essential: false, creation_hypothesis: "Noise overlay over a two-colour gradient", implementation_candidates: ["SVG turbulence filter", "PNG noise tile"], confidence: WEAK}
+surfaces:
+  radii_px: [10, 24, 28, 999]           # button ~10, cards ~24, widget panel ~28, pills 999 (estimated, +-4)
+  shadows: "Hero floaters: soft diffuse low-contrast shadow (~0 8px 24px, ~6-10 % black, estimated); feature cards and panels: none (flat tint); inner white cards inside illustrations: tiny shadow."
+  borders: "None on cards; #efefef hairline dividers in FAQ; 1 px light borders on pill tags and widgets."
+  glass: "None."
+  textures: "Noise grain only in the final band."
+motion:
+  observed: false
+  inferred:
+    - {pattern: "hero floaters likely drift or parallax", evidence: "rotated scatter composition plus a down arrow", confidence: WEAK}
+    - {pattern: "scroll-pinned or reveal-triggered scene at y 1080-3000", evidence: "1920 px blank white between hero and H2", confidence: "STRONG that content did not render; WEAK on mechanism"}
+    - {pattern: "FAQ accordion", evidence: "chevrons on each row", confidence: STRONG}
+    - {pattern: "mini-dock carousel in switching section", evidence: "pagination dash + chevron under the dock UI", confidence: STRONG}
+capture_artifacts:
+  - "y 1033-3016: about 1980 px of blank white: tile t02 fully empty, t03 empty until y~3000. Scroll-triggered or pinned content did not render."
+  - "Header appears only in t01; no repeat in later tiles (non-sticky or fixed layers not stitched; WEAK)."
+copy:
+  headline_formula: "Short period-terminated fragments; possessive + verb ('Your Dock. Reimagined.'); later H2s 'A little more your Mac.', 'Make yourself at home.'"
+  voice: "Calm, first-person indie ('I add new widgets regularly'), plain, domestic metaphors."
+  cta_language: ["Get Dockset", "Get Dockset for Mac", "See the widgets", "Explore saved layouts", "Explore Dock switching", "Get in touch"]
+  proof_devices: ["3 real @handle quotes", "price transparency 'From $14.99 - One-time purchase'", "14-day money-back guarantee", "Paddle as payment provider", "widget catalogue itself"]
+  narrative_arc: "Promise, two modes, catalogue of widgets, switching, small details, social proof, FAQ, warm close."
+signature_moves:
+  - "Headline ringed by rotated mini-UI cards: the product demos itself with no device frame."
+  - "Serif display over a neutral grotesque, sentence-case headlines ending in full stops."
+  - "One container language: #efefef rounded cards."
+  - "One dark button colour (#19181d) repeated hero and CTA."
+  - "Octopus mascot silhouette over grain gradient in the final band."
+expensive_because:
+  - "Restraint: achromatic palette, colour only from product."
+  - "Large serif headline with tight tracking and sentence punctuation."
+  - "Consistent 24 px gutter, 1080 container and identical card geometry across two grids."
+  - "Soft, tiny shadows only on floating pieces."
+  - "Generous 145-150 px section gaps."
+removable_without_harm:
+  - "Third testimonial/emoji quote (short, weak)."
+  - "Scroll arrow circle (hero already ends at the fold)."
+  - "'A little more your Mac.' two-column block could merge into the widgets section."
+essential_to_identity:
+  - "Tilted floating widgets around the headline."
+  - "Serif/grotesque pairing on an all-white canvas."
+  - "Octopus mascot and warm grain close."
+weaknesses:
+  - "Hero floaters are small (roughly 110-300 px wide) and their text is illegible at a glance; they read as decoration, not message."
+  - "Feature cards (#efefef) with tiny illustrations feel like a template grid; illustration fills ~40 % of each card, the rest is dead grey."
+  - "Mid-page is a long run of near-identical grey; nothing builds a second peak after the widgets panel."
+  - "Testimonials are three short plain quotes without avatars or numbers: low conviction."
+  - "No actual Mac desktop screenshot in the captured area (may be hidden in the blank gap)."
+reusable_principles:
+  - "Let the product's own tiny UI become the hero imagery: rotated, softly shadowed cards scattered around a centred headline."
+  - "Keep chrome achromatic and let product colour carry the saturation."
+  - "Pair a serif display with a neutral grotesque; end headlines with full stops for editorial calm."
+  - "Use one container, one card radius and one gutter across all grids."
+  - "Close on a single tinted, textured band with a mascot for a warm final beat."
+reference_specific:
+  - "Octopus mascot as brand sign-off."
+  - "Indie-developer first-person voice."
+  - "macOS Dock widget metaphor."
+implementation_complexity: medium
+observation_ids: ["OBS-016-001 to OBS-016-036 (research/analysts/A3-batch.md)"]
+limitations:
+  - "y 1033-3016 blank: any content there (pinned scene, demo, video) is NOT CHECKED."
+  - "Fonts not identifiable from a raster; motion not provable from a still."
+  - "Radii and shadows estimated from native crops (+-4 px)."

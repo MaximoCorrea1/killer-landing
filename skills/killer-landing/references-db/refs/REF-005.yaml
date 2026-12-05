@@ -1,0 +1,160 @@
+id: REF-005
+identity:
+  site: "UNKNOWN - solo-designer editorial microsite on 'conversation design' (no wordmark, no URL in capture; closing text reads 'This project is very personal to me. I spent 2 months on this...' and thanks 'Diana and Stu')"
+  site_confidence: UNKNOWN              # topic VERIFIED (headline), author/brand NOT visible
+  url: null
+  category: "other:editorial-essay-microsite"   # personal research essay about AI conversation design; no product, no pricing
+  source_type: live-capture
+  files:
+    original: "full-page-screenshot (4).jpeg"
+    tiles_dir: "research/tiles/REF-005"
+    overview: "research/overviews/REF-005_overview.jpg"
+    crops:
+      - research/crops/REF-005/REF-005_hero_y0-1080.jpg
+      - research/crops/REF-005/REF-005_hero-headline_y480-920.jpg
+      - research/crops/REF-005/REF-005_text-reveal-statement_y1880-2300.jpg
+      - research/crops/REF-005/REF-005_paragraph-ui-chips_y2500-2960.jpg
+      - research/crops/REF-005/REF-005_chat-avatar-fixed-context_y3170-3640.jpg
+      - research/crops/REF-005/REF-005_stamp-timeline_y4130-4470.jpg
+      - research/crops/REF-005/REF-005_cloud-wipe-statement_y7430-8200.jpg
+      - research/crops/REF-005/REF-005_trend-cards_y11960-12620.jpg
+      - research/crops/REF-005/REF-005_folders_y13420-14780.jpg
+      - research/crops/REF-005/REF-005_night-footer_y15860-17036.jpg
+  viewport: {width_css: 1920, confidence: STRONG}
+  page_height_px: 17036
+aesthetic:
+  primary: [atmospheric-sky, playful-3d]
+  secondary: [glass-3d, minimal-typographic, editorial]
+  mode: mixed                           # flat cyan sky, white cloud-bank sections, one midnight-navy ending
+  one_line: "A flat cyan sky where the page is the weather: fluffy 3D clouds are the section dividers, text lights up word by word, glass folders float, and the journey ends at night under a pearly moon."
+hero:
+  composition: oversized-type-as-image
+  alignment: left
+  dominant_focal_point: "Two-line black lowercase headline 'conversation design' (about 190 px, x 393-1523, y 559-899) sitting in the lower-middle of the first screen; two glossy clouds and a speech-bubble tooltip overlap its letters."
+  eye_path:
+    - "Heavy black headline against the flat cyan field (highest contrast on the screen)"
+    - "Glossy cloud blobs overlapping the headline and the white cloud edge along the top"
+    - "White speech bubble ('the discipline of creating interactions between humans and machines that feel natural, helpful, and - most importantly - human.') tilted over the word 'design'"
+  headline: {text: "conversation design", lines: 2, cap_height_px: 0, font_size_est_px: 190, line_height_est: 157, max_width_px: 1130, confidence: "ascender of 'd' 137 px (y 722-859, VERIFIED); size = ascender/0.74 STRONG +-10 %; lowercase only so no cap height"}
+  subheadline: {text: "(definition shown inside the speech bubble: 'the discipline of creating interactions between humans and machines that feel natural, helpful, and - most importantly - human.')", font_size_est_px: 15, max_width_px: 255}
+  ctas: []                              # none anywhere on the page
+  nav: {style: "none visible (no nav bar, no logo, no links in any tile)", height_px: 0, items: 0, cta_in_nav: "none", logo: "none"}
+  fold: "At y=1080 the page is empty cyan below the headline; the first dashed rule appears at y~1200 and the first body paragraph at y~1270. No hint of content below the fold except the sky continuing."
+typography:
+  display: {classification: "geometric-sans", character: "heavy, tight, lowercase, large x-height, round 'e' 'a' 'g'; used at 190 px (hero), 150 px (section titles in translucent teal), 88 px (statements)", weight_est: "extrabold (800)", tracking: tight, case: "lowercase for titles; sentence case in body"}
+  body: {classification: "geometric-sans", size_est_px: 36, line_height_est: 52, color: "dim teal #13a1c5 (unread words) -> black #000 (read words) on sky #31c0e3; cards use #4a4a4a 14 px on #f2f5f3"}
+  accents:
+    - "scroll-driven word-by-word text colour reveal (read = black, unread = dim teal): first word shows black in the capture"
+    - "inline UI chips inside the sentences ('Buttons arrow', toggle 'Sliders', 'Dada' pill) set in bold at text size"
+    - "white speech bubbles with avatar (chat motif) used as annotations"
+    - "translucent teal section titles ('emerging trends', 'resources and events') at about 150 px, tone-on-tone"
+  scale_observed_px: [190, 150, 88, 64, 36, 30, 15, 14, 12]
+  candidate_fonts:
+    - {name: "geometric grotesque like Sofia Pro / Gilroy / Poppins-style (candidate only)", reason: "round bowls, single-storey 'g', double-storey 'a', flat terminals on 't'; not verifiable from a raster"}
+  confidence: "STRONG for classes; UNKNOWN for families"
+color:
+  background: ["#31c0e3 sky (sampled at several y: #31c0e3, #30c0e3)", "#ffffff cloud-bank sections", "#0b1f2a midnight navy (night finale)", "#0b2633 bottom of page"]
+  text: ["#000000 active text", "#13a1c5 / #1aa3c7 dim (unread) text", "#167a9a night headline 'Any thoughts?'", "#5d9fc1 night body", "#4a4a4a card text (estimated)"]
+  accents: ["pink #ff8fd6 (stamp art, stars)", "lilac pearly moon gradient (cyan to pink)", "white glossy cloud highlights", "small greens, purple, yellow in blurred folder previews"]
+  gradients: ["pearly iridescent gradient on moon and stars (cyan -> lilac -> pink)", "cloud shading cyan-white at cloud edges", "night section top fades from #0f3647 to #0b1f2a"]
+  distribution: "One dominant hue (sky cyan #31c0e3) fills ~65 % of the page; white is the second field (cloud banks); black text is the only strong contrast; pink/lilac appears only in small 3D props; the night finale inverts the page to navy with the same cyan reduced to a darker teal."
+  confidence: VERIFIED (sampled, JPEG +-3)
+layout:
+  container_px: 760                     # body text column x 576-1337
+  content_width_px: 760
+  grid: "single centred narrow column (576-1337) for essay text; free-form placement for headings (hero left at 393, 'fixed context' right at 1076, note far right 1493); timeline cards on a horizontal strip; 4 trend cards across 367-1552"
+  gutter_px: 48
+  section_padding_px: [200, 400]        # excluding the blank zones
+  density_profile: "Sparse almost everywhere: densest = four trend cards (y 12267-12585) and the hero collage; about 6490 px (38 %) of the capture is empty sky/white with no content."
+  rhythm: "Long stretches of empty sky punctuated by one idea at a time; cloud edges (white to cyan) mark chapter changes; dashed horizontal rules at y 1200 and ~13280 mark sub-chapters; finishing night chapter."
+sections:
+  - {order: 1, y: [0, 1200], type: hero, summary: "Top cloud edge, giant lowercase 'conversation design' with two glossy clouds and a definition speech bubble overlapping.", composition: "oversized type lower-left in a flat field", why_here: "Sets topic and playful tone; no nav, no CTA."}
+  - {order: 2, y: [1200, 1700], type: manifesto-statement, summary: "Dashed rule then paragraph 'Dada Babies begin with a single sound...' (36 px, word-by-word reveal, 'Dada' as white pill).", composition: "centred narrow column 576-1342", why_here: "Origin story (language)."}
+  - {order: 3, y: [1880, 2300], type: manifesto-statement, summary: "'We spend our lives layering systems on top of our natural speech.' 88 px centred statement + 'moving further away from the raw simplicity of our first words' 22 px.", composition: "centred 3-line statement", why_here: "Thesis."}
+  - {order: 4, y: [2500, 2960], type: manifesto-statement, summary: "'But now, we're at a turning point...' with inline UI chips Buttons and Sliders; last word 'invisible' fades in.", composition: "left-aligned column 576-1337", why_here: "Pivot."}
+  - {order: 5, y: [3170, 3650], type: other:chapter-opener, summary: "Avatar + chat bubble 'To understand this shift, we need to look back at how we connect', then 'fixed context' heading (right, 1076-1411) with a 4-line note at x 1493.", composition: "asymmetric, right-weighted", why_here: "Chapter 1 title; breaks the centre column."}
+  - {order: 6, y: [4150, 4450], type: other:horizontal-timeline, summary: "Strip of rounded tiles with postage-stamp artwork captioned 'oral tradition', 'written language', 'printing pres...' separated by dashed vertical rules; first three visible, blurred.", composition: "row of 244 px tiles starting at x 1090, cropped at the right viewport edge", why_here: "History timeline; horizontal-scroll chapter."}
+  - {order: 7, y: [4450, 7456], type: "other:blank-capture-gap", summary: "3006 px of empty sky.", composition: "none", why_here: "Capture artifact: pinned/horizontal-scroll timeline content not stitched."}
+  - {order: 8, y: [7456, 8480], type: manifesto-statement, summary: "Cloud-bank wipe to white; centred 3-line black statement 'The new era is about teaching machines to speak 'human.' (64 px, y 7871-8169).", composition: "centred in a white field", why_here: "Chapter 2 headline; colour inversion marks the new era."}
+  - {order: 9, y: [8480, 10860], type: "other:blank-capture-gap", summary: "1360 px empty sky then a cloud wipe to 1020 px of empty white (y 9840-10860).", composition: "none", why_here: "Capture artifact: scene content not rendered."}
+  - {order: 10, y: [10860, 11700], type: manifesto-statement, summary: "'As we move into this third wave...' and 'When two humans talk...' reveal paragraphs, left edge 576.", composition: "column 576-1342", why_here: "Third-wave argument."}
+  - {order: 11, y: [11960, 12600], type: feature-card-grid, summary: "'emerging trends' tone-on-tone title (about 150 px) above four pinned paper note cards: Agentic Orchestration, Adaptive & Generative UI, Multimodal Interfaces, MX (Machine Experience) Design.", composition: "4 cards 260 px wide at 308 px pitch, heights staggered 204-273 px, blue pin dots", why_here: "The only list-like content; bullet points as notes."}
+  - {order: 12, y: [12880, 13300], type: manifesto-statement, summary: "'We are no longer just \"Conversation Designers\" writing chat bubbles; we have evolved into AI Product Designers...' then dashed rule at y 13280.", composition: "column 576-1322", why_here: "Conclusion of the argument."}
+  - {order: 13, y: [13370, 14780], type: resources-blog, summary: "Avatar, 'resources and events' tone-on-tone title, then four glass folders tilted in a loose triangle: articles and blogs, books, events and conferences, people and community, with blurred previews.", composition: "pyramid of floating glass folders", why_here: "Reading list as 3D objects."}
+  - {order: 14, y: [14780, 15880], type: "other:blank-capture-gap", summary: "Cloud bank then about 1100 px of white.", composition: "none", why_here: "Transition to the night section; content not rendered."}
+  - {order: 15, y: [15880, 17036], type: final-cta, summary: "Midnight section: 'Any thoughts?' (about 130 px, #167a9a), a diagonal slash, two small credit paragraphs, LinkedIn / X / website icons, pearly crescent moon overlapping the text, glossy stars, dark clouds along the bottom.", composition: "left-aligned text with a centred moon", why_here: "Personal sign-off and feedback ask; the only 'CTA' (social icons)."}
+visual_assets:
+  - {type: sky-clouds, where: "section dividers, top edge, floating cloud icons (about 75 px) and large blurred clouds at the margins", purpose: "Brand world and chapter breaks", essential: true, creation_hypothesis: "3D-rendered or illustrated fluffy clouds with grain, exported as PNG/WebP and placed with parallax", implementation_candidates: ["PNG/WebP sprites with transform", "SVG + noise filter", "Spline/Three.js scene"], confidence: "STRONG for sky-cloud assets; WEAK on 3D engine"}
+  - {type: glass-3d, where: "four translucent folders with blurred document previews and pill labels", purpose: "Resource categories as objects", essential: true, creation_hypothesis: "Frosted-glass layers (backdrop blur) over blurred screenshots, tilted", implementation_candidates: ["CSS backdrop-filter + rotate", "pre-rendered PNG"], confidence: STRONG}
+  - {type: 3d-render-object, where: "pearly crescent moon, stars", purpose: "Emotional finale", essential: false, creation_hypothesis: "3D render with iridescent material and film grain", implementation_candidates: ["PNG with alpha", "Three.js"], confidence: WEAK}
+  - {type: vector-illustration, where: "postage-stamp artwork in timeline tiles (pink engraving, cuneiform tablet, printing type)", purpose: "History vignettes", essential: false, creation_hypothesis: "Duotone stamp illustrations with perforated edge", implementation_candidates: ["SVG/PNG"], confidence: STRONG}
+  - {type: avatars, where: "chat bubbles (rounded-square photo of the author)", purpose: "Human voice", essential: false, creation_hypothesis: "Photo avatar with 3-px glass border", implementation_candidates: ["img with border-radius"], confidence: STRONG}
+  - {type: grain-texture, where: "sky background (subtle dot noise near top, around y 0-60) and cloud shading", purpose: "Tactile softness", essential: false, creation_hypothesis: "Noise overlay", implementation_candidates: ["SVG filter", "PNG noise"], confidence: WEAK}
+surfaces:
+  radii_px: [20, 30, 16, 999, 60]       # trend cards ~20, timeline tiles ~30, speech bubbles ~16, pills/chips 999, avatar ~20; estimated +-4
+  shadows: "Cards and bubbles: soft diffuse 0 8px 20px ~12 % navy; glossy clouds have an inner highlight and a pale drop glow; folders have light cast shadows; no hard shadows."
+  borders: "Folders and tiles have 2-3 px translucent white rims; paper cards have none; dashed 1-px rules (#2cbcdf-ish) across the page."
+  glass: "Frosted translucent folders with blurred content and pill labels; glossy 'gel' clouds."
+  textures: "Subtle noise in the sky near the top and on clouds; faint paper texture on the four trend cards."
+motion:
+  observed: false
+  inferred:
+    - {pattern: "scroll-linked word-by-word text reveal", evidence: "paragraphs show only the first word in black ('Dada', 'We', 'But', 'As', 'When') and the rest in a dim teal; the final word of the 'But' paragraph is half-faded", confidence: STRONG}
+    - {pattern: "pinned / horizontal-scroll timeline", evidence: "tiles start at x=1090 and are cut at the right edge; 3000 px of empty sky follows", confidence: STRONG that a pinned scene exists; WEAK on mechanism}
+    - {pattern: "blur-to-focus entrance", evidence: "stamps and folders are blurred in the capture", confidence: STRONG}
+    - {pattern: "parallax clouds", evidence: "clouds at varied sizes and blur at the margins, partially cut", confidence: WEAK}
+    - {pattern: "cloud-bank wipes between chapters", evidence: "white cloud edges at y 7456, 8480, 9840, 10860, 14780", confidence: STRONG that they are transitions; WEAK on mechanism}
+capture_artifacts:
+  - "About 6490 px (38 %) of the page is blank: y 4450-7456 empty sky, y 8480-9840 empty sky, y 9840-10860 empty white, y 14780-15880 white. Pinned or scroll-triggered scenes did not render in the capture."
+  - "All essay paragraphs show their reveal start state (first word black, rest dim teal); the reading state is not captured."
+  - "Timeline tiles and folders are blurred (entrance animation caught mid-state)."
+copy:
+  headline_formula: "Lowercase noun phrases as chapter titles ('conversation design', 'fixed context', 'emerging trends', 'resources and events'); declarative thesis sentences in 64-88 px ('The new era is about teaching machines to speak 'human.')"
+  voice: "First-person plural essay voice, reflective and slightly witty ('Dada', 'writing chat bubbles'); personal closing note."
+  cta_language: ["Any thoughts?"]
+  proof_devices: ["author avatar in chat bubbles", "personal credit 'I spent 2 months on this'", "curated resources and events"]
+  narrative_arc: "Definition, origin of language, shift from fixed context to conversation, new era, third wave, emerging trends, role change (to AI Product Designer), reading list, personal sign-off at night."
+signature_moves:
+  - "Clouds as the page grid: white cloud banks are the section dividers and the colour field flips (sky, white, sky, night)."
+  - "Scroll-lit text: the paragraph itself is the interaction (dim to black word by word)."
+  - "Inline UI chips (Buttons, Sliders) embedded in sentences."
+  - "Chat-bubble + avatar as annotation device."
+  - "Night finale with a pearly moon that overlaps the text."
+expensive_because:
+  - "Single dominant hue handled with full commitment (flat cyan, no gradients), with polish in the 3D clouds and glass props."
+  - "Confident negative space; one idea per viewport."
+  - "Heavy 190 px lowercase type used as an image."
+  - "Tone-on-tone titles (teal on cyan) read as depth, not text."
+  - "Narrative chapter changes expressed by colour inversion rather than by new templates."
+removable_without_harm:
+  - "Small floating cloud icons (about 75 px) scattered in the margins."
+  - "Overlapping clouds on the hero headline (cover letters and hurt legibility)."
+  - "Moon overlapping the credit paragraph."
+  - "The dashed rules."
+essential_to_identity:
+  - "Cyan sky and glossy 3D clouds."
+  - "Heavy lowercase geometric type."
+  - "Scroll-lit paragraphs and the cloud-bank chapter wipes."
+weaknesses:
+  - "Legibility: unread text is #13a1c5 on #31c0e3 (1.41:1 computed from sampled hex) and the tone-on-tone titles are close to invisible; in a still, or with reduced motion, most copy is unreadable."
+  - "Hero headline is covered by clouds and the definition bubble (letters of 'conversation' and 'design' are hidden), and has no nav, logo or CTA; the page does not say who or why until the end."
+  - "No navigation or progress indicator across 17,000 px; one cannot jump between chapters."
+  - "Moon overlaps the credit text in the finale ('Huge thanks to Diana and Stu' is partly hidden)."
+  - "The only list-like content (four trend cards) uses 14 px body in a 1920 canvas."
+  - "Very long scroll for little content; in the capture 38 % is blank."
+reusable_principles:
+  - "Treat the background as a world: one saturated hue plus a recurring physical motif (clouds) as dividers gives a long page a spatial structure."
+  - "Invert the field colour (sky, white, night) to signal chapter changes instead of adding new section styles."
+  - "Make reading the interaction: reveal text word by word, but guarantee a readable state (reduced motion and still capture)."
+  - "Use oversized lowercase heavy type as the hero image."
+  - "Embed small UI chips inside sentences to illustrate the topic."
+reference_specific:
+  - "Cloud motif and pearly moon: bound to the 'speak human' conversational/weather metaphor."
+  - "Personal essay structure without a product CTA."
+implementation_complexity: very-high
+observation_ids: ["OBS-005-001 to OBS-005-045 (research/analysts/A3-batch.md)"]
+limitations:
+  - "Site identity is NOT visible in the capture."
+  - "About 6490 px of pinned/scroll-triggered content is blank in the capture and NOT CHECKED (timeline beyond the first three tiles, chapter statements in y 8480-10860, y 14780-15880)."
+  - "Fonts unknown; motion inferred only."
+  - "Contrast ratios computed from sampled hex values, not rendered."

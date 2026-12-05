@@ -1,0 +1,173 @@
+id: REF-014
+identity:
+  site: "Tripsy (trip planner app for iPhone, iPad, Mac, Apple Watch)"
+  site_confidence: VERIFIED   # lowercase 'tripsy' wordmark in nav, 'Tripsy' throughout copy and footer
+  url: null
+  category: travel
+  source_type: live-capture
+  files:
+    original: "full-page-screenshot (13).jpeg"
+    tiles_dir: "research/tiles/REF-014"
+    overview: "research/overviews/REF-014_overview.jpg"
+    crops:
+      - "research/crops/REF-014/REF-014_nav-hero-type_y0-760.jpg"
+      - "research/crops/REF-014/REF-014_awards-press_y1380-1960.jpg"
+      - "research/crops/REF-014/REF-014_build-it-orbit_y2080-3060.jpg"
+      - "research/crops/REF-014/REF-014_flight-panel_y4260-5080.jpg"
+      - "research/crops/REF-014/REF-014_permissions-cards_y6120-7160.jpg"
+      - "research/crops/REF-014/REF-014_expenses-fade-seam_y7340-8400.jpg"
+      - "research/crops/REF-014/REF-014_stored-folder_y8440-9500.jpg"
+      - "research/crops/REF-014/REF-014_tripsy-book_y9460-10520.jpg"
+      - "research/crops/REF-014/REF-014_reviews_y11420-12400.jpg"
+      - "research/crops/REF-014/REF-014_final-cta-footer_y12560-13635.jpg"
+  viewport: {width_css: 1920, confidence: STRONG}
+  page_height_px: 13635       # VERIFIED
+aesthetic:
+  primary: [apple-product-marketing, clean-light-saas]
+  secondary: [minimal-typographic]
+  mode: mixed
+  one_line: "White, product-first iOS marketing page: one oversized iPhone render per feature, a single orange accent for the first line of each heading, ending in a black CTA/footer band. Looks half-styled in this capture because the intended typeface did not load."
+hero:
+  composition: centered-stack-over-product
+  alignment: center
+  dominant_focal_point: "Centre iPhone render (Paris, Arc de Triomphe photo) with floating UI cards (flight, itinerary, expenses, documents) arranged around it."
+  eye_path:
+    - "Bold black two-line headline 'All your trip details. Finally, in one place.'"
+    - "Award row: Editors' Choice laurel, App of the Year finalist, 5-star count (15.000+ reviews, 1.5M+ downloads)"
+    - "Phone and floating cards cluster"
+  headline: {text: "All your trip details. Finally, in one place.", lines: 2, cap_height_px: 39, font_size_est_px: 54, line_height_est: 54, max_width_px: 620, confidence: "VERIFIED (cap F 272-310); size STRONG; rendered in a system-fallback bold sans"}
+  subheadline: {text: "Flights, stays, activities, expenses, and documents organized. Your all-in-one trip planner app. Share with others, sync to your calendar, get real-time flight updates, and track every journey.", font_size_est_px: 20, max_width_px: 590}
+  ctas: [{label: "Get the app", role: primary, style: "black pill with circled download icon, in nav only (no CTA in hero body)", height_px: 32, radius: "full pill"}]
+  nav: {style: floating-pill, height_px: 54, items: 4, cta_in_nav: "Get the app (black pill, 145x32)", logo: "Orange suitcase icon + lowercase bold wordmark 'tripsy', left"}
+  fold: "y=1080 slices through the central phone (Paris screen, quick-add icons), with left itinerary card and right documents card also cut; the product runs on past the fold to y~1290."
+typography:
+  display: {classification: "grotesque-like system fallback sans (wide, DejaVu/Verdana-class); intended web font NOT visible", character: "Heavy bold weight, wide letterforms, tight leading (~1.0), uniform size for H1 and every H2", weight_est: "700", tracking: normal, case: "Sentence/Title case mix; headlines often two-tone (orange first line + black second line)"}
+  body: {classification: "same system-fallback sans, regular", size_est_px: 20, line_height_est: 26, color: "#4a4a4a-ish grey (darkest sampled px 54/255 luminance)"}
+  accents:
+    - "First line of many H2s in orange (#eb601f): Plan Smarter, Share Your Trip, Add Favorite Guests, Everything you need, Tripsy Book"
+    - "Orange text link 'Explore the stories behind Tripsy'"
+    - "Orange stars and orange cap text on award card"
+  scale_observed_px: [54, 40, 30, 20, 16, 14]
+  candidate_fonts: []   # nothing legible as brand type; screenshots inside the phones show iOS system UI
+  confidence: "STRONG for fallback-font claim; UNKNOWN for intended family"
+color:
+  background:
+    - "#ffffff main page"
+    - "white to #f5f5f5 vertical gradient bands at the bottom of sections 8, 9/10, 11, 12 followed by a hard cut back to #ffffff (y 8340, 10500, 11100, 12660)"
+    - "#f4f4f4 flight panel; #f9f9f9 neutral cards; #f9f4f0 warm cream card (awards, favourite guests)"
+    - "#000000 final CTA band and footer"
+  text:
+    - "#000 headlines"
+    - "mid grey body ~#4a4a4a"
+    - "#ffffff on black CTA; ~#8a8a8a grey sub on black"
+  accents:
+    - "Orange #eb601f (headline first lines, stars, links, FAB buttons in screenshots)"
+    - "Pastel category icon discs: blue, purple, orange, pink, yellow (inside product art)"
+    - "Deep indigo-violet product screen (Tripsy Book) as the only saturated block"
+  gradients:
+    - "Radial pastel glow (lilac/blue/pink) behind the 'You book it' phone, ~900px wide, fades to white"
+    - "Section-bottom linear fade white to #f5f5f5, ~700-1000 px long"
+  distribution: "Neutral white page; colour comes almost only from the phone screenshots, the pastel icon discs and the orange first-line accent. Single black section at the end flips the palette."
+  confidence: VERIFIED (sampled, JPEG +-3)
+layout:
+  container_px: 1000          # cards, panels and reviews at x 460-1460
+  content_width_px: 1000
+  grid: "Single centred 1000 px column; two-up cards (488 w, gutter 24); 3-up masonry reviews (320 w each, gutter ~20); footer 4 columns x 470, 720, 970, 1220 (pitch 250) inside 470-1470. Some headings are left-aligned at x=500 (flight, share) while most are centred."
+  gutter_px: 24
+  section_padding_px: [115, 200]
+  density_profile: "Airy almost everywhere; peak density is the 9-card review wall and the calendar and expense UI inside screenshots. Hero is mid density (badges + 6 floating UI cards)."
+  rhythm: "Heading + 4-line grey paragraph + big phone image, repeated 9 times; alternates only in alignment (centre/left), card blocks (permissions, awards) and a few gradient seams. No dark section until final CTA."
+sections:
+  - {order: 1, y: [0, 1300], type: hero, summary: "Floating nav pill, two-line H1, 4-line sub, award/rating trio, large iPhone composite with floating UI cards", composition: "centered-stack-over-product", why_here: "Awards and rating immediately validate before any feature claim"}
+  - {order: 2, y: [1380, 2000], type: awards-press, summary: "'Made for travelers. Recognized by Apple and the press.' two cream/grey cards (Apple Awards 2024 finalist, MacStories review quote), then a 6-logo press row (9to5Mac, BGR, Canaltech, techradar, The Verge, MacStories) and an orange link", composition: "centered heading, 2-up cards, logo row", why_here: "Second proof layer directly under hero"}
+  - {order: 3, y: [2120, 3060], type: product-showcase, summary: "'You book it. Tripsy builds it.' with forwarded-email promise; phone on a pastel radial glow with six floating category icon discs", composition: "centered-stack-floating-objects", why_here: "Core magic (email import) shown as an object cloud"}
+  - {order: 4, y: [3160, 4130], type: product-showcase, summary: "Five overlapping pastel icon discs, 'All trip activities in one place', three phones (map radius, list, route)", composition: "triptych of phones", why_here: "Breadth of activity types"}
+  - {order: 5, y: [4270, 5050], type: feature-alternating, summary: "'Stay ahead of every flight change' left aligned, rounded #f4f4f4 panel with notification cards, check list, angled phone and globe", composition: "panel with overlapping objects", why_here: "Real-time flight alerts as a signature differentiator"}
+  - {order: 6, y: [5170, 5950], type: product-showcase, summary: "'Plan Smarter / Sync with Your Calendar' with iPad month calendar that fades out at the bottom", composition: "centered heading, wide screenshot", why_here: "Ecosystem integration"}
+  - {order: 7, y: [6140, 7220], type: feature-card-grid, summary: "'Share Your Trip / Set Permissions for Each Guest': two icon cards (Collaborator, View-only) and a cream wide card 'Add Favorite Guests' with memoji row", composition: "left heading, 2-up cards plus 1 wide card", why_here: "Collaboration features need text more than image, so cards"}
+  - {order: 8, y: [7340, 8340], type: product-showcase, summary: "'Organize Expenses' two tilted phones on a white-to-#f5f5f5 fade, hard cut at y~8340", composition: "centered, tilted devices", why_here: "Multi-currency expenses"}
+  - {order: 9, y: [8460, 9500], type: product-showcase, summary: "'Everything you need / Stored in one place' glassy blue folder with ghost grey icons around it", composition: "centered-stack-floating-objects", why_here: "Document storage metaphor"}
+  - {order: 10, y: [9490, 10500], type: product-showcase, summary: "'Tripsy Book / A beautiful look back at your travels' three phones; indigo/violet stats screens are the only saturated colour block", composition: "triptych", why_here: "Emotional retention feature"}
+  - {order: 11, y: [10620, 11100], type: other:seo-alternative, summary: "'Looking for a TripCase or TripIt alternative?' 3-line heading and a 5-line paragraph; text only", composition: "centered text", why_here: "Search-intent landing for competitor queries"}
+  - {order: 12, y: [11230, 12660], type: testimonial-wall, summary: "'From casual travelers to frequent flyers, people love Tripsy.' 9 review cards (App Store and Email) with orange stars, 3 masonry columns", composition: "masonry 3-col", why_here: "Heavy social proof before the final ask"}
+  - {order: 13, y: [12658, 13058], type: final-cta, summary: "Black band: 'Your next trip starts here', grey sub 'Get Tripsy on iPhone, iPad, Mac, and Apple Watch', dark-grey 'Get the app' pill", composition: "centered-stack", why_here: "Only large CTA on page"}
+  - {order: 14, y: [13058, 13635], type: footer, summary: "Black footer: Product, Company, Integrations (Tripsy MCP, Claude, Cursor, Codex, ChatGPT, Grok Bot, Gemini, Raycast), Support, import-your-trips links; copyright and two social icons", composition: "4 columns", why_here: "SEO and integration links"}
+visual_assets:
+  - {type: device-mockup, where: "every section: iPhone renders (straight, tilted, triptych) and an iPad calendar", purpose: "Product is the visual language; no illustration other than icons", essential: true, creation_hypothesis: "Rendered device mockups with app screenshots composited, exported as PNG/WebP", implementation_candidates: ["static PNG/WebP with transparent background", "layered HTML cards over a phone PNG"], confidence: STRONG}
+  - {type: product-ui-screenshot, where: "floating cards around hero phone and inside panels", purpose: "Show actual UI snippets (flight card, expense list, documents list)", essential: true, creation_hypothesis: "Cropped app UI with soft shadow, probably separate image layers", implementation_candidates: ["absolute-positioned images", "HTML mock cards"], confidence: STRONG}
+  - {type: icon-set-3d, where: "pastel circle category icons (plane, bed, fork and knife, pin, bag) in sections 3-4", purpose: "Describe activity types in playful colour", essential: false, creation_hypothesis: "Flat glyph on translucent colour disc, overlapped", implementation_candidates: ["SVG discs", "PNG"], confidence: STRONG}
+  - {type: 3d-render-object, where: "glassy blue folder with floating grey file icons", purpose: "Storage metaphor", essential: false, creation_hypothesis: "Rendered iOS-style folder object", implementation_candidates: ["PNG render"], confidence: STRONG}
+  - {type: logo-wall, where: "press logos row, 6 items, monochrome black", purpose: "Press credibility", essential: false, creation_hypothesis: "SVG logos", implementation_candidates: ["inline SVG"], confidence: STRONG}
+  - {type: photography, where: "Arc de Triomphe in hero phone", purpose: "Destination emotion inside the screen", essential: false, creation_hypothesis: "Stock photo in app", implementation_candidates: ["img"], confidence: STRONG}
+  - {type: emoji, where: "memoji avatars in Add Favorite Guests", purpose: "Friendly guest metaphor", essential: false, creation_hypothesis: "Apple memoji exports", implementation_candidates: ["PNG"], confidence: STRONG}
+surfaces:
+  radii_px: [16, 24, 28, 32, 999]   # pills fully round; review cards ~28; panels ~28-32; phones ~50 inside art (estimates +-4)
+  shadows: "Nav pill has a soft diffuse shadow; floating UI cards in the hero have soft 20-30px shadows; review cards use a hairline border, no shadow"
+  borders: "1px light grey hairline on review cards; none on pastel panels"
+  glass: "Translucent blue glassy folder (rendered); phone glass is part of art"
+  textures: "none"
+motion:
+  observed: false
+  inferred:
+    - {pattern: "Floating hero UI cards drift or reveal around the phone", evidence: "Cards overlap the device at staggered offsets, some cut by the phone", confidence: WEAK}
+    - {pattern: "Orbiting icon discs around phone", evidence: "Ring of six pastel discs at varied sizes around the phone with a radial glow", confidence: WEAK}
+    - {pattern: "Scroll-linked fade of screenshots at bottom (calendar and phones fade out)", evidence: "Calendar bottom edge fades to white; expenses phones sit on a vertical white to grey fade", confidence: WEAK}
+capture_artifacts:
+  - "All text renders in a system-fallback bold sans (wide DejaVu/Verdana-like letterforms): the site's intended webfont did not load, so display type is not representative of the real design (STRONG)"
+  - "Review heading wraps awkwardly ('frequent' alone on its own line then 'flyers, people love Tripsy.'): likely a forced <br> plus fallback-font width"
+  - "Section bottoms fade white to #f5f5f5 then hard-cut to white at y 8340, 10500, 11100 and 12660: vertical gradients meant to blend with the next section background that did not match in the capture"
+  - "No hero CTA button in the body: may be hidden or absent; nav pill is the only above-fold action"
+  - "Nav not repeated in later tiles: not sticky in this capture"
+copy:
+  headline_formula: "Short declarative benefit, often in two registers: orange first line names the feature (Plan Smarter), black second line states the benefit (Sync with Your Calendar). H1 uses two short sentences with 'Finally'."
+  voice: "Friendly and practical, second person; plain verbs (book, build, forward, sync)"
+  cta_language: ["Get the app", "Explore the stories behind Tripsy", "Import from TripIt", "Import from TripCase"]
+  proof_devices: ["Apple Editors' Choice badge", "App of the Year 2024 finalist", "15.000+ reviews, 4,7 stars, 1.5M+ downloads", "6 press logos", "9 real review cards with dates and source tags"]
+  narrative_arc: "Promise > awards > email magic > activities > flight alerts > calendar > sharing > expenses > documents > stats > competitor alternative > reviews > ask"
+signature_moves:
+  - "One large device render per feature as the entire visual argument"
+  - "Orange first line over black second line in headings"
+  - "Floating UI fragment cards cropped around a phone"
+  - "Orbit of pastel category discs around a phone"
+  - "Black final band to end a white page"
+expensive_because:
+  - "Genuinely beautiful app renders and real app UI do all the work"
+  - "Awards (Apple, press) placed above the fold"
+  - "Generous white space around each device"
+removable_without_harm:
+  - "Competitor-alternative text block (or move to footer/SEO page)"
+  - "Half the review cards; 9 cards with long copy are dense"
+  - "Gradient-to-grey fades (seams look accidental)"
+  - "Duplicate paragraph copy under every heading (all four-line grey paragraphs)"
+essential_to_identity:
+  - "Orange accent line + black bold headline pair"
+  - "Device-led imagery, floating UI fragments"
+  - "Award row under hero headline"
+  - "Pastel category icon palette"
+weaknesses:
+  - "H1 is the same size as every H2 (cap 39 px): no hero scale, flat hierarchy"
+  - "No CTA in the hero body; only a 32 px nav pill: weak conversion path"
+  - "Eleven near-identical heading + paragraph + image modules; no section-level rhythm change beyond alignment"
+  - "Hard seams where gradient fades end"
+  - "Fallback typeface makes headings look unstyled; grey body at 20 px with wide letterforms reads heavy"
+  - "Review wall is long text with no hierarchy besides bold titles; headline wraps badly"
+  - "Final CTA is a dark-grey button on black: low contrast for the only large conversion element"
+  - "Left-aligned and centred headings mix without a rule"
+reusable_principles:
+  - "Order proof early: award laurels and rating under the H1 before the product image"
+  - "Use one hero device with 4-6 floating UI fragments instead of a flat screenshot"
+  - "Pair an accent-coloured feature name with a black benefit line in headings"
+  - "Use a dark final band to mark the end of a light page"
+  - "Show each feature with one composed device image and a 3-4 line paragraph"
+  - "Tag social proof by source (App Store / Email) with date to increase credibility"
+reference_specific:
+  - "Apple Editors' Choice and App of the Year finalist badges"
+  - "Competitor-alternative SEO block (TripCase / TripIt)"
+  - "Memoji favourite guests"
+implementation_complexity: medium
+observation_ids: ["OBS-014-001", "OBS-014-002", "OBS-014-003", "OBS-014-004", "OBS-014-005", "OBS-014-006", "OBS-014-007", "OBS-014-008", "OBS-014-009", "OBS-014-010", "OBS-014-011", "OBS-014-012", "OBS-014-013", "OBS-014-014", "OBS-014-015", "OBS-014-016", "OBS-014-017", "OBS-014-018", "OBS-014-019", "OBS-014-020", "OBS-014-021", "OBS-014-022", "OBS-014-023", "OBS-014-024", "OBS-014-025", "OBS-014-026", "OBS-014-027", "OBS-014-028", "OBS-014-029", "OBS-014-030", "OBS-014-031", "OBS-014-032", "OBS-014-033", "OBS-014-034", "OBS-014-035"]
+limitations:
+  - "Intended font unknown; capture used a fallback"
+  - "Motion not provable from stills"
+  - "Whether a hero CTA exists beyond the nav pill is NOT CHECKED (not in capture)"
+  - "Radii estimated from corner curves (+-4 px)"

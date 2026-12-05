@@ -1,0 +1,158 @@
+id: REF-006
+identity:
+  site: "GO Club (steps & water) - iPhone + Apple Watch steps and hydration tracker, by 'Arkade Club Private Limited'"   # logo "GO" in nav, giant "GO Club" wordmark in footer, copyright line in footer
+  site_confidence: VERIFIED
+  url: null
+  category: health-fitness
+  source_type: live-capture
+  files:
+    original: "full-page-screenshot (5).jpeg"
+    tiles_dir: "research/tiles/REF-006"
+    overview: "research/overviews/REF-006_overview.jpg"
+    crops:
+      - research/crops/REF-006/REF-006_nav-hero_y0-1080.jpg
+      - research/crops/REF-006/REF-006_hero-type-cta_y290-720.jpg
+      - research/crops/REF-006/REF-006_hero-badges_y760-1010.jpg
+      - research/crops/REF-006/REF-006_as-seen-watch_y1090-1650.jpg
+      - research/crops/REF-006/REF-006_features-carousel_y2830-3500.jpg
+      - research/crops/REF-006/REF-006_standout-copy_y3660-4100.jpg
+      - research/crops/REF-006/REF-006_testimonial_y4380-5300.jpg
+      - research/crops/REF-006/REF-006_stats-awards_y5460-5960.jpg
+      - research/crops/REF-006/REF-006_contact-faq_y6160-7160.jpg
+      - research/crops/REF-006/REF-006_footer-band_y7980-8838.jpg
+  viewport: {width_css: 1920, confidence: STRONG}
+  page_height_px: 8838
+aesthetic:
+  primary: [apple-product-marketing, bold-color-block]
+  secondary: [cinematic-photographic, painterly-illustrative]
+  mode: mixed                           # near-black body (#0e0e0f) with electric-blue hero, testimonial glow and footer band
+  one_line: "Electric ultramarine light spilling out of an iPhone and Apple Watch onto a near-black page, plastered with Apple badges and laurels, ending in a flat-vector runner under a 330 px wordmark."
+hero:
+  composition: split-text-visual         # left text stack, right device-in-hand photo
+  alignment: left
+  dominant_focal_point: "The hand-held iPhone (x 980-1560, y 190-850) glowing in saturated blue #2454ff, tilted about 20 degrees, bleeding into the hero background."
+  eye_path:
+    - "iPhone in hand with giant bar chart (biggest, brightest, highest contrast area)"
+    - "'steps & water' bold white headline (x 293-884, 100 px type)"
+    - "'Download Now' glowing pill, then the App Store Award and Editors' Choice laurels"
+  headline: {text: "steps & water", lines: 1, cap_height_px: 0, font_size_est_px: 100, line_height_est: 0, max_width_px: 592, confidence: "x-height of 's' is 50 px (404-454, VERIFIED) and total ascender-descender band 388-471; size STRONG +-10 %. Lowercase only so no cap height."}
+  subheadline: {text: "two habits. one simple tracker", font_size_est_px: 46, max_width_px: 660}
+  ctas:
+    - {label: "Download Now", role: primary, style: "glass-ish ultramarine pill with 1 px light border and blue glow shadow, white bold label", height_px: 70, radius: "pill (full)"}
+    - {label: "App Store badge (nav)", role: secondary, style: "Apple glyph + 'Download on the App Store' text, no container", height_px: 30, radius: "n/a"}
+  nav: {style: "transparent-over-hero", height_px: 120, items: 3, cta_in_nav: "App Store badge (text lockup) + X, Instagram, Threads icons", logo: "'GO' monogram in a white-outlined pill (91x53 at x 291)"}
+  fold: "At y=1080 the hero ends in a dim gradient with a 9-item laurel strip (y 950-990) and a purple glow at the bottom centre which transitions into the 'As seen on' press row at y~1123."
+typography:
+  display: {classification: "rounded-sans", character: "friendly geometric rounded grotesque, very heavy in hero (bold), tight; the section H2s are bold; a contrasting serif is used only inside the 'Editors' Choice' mark and the 'Watch' word", weight_est: "bold-extrabold (700-800) for headlines, light (300) for the tagline", tracking: tight, case: "lowercase hero, Title Case H2s"}
+  body: {classification: "geometric-sans", size_est_px: 22, line_height_est: 37, color: "#ffffff on #0e0e0f (full white, not softened)"}
+  accents:
+    - "serif bold 'Watch' paired with sans 'those steps.' in one line (display contrast)"
+    - "yellow #f2f82e highlight line ('Reward those goals.') and yellow inline link (Apple App Store Award Finalist for 2025)"
+    - "light-weight ampersand '&' in the hero headline"
+    - "serif 'Editors' Choice' lockups"
+    - "tracked uppercase micro-labels in laurels ('APP OF THE DAY') and 'DESIGNED BY HUMANS, NOT ALGORITHMS.' on the footer art"
+  scale_observed_px: [330, 100, 80, 60, 46, 36, 28, 22, 18, 13]
+  candidate_fonts:
+    - {name: "Google Sans / Product Sans-like geometric (candidate only)", reason: "double-storey 'a', round dots, geometric 'G' and flat-terminal 't' resemble Google-family geometric sans; unverifiable from a raster."}
+  confidence: "STRONG for classes; UNKNOWN for families"
+color:
+  background: ["#0e0e0f page body (sampled at x=20, several y)", "#2454ff hero mid-blue", "#0c1640 hero top-left navy", "#0d163e / #3e3c77 hero bottom navy to violet", "#2048f7 -> #2915b4 footer band top to bottom"]
+  text: ["#ffffff all copy", "#f2f82e yellow highlights (sampled mean of glyph pixels, #f9fe10 on stars)", "grey ~#6a6a72 form placeholders"]
+  accents: ["electric ultramarine (#1f2fff to #2454ff) as the brand", "yellow #f2f82e for the 2nd emphasis", "orange-coral #ff5a3c in app UI numerals and road lines"]
+  gradients: ["hero: navy #0c1640 corners to #2454ff centre-right radial glow behind phone, violet #3e3c77 at the bottom centre", "testimonial section: left-to-right blue-to-black glow behind phone", "footer band: #2048f7 top to #2915b4 bottom"]
+  distribution: "Black page punctuated by three blue 'lit' zones (hero, testimonial, footer); yellow is spent only on a few words and the Editors' Choice laurel; every other card/surface is nearly black."
+  confidence: VERIFIED (sampled, JPEG +-3)
+layout:
+  container_px: 1170                    # FAQ list 377-1543; body copy 375-1545
+  content_width_px: 1170
+  grid: "centred single column for copy blocks and FAQ; hero is 2-col split (text 291-952, phone 980-1560); carousel two 592-px cards (350-942, 978-1571) with side arrows at x 287 and 1633; stats 4-up; award cards 6 visible at 260 px with 44 px gaps, bleeding off both viewport edges"
+  gutter_px: 44
+  section_padding_px: [177, 233]        # measured gaps between blocks
+  density_profile: "Densest = hero (nav, copy, phone, 2 big laurels, 9 small laurels in 1080 px) and the testimonial scene; airiest = the near-black copy blocks and FAQ."
+  rhythm: "Bright blue spectacle, dark quiet text, bright blue spectacle, dark utility (form, FAQ), final bright blue band; roughly alternating loud and quiet."
+sections:
+  - {order: 1, y: [0, 1010], type: hero, summary: "Left: 'Made for iPhone' pill label, 'steps & water' headline, 'two habits. one simple tracker' tagline, Download Now button, App Store Award + Editors' Choice laurels. Right: hand-held iPhone with blue UI.", composition: "split text left / device right", why_here: "Product + Apple endorsement above the fold."}
+  - {order: 2, y: [940, 1010], type: awards-press, summary: "Nine laurel micro-badges (App of the Day, Accessibility, New & Noteworthy, Apps We Love, Updated for iOS 26...).", composition: "single row, 9 items, 1646 px wide", why_here: "Proof stack before any claim is made."}
+  - {order: 3, y: [1100, 1190], type: logo-wall, summary: "'AS SEEN ON' with Economic Times, Newsroom, Telegraph and three more press logos separated by hairlines.", composition: "centred row 445-1475", why_here: "Third-party validation."}
+  - {order: 4, y: [1380, 2210], type: product-showcase, summary: "'Watch those steps. Reward those goals.' (serif+sans, white + yellow) above a large cropped Apple Watch photo-render with 365 steps and yellow bar; faint concentric ring lines.", composition: "centred headline over device cropped by the section end", why_here: "Introduces the watch as a second device."}
+  - {order: 5, y: [2210, 2500], type: manifesto-statement, summary: "Three centred 22 px paragraphs about GO Club and the 2025 App Store Award finalist (yellow inline link).", composition: "centred text block 1170 px wide", why_here: "Explains in prose what the visuals show."}
+  - {order: 6, y: [2720, 3500], type: feature-tabs, summary: "'Features' H2 + carousel of two big rounded cards (phone water screen with 18% and watch hydration screen with 350 ml), arrows and 6 pagination dots.", composition: "2 visible cards + arrows + dots", why_here: "Feature tour for the water habit."}
+  - {order: 7, y: [3678, 4210], type: manifesto-statement, summary: "'What makes us stand out' with four paragraphs of centred copy (about 12 lines, 1160 px wide).", composition: "centred text wall", why_here: "Brand story and tone."}
+  - {order: 8, y: [4380, 5290], type: testimonial-single, summary: "Left: Editors' Choice lockup, 'What Our Users Say' H2, intro, 5 yellow stars, review headline 'They Cooked with This App!' + body + author 'slavaslaa' + 4 dots. Right: hand-held iPhone showing widgets. Blurred App Store icons float left and right.", composition: "split text left / device right on blue glow", why_here: "Social proof set inside a repeat of the hero device composition."}
+  - {order: 9, y: [5480, 5960], type: stats, summary: "Four stats (175+ countries, 55+ Categories, 500+ features, 4.7 Out of 5) over a horizontally bleeding carousel of 260x300 award cards (Top rated iOS app, App of the Day, Developer Spotlight, Apps We Love, Designed for Accessibility, WWDC keynote).", composition: "4-col stats + horizontal card strip", why_here: "Metrics and recognition compressed in one band."}
+  - {order: 10, y: [6180, 6700], type: other:contact-form, summary: "'We'd love to hear from You' form (Name, Email, Subject, message, SUBMIT) beside a dark greyscale map with 'Go Club' pin.", composition: "form left 378-909, map right 983-1540", why_here: "Support / contact."}
+  - {order: 11, y: [6890, 7750], type: faq, summary: "'Frequently Asked Questions' centred H2, six questions (first expanded), 118 px row pitch, hairline dividers, chevrons.", composition: "single 1166-px column", why_here: "Objections and privacy questions."}
+  - {order: 12, y: [7982, 8838], type: final-cta, summary: "Blue band: left 'together, every step forward' tagline + 'Built for all, Made in India' + copyright; right Terms, Privacy, X/Instagram/Threads icons, App Store badge; below, a 330 px white 'GO Club' wordmark over a flat-vector illustration of a runner on a bridge road at dusk, tagline 'DESIGNED BY HUMANS, NOT ALGORITHMS.'", composition: "footer links on top, giant wordmark + illustration bottom", why_here: "Brand sign-off; the footer is the final CTA."}
+visual_assets:
+  - {type: device-mockup, where: "hero (hand + iPhone), testimonial (hand + iPhone with widgets)", purpose: "Show real UI in a human context", essential: true, creation_hypothesis: "3D-rendered or composited stock-hand photographs with screen UI mapped in post, blue rim lighting", implementation_candidates: ["pre-rendered PNG/WebP/AVIF cutouts", "Spline or Blender render exported to image"], confidence: "STRONG that they are raster composites; WEAK on tooling"}
+  - {type: device-mockup, where: "Apple Watch (hero strip, features carousel)", purpose: "Second device", essential: true, creation_hypothesis: "Product render with screen overlay", implementation_candidates: ["PNG with transparency"], confidence: STRONG}
+  - {type: glass-3d, where: "App Store icon blurred floating (testimonial), laurel badges", purpose: "Depth and Apple association", essential: false, creation_hypothesis: "3D app-store icon rendered with strong depth-of-field blur", implementation_candidates: ["PNG with CSS blur or pre-blurred raster"], confidence: WEAK}
+  - {type: vector-illustration, where: "footer band runner + bridge + skyline", purpose: "Emotional sign-off, human warmth", essential: true, creation_hypothesis: "Flat vector / halftone illustration in a 3-tone blue + orange palette", implementation_candidates: ["SVG or high-res PNG"], confidence: STRONG}
+  - {type: logo-wall, where: "As seen on row", purpose: "Press proof", essential: false, creation_hypothesis: "Monochrome white SVG logos", implementation_candidates: ["SVG"], confidence: STRONG}
+  - {type: light-effects, where: "hero radial glow, testimonial glow, button glow", purpose: "Make the blue look emissive", essential: true, creation_hypothesis: "Large blurred radial gradients and a box-shadow glow", implementation_candidates: ["CSS radial-gradient + blur"], confidence: STRONG}
+surfaces:
+  radii_px: [999, 28, 24, 36, 4]        # pill button 999, award cards ~28, carousel cards ~36 (estimated, +-4), form inputs ~4
+  shadows: "Hero button: blue glow below (0 12px 24px rgba blue ~35 %); device art carries its own baked shadow/rim light; no card shadows on the dark page."
+  borders: "1 px light border on hero button; 1 px #333-ish borders on form fields; hairline dividers in FAQ."
+  glass: "Slight frosted look on the carousel overlay chip ('Memobottle/Huel/Stanley') and the hero button; weak."
+  textures: "Faint concentric ring lines around the watch (barely visible), halftone dots in footer illustration."
+motion:
+  observed: false
+  inferred:
+    - {pattern: "carousel with autoplay or arrows", evidence: "arrow buttons and 6 pagination dots under Features; 4 dots under reviews", confidence: STRONG}
+    - {pattern: "accordion FAQ", evidence: "first row expanded, chevrons on others", confidence: STRONG}
+    - {pattern: "horizontal drift of award cards", evidence: "cards bleed off both viewport edges with the first partly cut (orange)", confidence: WEAK}
+    - {pattern: "floating/blurred App Store icons likely parallax", evidence: "depth blur at x 0-190 and 1640-1920", confidence: WEAK}
+capture_artifacts:
+  - "Header appears only in t01 (transparent over hero); no repeated sticky bar in later tiles (WEAK)."
+  - "The hero background is darker at the left/top corners and bottom; no blank blocks or missing images found."
+  - "Award-card strip is cropped at both page edges and the first card is cut: a horizontally scrolling carousel captured mid-position."
+copy:
+  headline_formula: "Short lowercase pair 'X & Y' + 'two habits. one simple tracker'; section H2s as plain Title Case labels (Features, What makes us stand out, What Our Users Say, Frequently Asked Questions) except the imperative 'Watch those steps. Reward those goals.'"
+  voice: "Warm, plain, team-voice ('our own team', 'Nothing loud. Nothing bloated. Just a calm companion.'), with a mildly slangy review ('They Cooked with This App!')."
+  cta_language: ["Download Now", "Download on the App Store", "SUBMIT"]
+  proof_devices: ["App Store Award 2025 Finalist laurel", "Editors' Choice laurel", "9 Apple feature badges", "press logos (Economic Times, Newsroom, Telegraph...)", "175+ countries, 55+ categories, 500+ features, 4.7 out of 5", "6 award cards", "5-star user review with handle", "Made in India / human-made claim"]
+  narrative_arc: "Apple-endorsed promise, press proof, watch hero, features, philosophy, user review, numbers and awards, support, FAQ, human-made sign-off."
+signature_moves:
+  - "Blue emissive glow as the brand; every visual is a device lit by that blue against near-black."
+  - "Hand-held iPhone at 20 degree tilt, cropped by the section edge, used twice (hero and testimonial) so the page bookends the product."
+  - "Awards as primary content: laurel row, large Apple badges, stats, a 6-card award strip."
+  - "Giant 330 px 'GO Club' wordmark over a flat-vector runner illustration in the footer."
+  - "Yellow as the only second colour."
+expensive_because:
+  - "Rich photographic/3D device art with real rim lighting and depth-of-field blur."
+  - "Deep black body gives the blue and yellow maximum luminance contrast."
+  - "Apple's own badges and laurels act as credibility shorthand."
+  - "The footer illustration and 330 px wordmark add an ownable ending."
+removable_without_harm:
+  - "'What makes us stand out' text wall (about 520 px of centred copy duplicating the preceding paragraph block)."
+  - "Greyscale map and contact form (low value for a conversion page)."
+  - "Several of the 9 hero laurel micro-badges (only 2-3 need to be legible)."
+  - "Features carousel dots/arrows can be shortened."
+essential_to_identity:
+  - "Ultramarine light + near-black."
+  - "Hand-held iPhone and Apple Watch renders."
+  - "Footer GO Club wordmark + runner illustration."
+weaknesses:
+  - "Hero is overloaded: nav, 3 text tiers, CTA, 2 large laurels, 9 micro laurels and a glowing phone compete; the laurel strip is mostly illegible at 14-18 px."
+  - "Two copy walls (y 2210-2490 and 3678-4210) are full-white 22 px body on black, long and generic; they repeat what the visuals show."
+  - "Body copy pure white #ffffff on #0e0e0f at 22 px is harsh; no hierarchy of greys."
+  - "Contact form and map are dead-weight near the end, stealing attention from the FAQ and final CTA; the final CTA itself is only a small App Store badge in the footer, no big button."
+  - "Typography mixes three voices (rounded sans, geometric light, bold serif for 'Watch' and Editors' Choice) without a clear rule."
+  - "Hero and testimonial use stock-feeling hand + phone composite; the blur App Store icons look decorative."
+reusable_principles:
+  - "Pick one emissive brand hue and show devices lit by it against near-black to get cinematic contrast without a second palette."
+  - "Place Apple-style badges and laurels in the first screenful and again as stats + card strip so proof scales with scroll."
+  - "Bookend the page with the same hand-held device composition (hero and review) to link promise and proof."
+  - "Close with an oversized wordmark over an illustration to give the footer a memorable end."
+  - "Alternate lit (blue) scenes with quiet dark text and utility sections to pace the page."
+reference_specific:
+  - "Apple Editors' Choice / App Store Award identity."
+  - "Indian-made/human-made 'Designed by humans, not algorithms' positioning."
+  - "Steps + hydration dual-habit concept (bar chart + bottle UI)."
+implementation_complexity: high
+observation_ids: ["OBS-006-001 to OBS-006-041 (research/analysts/A3-batch.md)"]
+limitations:
+  - "Fonts unknown; motion not provable from a still."
+  - "Exact radii of carousel cards estimated from tiles (+-6 px)."
+  - "Hero glow and rim lighting are baked into raster art; whether CSS or image cannot be separated."

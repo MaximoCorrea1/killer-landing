@@ -1,0 +1,14 @@
+{
+  "name": "killer-landing",
+  "version": "1.1.0",
+  "description": "Three skills that make Claude build landing pages that look art-directed, not generated: a creative-director orchestrator (killer-landing), assets and art direction (killer-visuals), and motion (killer-motion), with screenshot QA and an independent review loop.",
+  "author": {
+    "name": "Maximo Correa",
+    "url": "https://github.com/MaximoCorrea1"
+  },
+  "homepage": "https://github.com/MaximoCorrea1/killer-landing",
+  "repository": "https://github.com/MaximoCorrea1/killer-landing",
+  "license": "MIT",
+  "keywords": ["landing-page", "design", "art-direction", "web-design", "motion", "skills"],
+  "skills": "./skills"
+}

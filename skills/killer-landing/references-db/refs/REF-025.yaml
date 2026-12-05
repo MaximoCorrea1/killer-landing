@@ -1,0 +1,95 @@
+id: REF-025
+identity:
+  site: "CentryAI (concept, portrait crop)"
+  site_confidence: VERIFIED
+  url: null
+  category: ai-saas
+  source_type: design-concept
+  files: {original: "HYCNZ8mbgAA1UtR.jfif", tiles_dir: "research/tiles/REF-025", overview: "research/overviews/REF-025_overview.jpg", crops: ["research/crops/REF-025/REF-025_stats_card.png", "research/crops/REF-025/REF-025_howit_cards_start.png"]}
+  viewport: {width_css: 1440, confidence: WEAK (frame width 608 px = 0.422x of a 1440 artboard, derived from headline cap ratio)}
+  page_height_px: 1200
+aesthetic:
+  primary: [clean-light-saas, apple-product-marketing]
+  secondary: [glass-3d]
+  mode: light
+  one_line: "The CentryAI hero reduced to 0.42x with the stats strip and the start of a stepper section below it; neutral paper, white surfaces, 220 px pauses."
+hero:
+  composition: centered-stack-over-product
+  alignment: center
+  dominant_focal_point: "Dark phone under the headline"
+  eye_path: ["Headline", "Store badges", "Phone"]
+  headline: {text: "Forgotten subscriptions? Never again.", lines: 2, cap_height_px: 20, font_size_est_px: 67, line_height_est: 1.0, max_width_px: 718, confidence: "STRONG: cap 20 px at 0.422x = ~47 @1440, matching REF-024"}
+  subheadline: {text: "CentryAI scans your Gmail or iCloud inbox...", font_size_est_px: 22, max_width_px: 614}
+  ctas: [{label: "Google Play / App Store badges", role: primary, style: "as REF-024", height_px: 64, radius: "~32"}, {label: "Download app", role: primary, style: "blue pill in nav", height_px: 54, radius: "full"}]
+  nav: {style: floating-pill, height_px: 58, items: 6, cta_in_nav: "blue Download app pill", logo: "shield + CentryAI"}
+  fold: "Hero block y60-497 at 0.422x (~1036 px @1440) then a 92 px pause to the stats section."
+typography:
+  display: {classification: grotesque, character: "tight, medium weight, LH 1.0", weight_est: "500-600", tracking: tight, case: "sentence case"}
+  body: {classification: grotesque, size_est_px: 22, line_height_est: 1.3, color: "grey"}
+  accents: ["stat numerals about 90 px @1440 with grey + and $ affixes", "eyebrows about 19 px @1440 (By the numbers, How it works)"]
+  scale_observed_px: [90, 67, 49, 22, 19]
+  candidate_fonts: []
+  confidence: "WEAK (all values derived from 0.422x scale)"
+color:
+  background: ["#f6f6f6 page", "#d9dde7 canvas", "white surfaces"]
+  text: ["near-black", "grey sub"]
+  accents: ["peach glow top-right of stats card", "blue glow bottom-left", "red Zombie spend chip", "green Email-only scan chip"]
+  gradients: ["corner glows inside the stats card and below the stepper card"]
+  distribution: "Neutral paper with colour confined to chips and glows."
+  confidence: VERIFIED (sampled)
+layout:
+  container_px: 1440
+  content_width_px: 1277
+  grid: "stats card x95-634 at 0.422x (about 1277 px @1440) in 4 equal columns; stepper cards 276 / 125 / 125 px at 0.422x"
+  gutter_px: 0
+  section_padding_px: [92, 225]
+  density_profile: "Dense stats card, airy gaps"
+  rhythm: "hero > 92 px > eyebrow+H2 > stats card > 220 px > eyebrow+H2 > stepper"
+sections:
+  - {order: 1, y: [60, 497], type: hero, summary: "Full REF-024 hero at 0.422x", composition: "centred stack over product", why_here: "Opening"}
+  - {order: 2, y: [536, 752], type: stats, summary: "By the numbers: Small leaks. Big savings.; four stats 90+, $47, 18, 0 with proof chips", composition: "centred H2 over one 4-column card", why_here: "Quantify the problem and remove fear (0 bank accounts)"}
+  - {order: 3, y: [841, 1200], type: how-it-works-steps, summary: "Up and running in 3 minutes.; expanded step 1 and two collapsed steps with ghost numerals", composition: "stepper cards", why_here: "Reduce perceived effort"}
+visual_assets:
+  - {type: device-mockup, where: "hero", purpose: "as REF-024", essential: true, creation_hypothesis: "as REF-024", implementation_candidates: ["static WebP"], confidence: STRONG}
+  - {type: product-ui-html, where: "step 1 mini UI Connect your inbox", purpose: "show the first action", essential: true, creation_hypothesis: "designed HTML card with Gmail/iCloud rows", implementation_candidates: ["HTML component"], confidence: STRONG}
+  - {type: icon-set-3d, where: "stats service tiles", purpose: "show supported services", essential: false, creation_hypothesis: "3D tile renders", implementation_candidates: ["PNG sprites"], confidence: STRONG}
+surfaces: {radii_px: [14, 20], shadows: "very soft, near invisible", borders: "none; separation by white on #f6f6f6", glass: "none", textures: "none"}
+motion:
+  observed: false
+  inferred:
+    - {pattern: "accordion/auto-advancing stepper", evidence: "progress dashes (one dark, two grey) on card 1 and collapsed cards with ghost numerals", confidence: WEAK}
+capture_artifacts: ["canvas around a 608 px page frame", "crop ends inside the stepper"]
+copy:
+  headline_formula: "Short noun phrase. Short result phrase."
+  voice: "plain, quantified"
+  cta_language: ["Download app"]
+  proof_devices: ["90+ services", "$47 average monthly waste", "18 languages", "0 bank accounts required"]
+  narrative_arc: "Hero > numbers > how it works"
+signature_moves:
+  - "Stat plus micro-proof chip pairing"
+  - "Zero as a trust statistic"
+  - "Grey affixes (+, $) so digits lead"
+expensive_because:
+  - "paper-on-paper surfaces and restrained shadows"
+  - "typographic detail in the numerals"
+removable_without_harm:
+  - "corner glow on the stats card"
+essential_to_identity:
+  - "stat strip with proof chips"
+  - "tight headline carried down the page"
+weaknesses:
+  - "White on #f6f6f6 is a 1-2 point value difference; reads washed out"
+  - "Eyebrows tiny (about 19 px @1440, WEAK)"
+  - "Stepper motion cannot be verified"
+reusable_principles:
+  - "Pair every big number with a one-line proof chip"
+  - "State a zero (no bank account) as a metric"
+  - "Use 215-225 px section pauses at 1440 when sections are sparse"
+reference_specific:
+  - "inbox and subscription vocabulary"
+implementation_complexity: medium
+observation_ids: [OBS-025-001, OBS-025-002, OBS-025-003, OBS-025-004, OBS-025-005, OBS-025-006, OBS-025-007, OBS-025-008, OBS-025-009, OBS-025-010, OBS-025-011, OBS-025-012, OBS-025-013, OBS-025-014]
+limitations:
+  - "Design concept; portrait crop at 0.422x, so all px are WEAK"
+  - "CROSS-LINK: hero identical to REF-024 (analyse there); REF-026 continues this page downward from the same How it works heading. This variant adds the stats strip and the stepper start (proof row, mid-page section, portrait crop)."
+  - "INVENTORY CORRECTION: 2 tiles exist in research/tiles/REF-025; the crop covers hero, stats and the start of how-it-works"

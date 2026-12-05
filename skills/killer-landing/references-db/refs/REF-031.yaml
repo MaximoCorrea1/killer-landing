@@ -1,0 +1,88 @@
+id: REF-031
+identity:
+  site: "Paywize (concept)"
+  site_confidence: VERIFIED
+  url: null
+  category: fintech-payments
+  source_type: design-concept
+  files: {original: "827d4e7372865bb44e56e682ef53b923.jpg", tiles_dir: null, overview: null, crops: ["research/crops/REF-031/REF-031_headline_form.png", "research/crops/REF-031/REF-031_clouds_right.png", "research/crops/REF-031/REF-031_grid_bottom.png"]}
+  viewport: {width_css: 1440, confidence: WEAK (693 px panel of a 735 px shot normalized x2.08; not a viewport)}
+  page_height_px: 523
+aesthetic:
+  primary: [atmospheric-sky]
+  secondary: [clean-light-saas, painterly-illustrative]
+  mode: light
+  one_line: "A deep-to-light blue sky panel with four anime-style illustrated clouds, a light two-line headline and a white email pill with a black Sign up button."
+hero:
+  composition: input-cta-hero
+  alignment: center
+  dominant_focal_point: "White email pill beneath the headline"
+  eye_path: ["Headline Make Better Payments Fast and Secure", "White email pill with black Sign up", "Large cloud at upper right"]
+  headline: {text: "Make Better Payments Fast and Secure", lines: 2, cap_height_px: 21, font_size_est_px: 30, line_height_est: 1.3, max_width_px: 424, confidence: "WEAK: thin strokes under-detected; ~60 px @1440"}
+  subheadline: {text: "none", font_size_est_px: 0, max_width_px: 0}
+  ctas: [{label: "Sign up (inside email pill)", role: primary, style: "black pill 58x27 inside white pill 248x35", height_px: 35, radius: "full"}, {label: "Sign up (nav)", role: primary, style: "black pill", height_px: 26, radius: "full"}, {label: "Log in", role: secondary, style: "translucent outlined pill", height_px: 26, radius: "full"}]
+  nav: {style: full-width-bar, height_px: 40, items: 4, cta_in_nav: "black Sign up plus glass Log in", logo: "black rounded square with white arrow glyph + Paywize"}
+  fold: "Panel ends at y503; the lower 35 percent of the panel is empty sky."
+typography:
+  display: {classification: geometric-sans, character: "light weight, round, loose leading", weight_est: "300-400", tracking: normal, case: "Title Case"}
+  body: {classification: geometric-sans, size_est_px: 11, line_height_est: 1.3, color: "white"}
+  accents: ["announcement badge Paywize raises $1M in pre-seed"]
+  scale_observed_px: [30, 14, 11, 9]
+  candidate_fonts: []
+  confidence: "WEAK (small shot)"
+color:
+  background: ["panel #015acc top (H214 S100)", "#077fe8 y200", "#1f97ed y300", "#55b9f0 bottom (H201 S65)", "#ffffff margin"]
+  text: ["#ffffff headline and nav"]
+  accents: ["black #020202 logo and Sign up", "white pill field"]
+  gradients: ["vertical deep-to-light blue with a faint square grid on the lower sky"]
+  distribution: "91 percent blue-hue pixels; white and black are the only other colours."
+  confidence: VERIFIED (sampled)
+layout:
+  container_px: 693
+  content_width_px: 424
+  grid: "centred axis x365; clouds at upper right, left, bottom right and far right"
+  gutter_px: 0
+  section_padding_px: [0, 0]
+  density_profile: "Sparse: one centred cluster in the upper-middle, empty lower third"
+  rhythm: "badge y176, headline y224-298, email y309-344, empty to y503"
+sections:
+  - {order: 1, y: [20, 503], type: hero, summary: "Nav, funding badge, headline, email pill, clouds, grid", composition: "centred input hero", why_here: "Single hero"}
+visual_assets:
+  - {type: painterly-illustration, where: "four clouds", purpose: "Personality and atmosphere", essential: true, creation_hypothesis: "illustrated or AI-generated anime-style cloud art with ragged shadows", implementation_candidates: ["PNG/WebP cloud cut-outs"], confidence: WEAK}
+  - {type: grid-paper-texture, where: "lower sky", purpose: "tech overlay", essential: false, creation_hypothesis: "faint CSS grid", implementation_candidates: ["CSS repeating gradients"], confidence: STRONG}
+surfaces: {radii_px: [22, 999], shadows: "none visible", borders: "1 px translucent on glass pills", glass: "translucent Log in and badge pills", textures: "grid, illustrated clouds"}
+motion:
+  observed: false
+  inferred: []
+capture_artifacts: ["white margin frame around the panel", "no content below the CTA"]
+copy:
+  headline_formula: "Make Better [noun] Fast and Secure"
+  voice: "generic fintech"
+  cta_language: ["Sign up", "Log in"]
+  proof_devices: ["Paywize raises $1M in pre-seed badge"]
+  narrative_arc: "News hook > promise > sign up"
+signature_moves:
+  - "White capture pill as the highest-contrast object on deep blue"
+  - "Illustrated clouds at the edges"
+expensive_because:
+  - "restraint and generous empty sky"
+removable_without_harm:
+  - "grid overlay; nothing else is left"
+essential_to_identity:
+  - "white pill on deep blue; sky"
+weaknesses:
+  - "Nothing under the CTA: no product, proof or idea"
+  - "Leading about 1.3 reads template-like next to the tight 0.9-1.05 of stronger heroes"
+  - "Anime cloud art has no connection to payments"
+  - "Headline shares structure with REF-019 (shared brief)"
+reusable_principles:
+  - "A white input pill with a black inner button is unmistakable on a saturated blue"
+  - "A funding or news badge above the headline gives a reason to look"
+reference_specific:
+  - "Paywize brand mark and funding badge"
+implementation_complexity: low
+observation_ids: [OBS-031-001, OBS-031-002, OBS-031-003, OBS-031-004, OBS-031-005, OBS-031-006, OBS-031-007, OBS-031-008, OBS-031-009, OBS-031-010, OBS-031-011, OBS-031-012]
+limitations:
+  - "Design concept; hero only; no responsive proof"
+  - "CROSS-LINK: headline and email-pill hero mirror REF-019/030 (Gabrun); treat both as one template lineage"
+  - "Sizes WEAK"

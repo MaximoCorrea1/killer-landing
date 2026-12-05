@@ -1,0 +1,95 @@
+id: REF-033
+identity:
+  site: "Monopol (concept)"
+  site_confidence: VERIFIED (headline reads Meet Monopol)
+  url: null
+  category: productivity
+  source_type: design-concept
+  files: {original: "c7d81e93ed7b378827092ea5b920b4c8.jpg", tiles_dir: null, overview: null, crops: ["research/crops/REF-033/REF-033_bento_cards.png", "research/crops/REF-033/REF-033_nav_cta.png", "research/crops/REF-033/REF-033_glass_cube_ghost.png"]}
+  viewport: {width_css: 1440, confidence: WEAK (1199 px concept crop normalized x1.2; not a viewport)}
+  page_height_px: 857
+aesthetic:
+  primary: [atmospheric-sky, glass-3d]
+  secondary: [clean-light-saas]
+  mode: light
+  one_line: "A sky blue that dissolves into white, a black glossy pill nav, white headline over a ghost 3D glass block and a bento of white widget cards at the fold."
+hero:
+  composition: bento-hero
+  alignment: center
+  dominant_focal_point: "Black glossy nav pill, then the white headline"
+  eye_path: ["Black nav pill", "White headline The product team's secret weapon, Meet Monopol!", "Bento cards with 42% and 10X numerals"]
+  headline: {text: "The product team's secret weapon, Meet Monopol!", lines: 2, cap_height_px: 41, font_size_est_px: 59, line_height_est: 1.02, max_width_px: 660, confidence: "VERIFIED cap/width at 1199 px; ~70 px @1440 WEAK"}
+  subheadline: {text: "Organize, prioritize and control track your tasks more efficiently in our trusted platform", font_size_est_px: 15, max_width_px: 468}
+  ctas: [{label: "Apply for Beta", role: primary, style: "black pill #353535, 120x40", height_px: 40, radius: "full"}, {label: "How it works", role: secondary, style: "glass-white pill with glow, 110x39", height_px: 39, radius: "full"}, {label: "Join Beta", role: primary, style: "light-glow pill in the nav", height_px: 36, radius: "full"}]
+  nav: {style: dark-pill, height_px: 54, items: 5, cta_in_nav: "Join Beta glow pill plus dark Sign in", logo: "blocky light-blue pixel logo"}
+  fold: "Bento starts at y428 (50 percent of height) and ends ~y763; proof line at y813."
+typography:
+  display: {classification: neo-grotesque, character: "medium weight, tight, LH 1.0", weight_est: "500", tracking: tight, case: "sentence case with a trailing exclamation"}
+  body: {classification: neo-grotesque, size_est_px: 15, line_height_est: 1.4, color: "white on blue, 2.1:1"}
+  accents: ["numerals 42% and 10X at cap 47 in black", "range ratio label in blue", "shortcut key chips"]
+  scale_observed_px: [67, 59, 24, 15, 13, 11]
+  candidate_fonts: []
+  confidence: "STRONG sizes on the concept crop; UNKNOWN family"
+color:
+  background: ["#49a8f4 top", "#7ec6fd y400", "#b4dffd y600", "#f8fbff bottom"]
+  text: ["#ffffff on blue", "#000000 numerals on white", "grey card copy"]
+  accents: ["black #242424 to #060606 nav pill", "orange #f88727 integration icon", "blue toggle"]
+  gradients: ["vertical blue to near-white, saturation S70 to S3"]
+  distribution: "50 percent blue-hue pixels; white cards; black nav and button; one orange icon in the UI."
+  confidence: VERIFIED (sampled)
+layout:
+  container_px: 1199
+  content_width_px: 850
+  grid: "nav x172-1022; bento x180-1018 as a 3-column bento (tall left card, two middle stacked, tall right) plus a full-width shortcut bar"
+  gutter_px: 8
+  section_padding_px: [8, 111]
+  density_profile: "Open top, dense bento lower half"
+  rhythm: "nav y21-75, headline y197-309, sub y325, buttons y360-400, bento y428-763, proof y813"
+sections:
+  - {order: 1, y: [0, 857], type: hero, summary: "Nav, headline, sub, two CTAs, bento of five widget cards, one-line proof", composition: "bento hero over a gradient that fades to white", why_here: "First screen complete"}
+visual_assets:
+  - {type: glass-3d, where: "ghost block behind headline and CTAs", purpose: "depth at about 10 percent contrast", essential: false, creation_hypothesis: "3D render of a die/domino block with studs, tonal-lighter than the gradient", implementation_candidates: ["pre-rendered PNG with low opacity", "CSS blend layer"], confidence: WEAK}
+  - {type: product-ui-html, where: "bento cards", purpose: "Show productivity widgets", essential: true, creation_hypothesis: "designed HTML cards", implementation_candidates: ["HTML/CSS bento grid"], confidence: STRONG}
+surfaces: {radii_px: [20, 999], shadows: "soft glow shadow under white cards; heavy drop shadow under the nav pill", borders: "1 px pale blue on cards", glass: "glass-white secondary CTA and glow pill", textures: "dot pattern in the 10X card"}
+motion:
+  observed: false
+  inferred:
+    - {pattern: "toggle and range controls look interactive", evidence: "blue toggle, Configure button, Range Ratio label", confidence: WEAK}
+capture_artifacts: ["full-bleed concept crop", "gradient to white at the bottom as the page handoff"]
+copy:
+  headline_formula: "The [team]'s secret weapon, Meet [Brand]!"
+  voice: "hype, exclamation"
+  cta_language: ["Apply for Beta", "How it works", "Join Beta", "Sign in"]
+  proof_devices: ["More than 20,000 users already joined!", "03 active integrations", "42 percent focus statistic"]
+  narrative_arc: "Claim > product widgets > count of users"
+signature_moves:
+  - "Blue dissolves into the white page behind a bento that overlaps the hero"
+  - "Black glossy pill nav on blue"
+  - "Ghost glass block adds depth without competing"
+expensive_because:
+  - "gradient handoff to white"
+  - "clean white cards with pale-blue borders"
+removable_without_harm:
+  - "Shortcut Keys bar"
+  - "ghost block if it cannot be rendered cheaply"
+essential_to_identity:
+  - "gradient to white handoff"
+  - "bento at the fold"
+  - "black pill nav"
+weaknesses:
+  - "White headline 2.5:1 and sub 2.1:1"
+  - "Numerals (cap 47) outweigh the headline (cap 41); scale clash"
+  - "No dominant card in the bento; widgets are productivity clichés"
+  - "Copy errors and filler ('control track', run-on integration blurb)"
+reusable_principles:
+  - "Let a saturated gradient fall to near-white so the product cards sit on a quiet field"
+  - "Overlap the bento with the hero bottom so the fold cuts through product"
+  - "End the first screen with one sentence of proof"
+reference_specific:
+  - "widget content: Zapier-style integration, focus ratio, shortcuts"
+implementation_complexity: medium
+observation_ids: [OBS-033-001, OBS-033-002, OBS-033-003, OBS-033-004, OBS-033-005, OBS-033-006, OBS-033-007, OBS-033-008, OBS-033-009, OBS-033-010, OBS-033-011, OBS-033-012, OBS-033-013]
+limitations:
+  - "Design concept; static; no responsive proof"
+  - "Ghost block is barely visible; its form is partly inferred"
+  - "Sizes WEAK"

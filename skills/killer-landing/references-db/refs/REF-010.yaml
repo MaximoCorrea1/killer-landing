@@ -1,0 +1,168 @@
+id: REF-010
+identity:
+  site: "Raycast"
+  site_confidence: VERIFIED   # wordmark "Raycast" in nav, footer and copy; inventory matches
+  url: "raycast.com"          # visible text "ray.so" in footer; raycast.com visible in clipboard-history demo list (https://raycast.com)
+  category: "productivity"    # macOS launcher / productivity tool; dev-tool secondary
+  source_type: live-capture
+  files:
+    original: "full-page-screenshot (9).jpeg"
+    tiles_dir: "research/tiles/REF-010"
+    overview: "research/overviews/REF-010_overview.jpg"
+    crops:
+      - "research/crops/REF-010/REF-010_nav-hero_y0-1000.jpg"
+      - "research/crops/REF-010/REF-010_clipboard-demo_y1380-2300.jpg"
+      - "research/crops/REF-010/REF-010_extension-carousel_y3490-4300.jpg"
+      - "research/crops/REF-010/REF-010_ai-bento_y4780-6120.jpg"
+      - "research/crops/REF-010/REF-010_testimonials_y6500-7180.jpg"
+      - "research/crops/REF-010/REF-010_automation-bento_y7600-8340.jpg"
+      - "research/crops/REF-010/REF-010_notes-whatelse_y8700-9300.jpg"
+      - "research/crops/REF-010/REF-010_community-video_y9500-10340.jpg"
+      - "research/crops/REF-010/REF-010_dev-grid_y10560-13300.jpg"
+      - "research/crops/REF-010/REF-010_keyboard-cta-footer_y13600-15100.jpg"
+  viewport: {width_css: 1920, confidence: STRONG}
+  page_height_px: 16028       # VERIFIED (PIL image size)
+aesthetic:
+  primary: [dark-technical, monochrome]
+  secondary: [glass-3d]
+  mode: dark
+  one_line: "A near-black developer-tool page where all colour lives inside imagery: red diagonal slashes, brand-tinted cards and blueprint isometrics, framed by tiny two-tone type and enormous voids."
+hero:
+  composition: "centered-stack-atmospheric"
+  alignment: center
+  dominant_focal_point: "Red grain-edged diagonal slashes behind a 64 px white two-line headline."
+  eye_path: ["red slashes + white headline (y220-730)", "light 'Download for Mac' button (y784-818)", "outlined 'Introducing Raycast MCP' pill (y922-954)"]
+  headline:
+    text: "Your shortcut to everything."
+    lines: 2
+    cap_height_px: 47
+    font_size_est_px: 64
+    line_height_est: 1.0
+    max_width_px: 472
+    confidence: "STRONG (cap 47 px VERIFIED by PIL; size = cap/0.73, +-8%)"
+  subheadline: {text: "A collection of powerful productivity tools all within an extendable launcher. Fast, ergonomic and reliable.", font_size_est_px: 18, max_width_px: 464}
+  ctas:
+    - {label: "Download for Mac", role: primary, style: "light grey button (#e3e3e3) with Apple glyph, subtle inset border", height_px: 35, radius: "~8"}
+    - {label: "Download (nav)", role: primary, style: "same light button in nav", height_px: 36, radius: "~8"}
+    - {label: "Introducing Raycast MCP ->", role: secondary, style: "outlined pill, red-tinted border, 224x32", height_px: 32, radius: "full"}
+  nav: {style: "floating-pill", height_px: 76, items: 10, cta_in_nav: "Download (light button, right)", logo: "red radial mark + 'Raycast' wordmark"}
+  fold: "y=1080 sits in 126 px of empty black below the MCP pill. No product visual above the fold; first product screenshot starts at y1515, 435 px below it."
+typography:
+  display: {classification: "neo-grotesque", character: "Inter-like grotesque, semibold at hero, light/regular at the developer section", weight_est: "600 (hero) / 400 (dev section)", tracking: tight, case: "sentence"}
+  body: {classification: "neo-grotesque", size_est_px: 15, line_height_est: 1.5, color: "#9a9a9c footer / #6c6d6f lead / #fff titles"}
+  accents:
+    - "monospace 12-14 px for eyebrows ('AI AGENT'), OS notes, counts (37k members), developer copy and FIG_01..06 labels"
+    - "two-tone heading pattern: white lead sentence + grey follow-up sentence"
+    - "grey-to-white progressive highlight in running text (notes paragraph, testimonial quote)"
+  scale_observed_px: [64, 56, 33, 24, 22, 20, 18, 16, 15, 14, 12]
+  candidate_fonts:
+    - {name: "Inter (look-alike only, not confirmed)", reason: "single-storey-style 'a'/'t' cuts, open apertures and tabular numerals resemble Inter; cannot be verified from a still"}
+  confidence: "STRONG for classes, UNKNOWN for families"
+color:
+  background: ["#08090b whole page (VERIFIED at 7 sample points y500-15740)", "nav bar #0d0d0f", "cards #0f0c0f-#161719 (VERIFIED sampled)"]
+  text: ["#ffffff headings", "#6c6d6f secondary lead", "#9a9a9c footer links", "#e3e3e3 button fill"]
+  accents: ["brand red #ee0029 peak / #cd1536 mid (hero slashes, VERIFIED)", "blue #4888ff-#5088ff (dev illustrations)", "coral #FF6363 swatch in clipboard demo", "Spotify-green and Linear-indigo card tints"]
+  gradients:
+    - "hero slashes: red #ee0029 core to blue-violet shadow, grain/dither edges, diagonal 120 degrees"
+    - "extension cards: vertical radial tints per brand (indigo, blue, green)"
+    - "footer slashes #71000f dark red fading under footer"
+  distribution: "UI chrome is strictly monochrome; colour is spent only inside images: red slashes (hero, notes, community, footer), brand-tinted extension cards, and blue linework in the developer grid."
+  confidence: VERIFIED (sampled)
+layout:
+  container_px: 1204          # x358-1561 for nav, extension carousel, bento, community
+  content_width_px: 1204
+  grid: "centred 1204 container; AI block 1018 (451-1469); developer section on a visible 4-column blueprint grid with 356 px modules (x427/782/1138/1494); carousels bleed off the right edge"
+  gutter_px: 40
+  section_padding_px: [260, 520]
+  density_profile: "Sparse overall. Peaks: AI window + bento (y4970-6050), the developer grid (y10570-13300) and the footer. Roughly one third of the page height is empty black between blocks."
+  rhythm: "Repeating 'small centred two-tone heading -> large framed visual -> 260-520 px void' with two outliers: the left-aligned text/visual splits and the mono blueprint block."
+sections:
+  - {order: 1, y: [0, 1080], type: "hero", summary: "Floating nav, 64 px headline over red slashes, Download button, OS requirement mono lines, MCP pill.", composition: "centred stack over atmospheric graphic", why_here: "Brand mark (slashes) and one action before any product."}
+  - {order: 2, y: [1380, 2330], type: "product-showcase", summary: "'Take shortcuts, not detours.' + macOS desktop frame with Clipboard History launcher and a 5-icon dock-style switcher.", composition: "centred heading + 1204x737 framed screenshot + caption", why_here: "First proof the product exists."}
+  - {order: 3, y: [2780, 3260], type: "manifesto-statement", summary: "'It's not about saving time. It's about feeling like you're never wasting it.' left text with Download; right: dim keycap-tile grid (Fast, Ergonomic, Personal, Reliable 99.8%).", composition: "left text + right tile grid", why_here: "Brand values after the product proof."}
+  - {order: 4, y: [3500, 4310], type: "integrations", summary: "'There's an extension for that.' Tabs (Productivity, Engineering, Design, Writing) and a 4-card scroller (Linear, Google Translate, Spotify, Arc).", composition: "heading left + tabs right + card row bleeding off the right edge", why_here: "Ecosystem proof."}
+  - {order: 5, y: [4780, 6140], type: "feature-bento", summary: "AI AGENT eyebrow, 'Meet your new virtual assistant', chat window, then 2 half-width cards (Quick AI, AI Extensions).", composition: "1 wide + 2 half bento", why_here: "Newest, highest-value feature gets its own chapter."}
+  - {order: 6, y: [6530, 7180], type: "testimonial-single", summary: "'Built for professionals like you.' selector of three well-known people; active card Guillermo Rauch (CEO, Vercel) with favourite-feature chips and large quote.", composition: "centred selector + split detail/quote", why_here: "Name-brand proof after features."}
+  - {order: 7, y: [7630, 8330], type: "feature-bento", summary: "'Don't repeat yourself.' Snippets full-width card, Quicklinks and Hotkeys half cards.", composition: "1 wide + 2 half bento", why_here: "Automation features grouped as a power-user block."}
+  - {order: 8, y: [8780, 9280], type: "feature-alternating", summary: "'What else can Raycast do? It can take notes...' running text with progressive grey, Raycast Notes mock over red slashes.", composition: "left text, right visual", why_here: "Long-tail features as a sentence, not a grid."}
+  - {order: 9, y: [9540, 10340], type: "community", summary: "'Stay in the loop.' Slack and X cards with counts, YouTube thumbnail carousel and link.", composition: "two cards over red slashes + 5-thumb strip", why_here: "Retention/community before the developer pitch."}
+  - {order: 10, y: [10570, 13300], type: "other:developer-blueprint-grid", summary: "'Build the perfect tools.' six cells FIG_01-FIG_06 with blue isometric line illustrations and monospace copy; Read the docs / Get started links.", composition: "4-column blueprint grid, checkerboard text/illustration cells", why_here: "Second audience (extension developers) gets a different visual language."}
+  - {order: 11, y: [13610, 14500], type: "final-cta", summary: "Large dim keyboard graphic lit around C-V-B and Cmd, 'Take the short way. Download and use Raycast for free.' and the Download for Mac button.", composition: "centred keyboard over text", why_here: "Copy/paste metaphor closes the loop with 'shortcut'."}
+  - {order: 12, y: [14790, 16028], type: "footer", summary: "Red slashes rise behind a 6-column link footer (65 links, counted) and a newsletter form.", composition: "6-column link grid + newsletter row", why_here: "Reference/navigation layer."}
+visual_assets:
+  - {type: "abstract-shapes", where: "hero, notes mock, community, footer", purpose: "Brand mark and mood; the page's only saturated colour", essential: true, creation_hypothesis: "Rendered 3D/vector slashes with grain post-process, exported as raster or video loop", implementation_candidates: ["WebP/AVIF raster", "canvas/WebGL shader", "CSS gradients plus SVG noise"], confidence: WEAK}
+  - {type: "product-ui-html", where: "clipboard launcher, AI chat window, Quick AI list, snippets chat, hotkeys, notes", purpose: "Show product as live-looking UI", essential: true, creation_hypothesis: "HTML/CSS recreations of the app with typed-text and fade masks (cursor visible after 'tomorrow')", implementation_candidates: ["HTML/CSS components", "Lottie or video for typing", "screenshots"], confidence: WEAK}
+  - {type: "vector-illustration", where: "developer grid FIG_01-FIG_06 isometric outlines with blue fills", purpose: "Technical-manual feel and nostalgia hardware metaphors", essential: false, creation_hypothesis: "Isometric SVG/line renders", implementation_candidates: ["SVG", "Blender line render"], confidence: WEAK}
+  - {type: "icon-set-3d", where: "dock-style 5-icon feature switcher, keycaps", purpose: "Tactile controls", essential: false, creation_hypothesis: "CSS-rendered keys/buttons with gradients and shadows", implementation_candidates: ["CSS", "images"], confidence: WEAK}
+  - {type: "logo-wall", where: "extension cards (Linear, Translate, Spotify, Arc), testimonial chips", purpose: "Ecosystem proof via third-party marks", essential: true, creation_hypothesis: "Brand tiles", implementation_candidates: ["SVG"], confidence: STRONG}
+  - {type: "photography", where: "YouTube thumbnails (people, objects)", purpose: "Learning content", essential: false, creation_hypothesis: "Pulled video thumbs", implementation_candidates: ["img"], confidence: STRONG}
+surfaces:
+  radii_px: [20, 16, 8, 56, 12]   # cards ~20 (AI bento), extension cards ~16, buttons ~8, round arrow buttons full, nav ~16
+  shadows: "Almost none; separation by 1 px hairline borders (#161719 edge on #08090b) and subtle outer glows around framed screenshots (y~1430-2330)."
+  borders: "1px low-contrast hairlines on nav, frames, cards and the blueprint grid; gradient-fade hairline above testimonial detail (y6861)."
+  glass: "Dark translucent launcher windows with blurred red slashes visible behind them (clipboard window, notes mock)."
+  textures: "Grain/dither on slashes; dot-matrix texture inside blueprint cells."
+motion:
+  observed: false
+  inferred:
+    - {pattern: "scroll-triggered opacity reveal", evidence: "keyboard tile block (y2560-3250) and closing keyboard are captured at ~15-25% opacity; AI Extensions card is an empty dark panel", confidence: STRONG}
+    - {pattern: "progressive text highlight tied to scroll", evidence: "'What else can Raycast do?' paragraph has white first sentence and dim remainder; quote has white-highlighted middle", confidence: WEAK}
+    - {pattern: "typed-text demos", evidence: "Quick AI input shows caret after 'tomorrow'; clipboard filter shows caret", confidence: STRONG}
+    - {pattern: "horizontal carousels", evidence: "extension cards, testimonial selector and thumbnails cut at the edges with fade masks", confidence: STRONG}
+capture_artifacts:
+  - "Keyboard tile section (y~2560-3250) rendered at reduced opacity: reveal not fired (STRONG)."
+  - "AI Extensions card (x976-1469, y5535-6046) shows only an empty dark panel: art not loaded/revealed (STRONG)."
+  - "Notes mock partly faded (bottom of window)."
+  - "Nav not repeated in later tiles (no sticky visible)."
+copy:
+  headline_formula: "Short imperative or pronoun-led phrases ('Your shortcut to everything.', 'Take the short way.') with a grey follow-up sentence as a second voice."
+  voice: "Confident, terse, keyboard-literate; a little dry ('Stop playing Clipboard ping pong')."
+  cta_language: ["Download", "Download for Mac", "Learn more about Raycast AI ->", "Browse thousands more ->", "Read the docs", "Get started", "Subscribe"]
+  proof_devices: ["named people (CEO, Vercel; Marques Brownlee)", "ecosystem brands in cards", "community counts 37k Slack, 90k X", "99.8% crash-free rate", "'thousands' of extensions"]
+  narrative_arc: "brand mark -> product proof (clipboard) -> values -> ecosystem -> AI -> social proof -> automation -> long tail -> community -> developers -> free download"
+signature_moves:
+  - "Red grain-edged diagonal slashes recur 5 times as the page's brand colour"
+  - "Two-tone (white + grey) heading pairs in small type, repeated in almost every section"
+  - "Colour only inside images; UI chrome fully monochrome"
+  - "Blueprint grid with FIG_xx labels and isometric linework for developers"
+  - "Typed-text and keyboard (keycaps) as the core metaphor, including the closing keyboard"
+  - "Carousels that bleed off the container edge"
+expensive_because:
+  - "Near-black #08090b with hairline borders instead of boxes and shadows"
+  - "Heavy restraint: tiny type for most H2s and huge voids (260-520 px)"
+  - "Detailed, believable product UI (real app chrome, real brand marks)"
+  - "Colour scarcity makes the red slashes feel like jewellery"
+removable_without_harm:
+  - "Duplicated second Download button and mono OS note near the end"
+  - "Footer link volume (65 links, counted)"
+  - "YouTube strip or Slack/X cards (community block) for conversion"
+  - "Two of six developer figures"
+essential_to_identity:
+  - "Red slashes"
+  - "Keycaps / keyboard imagery"
+  - "Launcher windows as product shots"
+  - "Two-tone small headings"
+weaknesses:
+  - "Most H2s are about 20-33 px against a 64 px hero; section titles are easy to miss and the page lacks mid-level hierarchy."
+  - "Voids of 260-520 px mean 5,000+ px (about 30%) of the page is empty; scroll fatigue and weak continuity if reveals are slow."
+  - "Several states captured dim or empty (keyboard tiles, AI Extensions); if not an artifact, text at 15-25% opacity fails contrast."
+  - "Secondary grey #6c6d6f on #08090b is low contrast for body-size text."
+  - "Developer block switches to mono and blue; visually a different site, and its text is small (14 px mono, grey)."
+  - "No pricing or plan comparison on this page, and CTA is repeated only at start and end (plus once mid-way)."
+reusable_principles:
+  - "Spend colour only inside imagery; keep UI chrome monochrome so one hue becomes the brand."
+  - "Pair a white lead sentence with a grey follow-up as a compact heading system."
+  - "Frame every product shot with a hairline and soft glow, not a drop shadow, on dark."
+  - "Switch visual language (blueprint grid, mono) for a different audience."
+  - "Close on the core interaction metaphor (keyboard) rather than a stock CTA panel."
+reference_specific:
+  - "Slash graphic and Raycast red"
+  - "macOS launcher window as the main visual"
+  - "FIG_xx retro-hardware isometrics"
+implementation_complexity: high
+observation_ids: ["OBS-010-001 to OBS-010-038"]
+limitations:
+  - "Motion NOT CHECKED. Dim blocks may be mid-reveal captures, not design."
+  - "Fonts UNKNOWN; Inter is only a look-alike candidate."
+  - "Contrast ratios not computed."
+  - "Small mock text (11-13 px) partially read at native crop."

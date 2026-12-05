@@ -1,0 +1,141 @@
+id: REF-007
+identity:
+  site: "Artec"
+  site_confidence: STRONG   # wordmark 'ARTEC' legible in nav, footer, phone UI; inventory confirmed
+  url: null                 # contact@artec.app visible in footer text, not a page URL
+  category: "creative-tool" # AI content/UGC creation app + brand-deal marketplace (also consumer-app)
+  source_type: live-capture
+  files:
+    original: "full-page-screenshot (6).jpeg"
+    tiles_dir: "research/tiles/REF-007"
+    overview: "research/overviews/REF-007_overview.jpg"
+    crops:
+      - research/crops/REF-007/REF-007_nav-hero-head_y0-640.jpg
+      - research/crops/REF-007/REF-007_hero-to-logos_y700-1320.jpg
+      - research/crops/REF-007/REF-007_bento-features_y1580-2500.jpg
+      - research/crops/REF-007/REF-007_creators-awards_y2700-3500.jpg
+      - research/crops/REF-007/REF-007_deals-cards_y3600-4240.jpg
+      - research/crops/REF-007/REF-007_mcp-panel_y4330-4940.jpg
+      - research/crops/REF-007/REF-007_pricing_y5160-5760.jpg
+      - research/crops/REF-007/REF-007_final-cta_y6340-6780.jpg
+      - research/crops/REF-007/REF-007_footer-wordmark_y6800-7897.jpg
+  viewport: {width_css: 1920, confidence: STRONG}
+  page_height_px: 7897
+aesthetic:
+  primary: [atmospheric-sky, glass-3d]
+  secondary: [apple-product-marketing, clean-light-saas]
+  mode: mixed               # blue sky top, light-grey body, blue-to-black footer
+  one_line: "A bright-sky consumer app page: glossy glass objects and a toggle-in-the-headline joke up top, then a calm grey page of white and blue cards, closing with a blue-to-black fade and a giant cropped wordmark."
+hero:
+  composition: "centered-stack-floating-objects"
+  alignment: center
+  dominant_focal_point: "Two-line white headline with an inline green iOS toggle ('Create content on [toggle] Easy Mode.') over saturated blue sky"
+  eye_path: ["Headline + green toggle (y260-400)", "Glossy white 'Try for free' pill (y541-599)", "iPhone mock rising from clouds (y730+)"]
+  headline: {text: "Create content on [toggle] Easy Mode.", lines: 2, cap_height_px: 53, font_size_est_px: 75, line_height_est: 1.17, max_width_px: 514, confidence: "STRONG (cap VERIFIED, size derived)"}
+  subheadline: {text: "Artec gives you everything you need to create amazing content, whether you're building a personal brand or making money with UGC.", font_size_est_px: 20, max_width_px: 615}
+  ctas:
+    - {label: "Try for free", role: primary, style: "white-to-ice glossy pill, blue label, bottom shadow, micro-line '3 days free · $0 today'", height_px: 56, radius: "full pill"}
+  nav: {style: "transparent-over-hero", height_px: 72, items: 5, cta_in_nav: "white pill 'Try for free' (44 px) + glass-outline 'Log in'", logo: "white slanted-mark wordmark, left x381"}
+  fold: "y1080 cuts the iPhone at its Script/Film/Analyze row (~350 px of phone visible); clouds frame both lower corners."
+typography:
+  display: {classification: "grotesque", character: "tight negative tracking, medium weight, white on blue; single words coloured/opacity-shifted ('Easy Mode.' lighter)", weight_est: "500-600", tracking: tight, case: "Sentence case"}
+  body: {classification: "grotesque", size_est_px: 18, line_height_est: 1.5, color: "#35383f"}
+  accents: ["small-caps tag pills (EDIT, FILM, REFINE, INSPIRE, LEARN, SCORE) in tracked uppercase", "one blue accent word in a headline ('agent.')", "gold laurel review cards"]
+  scale_observed_px: [75, 56, 53, 48, 24, 22, 20, 18, 16, 14]
+  candidate_fonts: []       # UNKNOWN
+  confidence: "STRONG for classification, UNKNOWN for family"
+color:
+  background: ["#2969f1 hero top", "#79adfa hero mid", "#c3d1eb hero low", "#efefef page body", "#0d4cef..#4088fe final CTA panel", "#090a0a footer bottom"]
+  text: ["#000000 headings on grey", "#35383f body", "#ffffff on blue/dark"]
+  accents: ["#0f5ef7 'Best deal' pill / blue buttons", "#0355b8 headline word 'agent.'", "#3fca5b toggle green (hero only)", "#b8892e gold laurels"]
+  gradients:
+    - "hero sky: #2969f1 (y100) -> #79adfa (y600) -> #c3d1eb (y950), fades to #efefef by y1220"
+    - "bento cards: #87b8fe -> #dee4ee (card 1), #f4f8ff -> #cbe0fe (cards 2/5/6), #16171b -> #3e87fd (dark camera card)"
+    - "final CTA panel: #0d4cef -> #4088fe"
+    - "footer: #7eafff (y6900) -> #356ced (7000) -> #13369c (7200) -> #0a142f (7500) -> #090a0a (7800)"
+  distribution: "Blue is a bookend system: sky at the top 1200 px, in-card gradients in the middle, panel + footer gradient at the bottom 1500 px. The body is flat #efefef so white cards float."
+  confidence: "VERIFIED (sampled, JPEG +-3)"
+layout:
+  container_px: 1160        # 380-1540
+  content_width_px: 1160
+  grid: "3-column bento (373 wide, gap 20); 3 equal cards (deals, reviews); 2-col panels (MCP, FAQ); pricing narrower 866 (526-1392)"
+  gutter_px: 20
+  section_padding_px: [125, 190]
+  density_profile: "Peak density in the bento (y1599-2478: 7 cards, 12+ micro-UIs) and pricing. Airy: hero, logo strip, headings (each heading has ~125-140 px above and ~50 px below)."
+  rhythm: "sky(1220) -> grey body with alternating cards (bento / video wall / deals / MCP / pricing / FAQ, 125-140 px gaps) -> blue CTA panel -> gradient to black footer. Dark<->pale checkerboard inside the bento."
+sections:
+  - {order: 1, y: [0, 1220], type: "hero", summary: "Social-proof pill, 2-line headline with toggle, sub, glossy CTA, floating glass objects + ghost UI cards, iPhone in clouds", composition: "centred stack over phone", why_here: "Consumer app: show the app within the first screen"}
+  - {order: 2, y: [1220, 1380], type: "logo-wall", summary: "'Brand deals from' + 4 grayscale logos with clipped edges", composition: "left label + marquee", why_here: "Introduces the marketplace angle immediately"}
+  - {order: 3, y: [1470, 2585], type: "feature-bento", summary: "'Artec is the ultimate creator tool.' + 7-card 3-col bento (Edit, Script, Camera, Edit by typing, Templates, Masterclasses, Video score) + 'Also in Artec' chips", composition: "left heading + 3 columns of mixed-height cards, dark<->pale checker", why_here: "Core product tour as a single object"}
+  - {order: 4, y: [2710, 3490], type: "testimonial-wall", summary: "'Top creators use Artec.' 4 portrait video-testimonial cards + 3 App Store review laurels", composition: "4-up 275x393 portrait + 3-up wide badge cards", why_here: "Human proof after features"}
+  - {order: 5, y: [3620, 4220], type: "feature-card-grid", summary: "'The largest library of brand deals in the world.' 3 cards (feed, search, alert) + black CTA", composition: "3 equal cards with pale-blue insets", why_here: "Second product pillar (marketplace)"}
+  - {order: 6, y: [4345, 4923], type: "integrations", summary: "'Connect Artec to your agent.' MCP panel with node diagram (Claude/Muse/ChatGPT/Grok -> Artec -> 4 outcomes)", composition: "white 1160x578 panel, text left / diagram right", why_here: "Modern/agent-native differentiator after core pillars"}
+  - {order: 7, y: [5040, 5750], type: "pricing", summary: "'Try Artec completely free.' toggle + Creator $19.99 / Pro $39.99", composition: "2 cards, Pro highlighted by blue border/gradient", why_here: "After all proof"}
+  - {order: 8, y: [5870, 6200], type: "faq", summary: "'Frequently asked questions' + 5 collapsed rows", composition: "2-col, left heading + CTA, right 635 wide accordion", why_here: "Objection handling before last CTA"}
+  - {order: 9, y: [6373, 6745], type: "final-cta", summary: "Blue panel 'Make your next video with Artec.' + iPhone that overflows the panel top", composition: "inset card hero echo", why_here: "Repeats hero asset to bookend"}
+  - {order: 10, y: [6850, 7897], type: "footer", summary: "Blue->black gradient, logo + 3 link columns, giant cropped ARTEC wordmark", composition: "left brand / right links / wordmark bleed", why_here: "Brand stamp as ending"}
+visual_assets:
+  - {type: "sky-clouds", where: "hero bottom corners, CTA panel corner", purpose: "Atmosphere/ease ('Easy Mode')", essential: true, creation_hypothesis: "Photographic or rendered cloud cut-outs with soft-light blending over a CSS blue gradient; star specks as a textured overlay", implementation_candidates: ["PNG/WebP cloud cut-outs", "CSS gradient + noise/speck overlay"], confidence: "STRONG"}
+  - {type: "glass-3d", where: "hero floating star, scissors, document, play button; buttons", purpose: "Tactile playful objects around the headline", essential: true, creation_hypothesis: "3D-rendered frosted-glass icons with soft shadows", implementation_candidates: ["rendered WebP/PNG sprites", "layered CSS glass"], confidence: "WEAK"}
+  - {type: "device-mockup", where: "hero + final CTA", purpose: "App credibility", essential: true, creation_hypothesis: "Real app screen in an iPhone frame, same asset reused (hero and CTA)", implementation_candidates: ["HTML phone frame with screenshot", "PNG"], confidence: "STRONG that asset is reused"}
+  - {type: "product-ui-html", where: "bento mini-UIs (timeline chips, prompt bar, score gauge), deal feed, MCP diagram", purpose: "Show each feature as a micro-interaction", essential: true, creation_hypothesis: "Real DOM/CSS micro-components with gradient fills", implementation_candidates: ["HTML/CSS components"], confidence: "STRONG"}
+  - {type: "photography", where: "creator video cards, templates, masterclass thumbnails", purpose: "Human proof and content examples", essential: true, creation_hypothesis: "Vertical creator video stills", implementation_candidates: ["video posters"], confidence: "STRONG"}
+surfaces:
+  radii_px: [12, 20, 28, 32, 40, 48]   # FAQ rows ~12, inner insets ~20, review/pricing/deal cards ~28, bento ~32, MCP panel ~40, CTA panel ~48; buttons full pills
+  shadows: "Soft multi-layer shadows on white cards and glossy buttons; large soft shadow behind the CTA phone"
+  borders: "Pro pricing card 2px blue border; glass pills 1px white/30% on blue"
+  glass: "Hero pills, ghost cards, floating objects: translucent white with blur"
+  textures: "Star-speck noise on blue; dotted grid inside MCP and deal insets; hatching on struck 'Pause/Retake/Um' chips"
+motion:
+  observed: false
+  inferred:
+    - {pattern: "Floating/looping ghost cards around hero phone", evidence: "Four UI cards at 20-40% opacity (Hook, B-roll, AI editor, New deal) vs one at 100%", confidence: "STRONG"}
+    - {pattern: "Logo marquee", evidence: "Logos clipped at both ends ('t', 'Luc')", confidence: "STRONG"}
+    - {pattern: "Typing animation in 'Add overlays and zooms|' prompt bar", evidence: "Visible caret after text", confidence: "WEAK"}
+    - {pattern: "Fixed/reveal footer", evidence: "Giant wordmark cropped at the very page bottom", confidence: "WEAK"}
+capture_artifacts:
+  - "Ghost UI cards at graded opacity are mid-animation frames, not design"
+  - "Logo strip edges clipped: marquee"
+  - "Hero phone is cut by the sky fade at y1200 (by design: gradient mask)"
+copy:
+  headline_formula: "Plain benefit sentence + product name ('Artec is the ultimate creator tool.'), superlative claims ('largest library ... in the world'), second-person imperative CTA ('Make your next video with Artec.')"
+  voice: "Friendly, direct, creator-economy; short noun-led microcopy ('Cuts the pauses and captions every word.')"
+  cta_language: ["Try for free", "Start 3-day free trial", "Start 7-day free trial", "Apply (deal rows)"]
+  proof_devices: ["'Loved by 40k+ creators ★ 4.7' pill", "4 named creator videos with income outcomes", "3 App Store reviews in laurels", "Brand-deal partner logos", "App rating line '4.7 from 350 ratings'"]
+  narrative_arc: "Promise (easy) -> deal partners -> product tour bento -> creator proof -> marketplace -> agent integration -> price -> FAQ -> final CTA."
+signature_moves:
+  - "Toggle component embedded in the hero headline"
+  - "Same iPhone asset in hero and final CTA, final one breaking out of its panel"
+  - "Dark<->pale bento checkerboard with tag-pill + title + one-liner on every card"
+  - "Blue-to-black footer with giant cropped wordmark"
+  - "Laurel-wreath review cards"
+expensive_because:
+  - "Glossy glass/rendered objects and soft shadows with consistent light"
+  - "Uniform card anatomy (tag pill, 24 px title, 16 px line, mini-UI) across 7+3+3 cards"
+  - "Consistent 20 px gutters on a 1160 container"
+  - "Continuous gradient hand-offs (sky -> grey; grey -> blue -> black) instead of hard section edges"
+removable_without_harm:
+  - "Floating star/scissors/document objects (decorative, not explanatory)"
+  - "Second black 'Try for free' CTA after the deals row (4161), a duplicate"
+  - "Footer wordmark (adds length, not info)"
+weaknesses:
+  - "Six or seven identical 'Try for free' CTAs; no secondary action (no demo, no pricing jump)"
+  - "Flat #efefef body is the dullest part of an otherwise vivid page; the 4,500 px between hero and footer is grey-on-white cards"
+  - "Pricing leaves out any enterprise/team option and its narrower 866 width breaks the 1160 container"
+  - "Ghost cards in hero compete with the phone and read as UI noise"
+  - "Glossy black buttons look like a different brand from the white-glass hero pill"
+reusable_principles:
+  - "Put the proof pill (avatars + count + rating) directly above the hero headline"
+  - "Make the hero headline a UI metaphor with one live component (toggle)"
+  - "Reuse the hero device asset in the final CTA, and break its container for depth"
+  - "Standardise card anatomy and vary only height and tonal gradient"
+  - "Let the footer be a continuation of the hero palette (blue ramp to black)"
+reference_specific:
+  - "'Easy Mode' toggle joke"
+  - "Creator-economy proof (income claims, UGC deal marketplace)"
+implementation_complexity: high
+observation_ids: [OBS-007-001, OBS-007-002, OBS-007-003, OBS-007-004, OBS-007-005, OBS-007-006, OBS-007-007, OBS-007-008, OBS-007-009, OBS-007-010, OBS-007-011, OBS-007-012, OBS-007-013, OBS-007-014, OBS-007-015, OBS-007-016, OBS-007-017, OBS-007-018, OBS-007-019, OBS-007-020, OBS-007-021, OBS-007-022, OBS-007-023, OBS-007-024, OBS-007-025, OBS-007-026, OBS-007-027, OBS-007-028, OBS-007-029, OBS-007-030, OBS-007-031, OBS-007-032, OBS-007-033, OBS-007-034, OBS-007-035]
+limitations:
+  - "Still image: motion inferred only; fonts UNKNOWN"
+  - "Radii estimated (+-4 px); bento heights read from tiles"
+  - "Dropdown/hover/accordion open states not seen"

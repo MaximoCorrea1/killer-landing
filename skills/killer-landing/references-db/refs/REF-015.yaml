@@ -1,0 +1,170 @@
+id: REF-015
+identity:
+  site: "Butter"                       # script wordmark in nav, footer and product UI (VERIFIED)
+  site_confidence: VERIFIED
+  url: null                            # no URL visible in the image
+  category: creative-tool              # video editor with programmable "blocks"
+  source_type: live-capture
+  files:
+    original: "full-page-screenshot (14).jpeg"
+    tiles_dir: "research/tiles/REF-015"
+    overview: "research/overviews/REF-015_overview.jpg"
+    crops:
+      - research/crops/REF-015/REF-015_nav_y0-120.jpg
+      - research/crops/REF-015/REF-015_hero_y0-760.jpg
+      - research/crops/REF-015/REF-015_statement-logos_y1080-2000.jpg
+      - research/crops/REF-015/REF-015_timeline-shadow_y2640-3320.jpg
+      - research/crops/REF-015/REF-015_library-panel_y3680-4720.jpg
+      - research/crops/REF-015/REF-015_editor-panel-detail_y5160-6110.jpg
+      - research/crops/REF-015/REF-015_feature-cards_y9240-10000.jpg
+      - research/crops/REF-015/REF-015_templates_y11470-12540.jpg
+      - research/crops/REF-015/REF-015_bento-pair_y13940-14850.jpg
+      - research/crops/REF-015/REF-015_footer_y16150-17474.jpg
+  viewport: {width_css: 1920, confidence: STRONG}
+  page_height_px: 17474                # VERIFIED (PIL size)
+inventory_check: "Inventory row (Butter, 'Engineered for Creativity', 1920x17474, 17 tiles) matches the image. No correction."
+aesthetic:
+  primary: [minimal-typographic, monochrome]
+  secondary: [glass-3d, playful-3d, iridescent-holographic]
+  mode: light
+  one_line: "Near-greyscale gallery page (#f9f9f9 / #e8e8e8 / black) in which all colour is carried by glossy, inflated 3D objects and chrome type, so the product's output is the only thing that is loud."
+hero:
+  composition: 3d-focal-object
+  alignment: center
+  dominant_focal_point: "Cropped 3D keychain hanging from the top edge (x 775-1210, y 0-400): chrome ring, dark 'E' tile, magenta disc, silver key, green 'Butter' tag, orange carabiner."
+  eye_path:
+    - "Saturated keychain (only colour on a grey field)"
+    - "One-line 131 px headline 'Engineered for Creativity'"
+    - "Dark 'Get Started' pill below the sub line"
+  headline: {text: "Engineered for Creativity", lines: 1, cap_height_px: 92, font_size_est_px: 131, line_height_est: 1.0, max_width_px: 1252, confidence: "VERIFIED cap height (E, y 452-544); size STRONG"}
+  subheadline: {text: "Butter, the first video editor you can build on.", font_size_est_px: 26, max_width_px: 495}
+  ctas:
+    - {label: "Get Started", role: primary, style: "solid #171717, light text", height_px: 48, radius: "~10 px (142 x 48)"}
+    - {label: "Try for free (nav)", role: primary, style: "solid #171717 inside light pill", height_px: 39, radius: "~10 px"}
+  nav: {style: "floating-pill (two detached #e8e8e8 pills: left 109-830 x 15-89, right 1609-1810 x 26-87)", height_px: 89, items: 7, cta_in_nav: "Try for free (dark) + Login (text)", logo: "Script/brush wordmark 'Butter' in black, left pill"}
+  fold: "At y=1080 the hero is already a flat #f6f6f6-#f9f9f9 fade; content ends at y=701 (CTA). The fold shows nothing new: logo strip starts at y~1142 (below fold)."
+typography:
+  display: {classification: neo-grotesque, character: "Large, light-to-regular weight, very tight tracking, pure near-black; lines set at roughly 0.9-1.0 line-height", weight_est: "400-500", tracking: tight, case: "sentence case"}
+  body: {classification: neo-grotesque, size_est_px: 16, line_height_est: 1.35, color: "#777777 (descriptions), #000 (statement)"}
+  accents:
+    - "Monospaced uppercase-free eyebrow labels ('There's a block for that', 'Explore features', 'Get the look'), ~13 px, wide letter-spacing, grey #757575; same mono used inside product UI"
+    - "Two-tone headings: black name + grey credit ('Justified' / 'Justified Studio'; 'Remix' black / 'Code' grey)"
+    - "3D icon tiles inline in body-size sentences, replacing words"
+  scale_observed_px: [131, 73, 56, 53, 26, 24, 20, 16, 13]
+  candidate_fonts:
+    - {name: "unidentified neo-grotesque (Helvetica/Neue-Haas-like)", reason: "Double-storey a, flat terminals on r and t, tight negative tracking; WEAK, not a match claim"}
+  confidence: "STRONG for classes; font family UNKNOWN"
+color:
+  background: ["#f9f9f9 page (VERIFIED sampled)", "#d6d6d6 hero top -> #eaeaea (y700) -> #f6f6f6 (y1000) vertical gradient", "#e8e8e8 grey cards / nav pills / footer sheet", "#000000-#111111 dark product panels (#0a0a0a library, #111 timeline)"]
+  text: ["#000-#0a0a0a headings", "#777777 descriptions", "#757575 mono labels", "~#9a9a9a secondary heading word ('Code')"]
+  accents: ["None in UI chrome. Chroma comes only from assets: acid green #3ddc00-like, magenta, orange, iridescent pink/mint/blue wordmark shadow"]
+  gradients:
+    - "Hero: #d6d6d6 (top) to #f6f6f6 (y1000), vertical, then flat #f9f9f9"
+    - "Footer wordmark: pink (#f0a0f0-like) / mint / periwinkle blurred offset 'shadow' under black wordmark, ~120 px tall"
+  distribution: "99 % of pixels are one of five neutrals. Saturated colour appears only inside 3D/chrome assets (keychain, block thumbnails, template posters, footer wordmark). Contrast comes from black panels on off-white, not from hue."
+  confidence: "VERIFIED (sampled, JPEG +-3)"
+layout:
+  container_px: 1760                   # text and panels run x 80 -> 1840 (80 px page margin)
+  content_width_px: 1760
+  grid: "Two-column 50/50 split (x 80-948 | 973-1840, 25 px gutter) alternating text/panel; 4-up cards 421 px each; full-width 1760 px grey panel for templates"
+  gutter_px: 25
+  section_padding_px: [270, 470]       # between content blocks; excludes two voids (746 and 1565 px)
+  density_profile: "Sparse everywhere. Densest = 4-up feature cards (y 9265-9840) and templates panel (y 11624-12527); both are still 4 items. Hero and statement are almost empty."
+  rhythm: "Large type + empty field, then dark panel, then large type, repeated. Left text/right panel flips to left panel/right text. Gaps of 270-470 px between blocks give a slow, gallery-like pace; two unexplained voids (y 2040-2700 above the timeline and y 7547-9112) break it."
+sections:
+  - {order: 1, y: [0, 1080], type: hero, summary: "Floating nav, hanging 3D keychain, 131 px headline, sub, dark CTA", composition: "centered stack under object", why_here: "Brand-name object first, claim second"}
+  - {order: 2, y: [1128, 1254], type: logo-wall, summary: "Caption + single row of 9+ monochrome logos cropped at both edges", composition: "centered caption over horizontally-overflowing row", why_here: "Cheap authority right after the claim"}
+  - {order: 3, y: [1724, 1959], type: manifesto-statement, summary: "3-line 73 px statement with 6 inline 3D icon tiles replacing words", composition: "centered paragraph", why_here: "Explains the product with its own output as punctuation"}
+  - {order: 4, y: [2705, 3296], type: interactive-demo, summary: "Wide dark editor/timeline panel (1403 x 417) with huge soft shadow; body of timeline empty in capture", composition: "centered panel", why_here: "Shows the 'real editor' scale after the pitch"}
+  - {order: 5, y: [3697, 4703], type: feature-alternating, summary: "'There's a block for that': heading left, dark Library panel (4 block thumbs) right", composition: "text lower-left, panel right, tops misaligned by ~400 px", why_here: "Explains the 'blocks' concept"}
+  - {order: 6, y: [5170, 6103], type: feature-alternating, summary: "'Infinitely customizable': dark 3D RC tile + parameter panel left, heading right", composition: "mirror of 5", why_here: "Shows controls (dials, sliders, material)"}
+  - {order: 7, y: [6570, 7547], type: feature-alternating, summary: "'Your new creative toolkit': heading left, Brand Kit app UI right bleeding off x=1920", composition: "text bottom-left, UI top-right", why_here: "Team/brand-kit angle"}
+  - {order: 8, y: [7547, 9112], type: other:void, summary: "1565 px of empty #f9f9f9", composition: "none", why_here: "Likely unrendered scroll/sticky content (capture artifact)"}
+  - {order: 9, y: [9112, 9928], type: feature-card-grid, summary: "'Your new all-in-one video editor.' + 4 cards Import / Edit / Enhance / Ship (alternating black / grey)", composition: "heading row with pill button, 4 equal cards 421 x 575, caption + 16 px description", why_here: "Feature overview in workflow order"}
+  - {order: 10, y: [10235, 11191], type: feature-tabs, summary: "'Create in 3 ways': large grey card with stacked app screenshots left; 'Remix' (black, active) and 'Code' (grey) list right", composition: "tab list as huge type", why_here: "Three-way entry: blocks, remix, code"}
+  - {order: 11, y: [11472, 12525], type: gallery, summary: "'The best stories are built block by block.' + grey panel with 4 vertical (9:16) template posters, captions, dark CTA", composition: "centered heading over full-width panel", why_here: "Proof by output: real brand-style templates"}
+  - {order: 12, y: [12800, 13680], type: product-showcase, summary: "'Accelerate your content production.' text left, black panel with RAINS backpack format-resize demo right", composition: "text left, panel right", why_here: "Scale/format-variants use case"}
+  - {order: 13, y: [13953, 14835], type: feature-card-grid, summary: "Two grey bento cards: 'Turn anything into everything.' and 'High performance. Totally programmable.'", composition: "2 x 868 px cards, heading + circle arrow button + media + 16 px grey copy", why_here: "Technical credibility for builders"}
+  - {order: 14, y: [15113, 16072], type: gallery, summary: "'Get the look': black chrome 'New Futures' type panel left; credits list (3 studio names) + thumbnails + button right", composition: "panel left, list right", why_here: "Community/creator credit, closes content with visual climax"}
+  - {order: 15, y: [16210, 17474], type: footer, summary: "Grey #e8e8e8 sheet; 6 mono-labelled link columns; giant black 3D 'Butter(R)' wordmark with iridescent glow shadow filling full width", composition: "links top, wordmark bleeds across full width", why_here: "Brand signature replaces a final CTA band"}
+visual_assets:
+  - {type: 3d-render-object, where: "Hero keychain (775-1210 x 0-400)", purpose: "Focal object, brand name tag in 3D", essential: true, creation_hypothesis: "Rendered 3D scene (cloth/chain physics visible in pose), probably real-time or pre-rendered video", implementation_candidates: ["three.js / WebGL scene", "pre-rendered transparent video/WebM", "static PNG sequence"], confidence: "STRONG that it is 3D; technique UNKNOWN"}
+  - {type: glass-3d, where: "Inline 80 px tiles in statement; block thumbnails in Library (258 px squircles); footer", purpose: "Squircle 'block' icons with inner glow, inflated/chrome type", essential: true, creation_hypothesis: "Product's own render output exported as stills/loops", implementation_candidates: ["Pre-rendered PNG/WebP/MP4 loops", "WebGL shader tiles"], confidence: "STRONG"}
+  - {type: product-ui-html, where: "Timeline (258-1661), Library, parameter panel, Brand Kit, Explore", purpose: "Real dark app UI as hero evidence of capability", essential: true, creation_hypothesis: "Screens either live HTML or screen-recorded video (soft JPEG-like UI text in Brand Kit panel suggests video)", implementation_candidates: ["Static screenshots", "Looping MP4/WebM", "Coded HTML mock"], confidence: "WEAK on which"}
+  - {type: photography, where: "Template posters (295 x 524) and Brand Kit thumbnails", purpose: "Real brand-style short-form ads", essential: true, creation_hypothesis: "Stills/loops of template outputs", implementation_candidates: ["muted autoplay MP4 in rounded container"], confidence: "STRONG"}
+  - {type: logo-wall, where: "y 1214-1250", purpose: "Authority", essential: false, creation_hypothesis: "Monochrome black SVG logos in a marquee row (cropped at both x=0 and x=1920)", implementation_candidates: ["CSS marquee of SVGs"], confidence: "STRONG"}
+  - {type: 3d-render-object, where: "Footer wordmark (~1750 x 600)", purpose: "Brand signature; iridescent blurred offset shadow", essential: true, creation_hypothesis: "Black extruded blobby script lettering with pink/mint/blue blurred duplicate beneath", implementation_candidates: ["PNG/SVG + blurred gradient layer", "WebGL"], confidence: "STRONG"}
+surfaces:
+  radii_px: [16, 24, 32, 36, 48]       # nav pill ~16; feature + bento cards ~24; library/dark panels ~32; templates panel + big grey cards ~34-36; footer sheet bottom corners ~48 (+-8)
+  shadows: "Only on the dark timeline panel: very large soft grey shadow (~30 px offset, ~80+ px blur, ~15 % black) visible to y 3300. Other panels flat."
+  borders: "None on cards. Inner 1 px darker keylines inside dark panels (Library tiles)."
+  glass: "Inner-glow squircle tiles (glass-like rim light) inside dark panels only"
+  textures: "None (flat fills); halftone only inside one asset"
+motion:
+  observed: false
+  inferred:
+    - {pattern: "Logo strip auto-scrolls (marquee)", evidence: "Logos cropped at both viewport edges (MEJURI left, hims&hers right)", confidence: STRONG}
+    - {pattern: "Hero 3D object is live/animated", evidence: "Object hangs and is cut by top edge; headline overlapped by nothing; pose suggests physics", confidence: WEAK}
+    - {pattern: "Timeline panel plays (play/pause control shows 00:01.25 / 00:12) and mock tracks populate", evidence: "Control reads mid-time and ruler is drawn but tracks area is empty black", confidence: STRONG}
+    - {pattern: "Scroll-linked pinned/sticky feature sections", evidence: "Two voids (y 2040-2700 above timeline; y 7547-9112 = 1565 px) with no content", confidence: WEAK}
+    - {pattern: "Tab swap Remix / Code with active state by colour", evidence: "'Remix' black, 'Code' grey stacked", confidence: STRONG}
+    - {pattern: "Inline icons in statement and headings likely loop", evidence: "Truncated glyph in one icon ('vil' cropped) suggests an animated clip frame", confidence: WEAK}
+capture_artifacts:
+  - "y 2705-3127 timeline panel: ruler visible, track area empty (video/canvas not painted)."
+  - "y 7547-9112 1565 px completely empty: unrendered pinned section or deliberately huge air; cannot tell."
+  - "y 15250-15330 (Get the look): three empty rounded squares + arrow button where thumbnails should be (lazy images not loaded)."
+  - "Hero gradient ends flat at y~1000; keychain cropped at y=0 so likely a viewport-anchored canvas, not part of the document flow."
+copy:
+  headline_formula: "Craft-metaphor claim, 3 words, no verb: 'Engineered for Creativity'. Section heads are full sentences ('Make blocks your own with intuitive dials, sliders, prompts, and even with code.')"
+  voice: "Calm, confident, maker-to-maker; short declaratives; vocabulary of blocks/remix/code. No hype adjectives."
+  cta_language: ["Get Started", "Try for free", "View All Features", "Browse All Templates", "All Blocks & Templates"]
+  proof_devices: ["Brand logo strip (9 logos)", "Brand-style template outputs (Nike-like swoosh block, A.P.C. sale, The North Face-like jackets visible)", "Studio credits ('Justified Studio', 'ilovecreatives', 'Kiel Dangler')"]
+  narrative_arc: "Claim -> authority -> what it is (statement) -> real editor -> blocks -> customise -> team kit -> feature list -> 3 ways to create -> templates -> scale -> performance -> community look -> footer signature. No pricing, no testimonials, no final CTA band."
+signature_moves:
+  - "Hanging 3D keychain that is cropped by the top edge: object enters the page from outside the frame."
+  - "Inline 80 px 3D icon tiles replacing words in 73 px sentences."
+  - "Everything neutral except the product's own chrome/inflated 3D output."
+  - "Giant black 3D script wordmark with iridescent blurred shadow as the final image."
+  - "Mono eyebrow labels over large light grotesque headings, repeatedly."
+expensive_because:
+  - "Restraint: one neutral palette, one type system, five radii, no ornaments."
+  - "Real production-grade 3D assets (chrome, inflate, halftone) that look hand-art-directed."
+  - "Generous empty space (270-470 px between blocks) lets each asset be read alone."
+  - "Large, light, tightly tracked headings at 73-131 px."
+  - "Big soft shadow used once, on the single hero-like editor panel."
+removable_without_harm:
+  - "Logo strip (small, easily skipped, 36 px tall)."
+  - "Second dark UI panel in 'Your new creative toolkit' (pure screenshot, no message not covered by 'Customize')."
+  - "Bento pair near the end partly repeats 'Edit/Enhance' cards (copy identical in both: 'Butter makes it simple to level up your text, logos...')."
+  - "Void spacing if not intentional."
+essential_to_identity:
+  - "Script wordmark + 3D objects."
+  - "Monochrome shell with chromatic outputs."
+  - "Mono eyebrow + light grotesque pairing."
+  - "Inline 3D icons within sentences."
+weaknesses:
+  - "No pricing, no testimonial, no end CTA: after 17 000 px the only conversion paths are the nav pill and the hero button; the footer is a logo, not a prompt."
+  - "Two huge voids (746 px and 1565 px) and 750 px empty between statement and timeline: attention can drop; if intended, they are over-long."
+  - "Dark panels top-misaligned with their headings (Library panel top 400 px above heading); text sits at the bottom while the panel floats top, reads unresolved."
+  - "Repeated 50/50 text+panel pattern (sections 5-7, 12, 14) becomes predictable."
+  - "Product UI text is tiny (10-13 px) and soft; unreadable at normal zoom."
+  - "Duplicate card descriptions in the bento pair."
+  - "Grey-on-grey descriptions (#777 on #e8e8e8) are low contrast (~3.7:1 computed from sampled hex)."
+reusable_principles:
+  - "Keep the shell neutral and let the product output carry all colour."
+  - "Put the brand object in the hero and crop it with the viewport edge so it feels bigger than the frame."
+  - "Replace words in a statement with product-output icons at the same line box."
+  - "Pair a large light grotesque with a tiny wide-tracked mono eyebrow."
+  - "End on the brand wordmark at full page width when a CTA band would feel needy."
+  - "Use one large soft shadow only on the hero-scale product panel."
+reference_specific:
+  - "Keychain object and script wordmark."
+  - "'Blocks' squircle iconography."
+  - "Inflate/chrome/halftone effects."
+implementation_complexity: very-high   # production 3D/video assets are the cost, the layout itself is simple (low)
+observation_ids: ["OBS-015-001 .. OBS-015-034 in research/analysts/A4-batch.md"]
+limitations:
+  - "Motion, hover, video content and scroll behaviour cannot be verified from a still."
+  - "Voids and empty containers may be capture artifacts; not distinguishable from design."
+  - "Font family UNKNOWN; sizes derived from cap height (STRONG +-8 %)."
+  - "Radii estimated from corner curvature (+-4 px)."

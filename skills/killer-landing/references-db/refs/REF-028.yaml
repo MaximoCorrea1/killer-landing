@@ -1,0 +1,97 @@
+id: REF-028
+identity:
+  site: "flowpay (concept)"
+  site_confidence: VERIFIED
+  url: null
+  category: fintech-payments
+  source_type: design-concept
+  files: {original: "225efaba33ebcbf75547fb44db29522d.jpg", tiles_dir: null, overview: null, crops: ["research/crops/REF-028/REF-028_hero_cards.png", "research/crops/REF-028/REF-028_feature_cards.png", "research/crops/REF-028/REF-028_logo_row_h2.png"]}
+  viewport: {width_css: 600, confidence: WEAK (white page width on a flat-blue portrait canvas; 1440 values x2.4)}
+  page_height_px: 920
+aesthetic:
+  primary: [atmospheric-sky, clean-light-saas]
+  secondary: [glass-3d]
+  mode: light
+  one_line: "A deep-azure 16:9 hero window with photographic corner clouds and a fan of tilted white cards, then a white page in deep teal ink with pastel-tinted feature cards."
+hero:
+  composition: inset-card-hero
+  alignment: center
+  dominant_focal_point: "White 2-line headline in the clear centre between the cloud banks"
+  eye_path: ["Headline Your business. In full flow.", "Dark Start a transfer pill", "Fan of three tilted white cards"]
+  headline: {text: "Your business. In full flow.", lines: 2, cap_height_px: 27, font_size_est_px: 39, line_height_est: 1.05, max_width_px: 258, confidence: "VERIFIED cap/width at 600 px; ~93 px @1440 WEAK"}
+  subheadline: {text: "Business payments, without the boundaries. Send and receive money. Keep moving forward.", font_size_est_px: 8, max_width_px: 150}
+  ctas: [{label: "Start a transfer", role: primary, style: "dark teal-black pill #325761 with sparkle icon", height_px: 20, radius: "full"}, {label: "See how it flows", role: secondary, style: "translucent glass pill with play glyph", height_px: 20, radius: "full"}, {label: "Try flowpay +", role: primary, style: "white pill in nav", height_px: 16, radius: "full"}]
+  nav: {style: floating-pill, height_px: 24, items: 4, cta_in_nav: "white Try flowpay pill", logo: "flowpay with a glyph"}
+  fold: "Hero panel ends at y378 inside the 920 px artboard; section 1 logo row follows after a 30 px gap."
+typography:
+  display: {classification: neo-grotesque, character: "medium weight, tight tracking, 2 lines", weight_est: "500", tracking: tight, case: "sentence case"}
+  body: {classification: neo-grotesque, size_est_px: 8, line_height_est: 1.5, color: "#a1a8ab on white, grey"}
+  accents: ["one blue phrase per H2 (your business., headspace)", "underlined text links", "small uppercase wordmarks"]
+  scale_observed_px: [39, 24, 12, 9, 8]
+  candidate_fonts: []
+  confidence: "WEAK (artboard 600 px, text 8 px blurred)"
+color:
+  background: ["#82c2ff canvas", "#ffffff page", "hero #0f90fc top to #3db0fd y150, cloud highlights #deedfd", "tint cards #f2f8fe, #eff8f5, #f0f5fb"]
+  text: ["#ffffff on hero", "#092229 deep teal ink", "#a1a8ab body"]
+  accents: ["#156abd blue accent phrases", "#325761 dark teal button", "green chart line"]
+  gradients: ["hero vertical azure with cloud banks", "pastel tinted cards"]
+  distribution: "Blue-hue pixels are 71 percent of the hero panel but 27 percent of the page; below the hero the page is white with tinted panels and teal ink."
+  confidence: VERIFIED (sampled)
+layout:
+  container_px: 600
+  content_width_px: 482
+  grid: "hero window inset 6 px in a 600 px page; 3-column feature cards x127-609 at 152 px each"
+  gutter_px: 9
+  section_padding_px: [22, 50]
+  density_profile: "Dense hero cluster; airy white sections"
+  rhythm: "hero 330 > 30 > logo row > 50 > H2 > 22 > 3 cards"
+sections:
+  - {order: 1, y: [48, 378], type: hero, summary: "Pill nav, headline, sub, two CTAs, fan of three cards over cloud banks", composition: "inset 16:9 panel, centred stack", why_here: "Colour peak"}
+  - {order: 2, y: [408, 424], type: logo-wall, summary: "STUDIO NORTH, forma., acme, NORTHSTAR, olive text wordmarks", composition: "single row", why_here: "Credibility (fictional)"}
+  - {order: 3, y: [474, 560], type: manifesto-statement, summary: "Money should move as fast as your business.", composition: "centred H2 with one blue phrase", why_here: "Restate the promise"}
+  - {order: 4, y: [582, 754], type: feature-card-grid, summary: "Goodbye, borders. / A good day to get paid. / Your money. In perspective.; tinted cards with rotated mini UI", composition: "3 cards", why_here: "Three benefits"}
+  - {order: 5, y: [827, 920], type: final-cta, summary: "A lot more headspace. with a dark button; cropped", composition: "pale panel", why_here: "Closing statement"}
+visual_assets:
+  - {type: sky-clouds, where: "hero panel corners", purpose: "Atmosphere and depth behind cards", essential: true, creation_hypothesis: "photographic cumulus placed in the lower corners over a gradient", implementation_candidates: ["WebP cloud cut-outs with CSS gradient", "single art-directed hero image"], confidence: STRONG}
+  - {type: glass-3d, where: "fan of three white UI cards", purpose: "Product stand-in", essential: true, creation_hypothesis: "rotated white cards with shadow", implementation_candidates: ["CSS transforms on HTML cards"], confidence: STRONG}
+surfaces: {radii_px: [12, 18, 999], shadows: "soft shadows under cards", borders: "none", glass: "translucent pill nav and ghost CTA over blue", textures: "none"}
+motion:
+  observed: false
+  inferred: []
+capture_artifacts: ["portrait canvas around the page", "artboard cut at y920 mid section 4"]
+copy:
+  headline_formula: "Your [noun]. In [phrase]."
+  voice: "calm, confident, brandy"
+  cta_language: ["Start a transfer", "See how it flows", "Try flowpay", "Make your next move"]
+  proof_devices: ["text wordmark row (fictional)"]
+  narrative_arc: "Promise > trust > restatement > 3 benefits > headspace"
+signature_moves:
+  - "Deep azure peak in an inset window with clouds only in the corners"
+  - "Fan of tilted cards overlapping the cloud bank"
+  - "Deep teal ink and pastel tinted cards"
+expensive_because:
+  - "ink #092229 instead of black"
+  - "inset panel gives a white frame around the colour peak"
+  - "clear centre lane for the headline"
+removable_without_harm:
+  - "fictional logo row"
+  - "third pastel card"
+essential_to_identity:
+  - "inset peak panel, corner clouds, teal ink, one accent phrase per H2"
+weaknesses:
+  - "Tagline is interchangeable with any bank"
+  - "White headline only 3.3:1; sub 2.8:1 at 8 px"
+  - "Fictional logos and euro numbers prove nothing"
+reusable_principles:
+  - "Inset the colour peak in a white page so the frame does the separating"
+  - "Keep clouds at the corners and the centre lane clear for copy"
+  - "Replace black ink with a deep tinted ink that belongs to the hue"
+  - "Use one accent phrase per heading"
+reference_specific:
+  - "flowpay brand copy and euro figures"
+implementation_complexity: medium
+observation_ids: [OBS-028-001, OBS-028-002, OBS-028-003, OBS-028-004, OBS-028-005, OBS-028-006, OBS-028-007, OBS-028-008, OBS-028-009, OBS-028-010, OBS-028-011, OBS-028-012, OBS-028-013, OBS-028-014, OBS-028-015]
+limitations:
+  - "Design concept; one hero and a partial page; no responsive proof"
+  - "Sizes are artboard px; 8 px copy WEAK"
+  - "Motion not observable"

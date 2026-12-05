@@ -1,0 +1,93 @@
+id: REF-032
+identity:
+  site: "Railroad.ai (concept)"
+  site_confidence: VERIFIED (logo text and headline read)
+  url: null
+  category: ai-saas
+  source_type: design-concept
+  files: {original: "9e00c4087360356c79897015e2c2977b.jpg", tiles_dir: null, overview: null, crops: ["research/crops/REF-032/REF-032_headline_glass.png", "research/crops/REF-032/REF-032_nav_logo.png", "research/crops/REF-032/REF-032_window_frame_detail.png"]}
+  viewport: {width_css: 1440, confidence: WEAK (1200 px photo-composite normalized x1.2; not a viewport)}
+  page_height_px: 776
+aesthetic:
+  primary: [cinematic-photographic, atmospheric-sky]
+  secondary: [glass-3d]
+  mode: mixed
+  one_line: "The hero sits on the sky inside a train-window pane: riveted dark frame, orange seats, calm mountains, dark ink headline and a frosted email bar."
+hero:
+  composition: framed-scene
+  alignment: center
+  dominant_focal_point: "Dark headline on the pale sky inside the central window"
+  eye_path: ["Headline Focus in a Constantly Distracted World", "Frosted email bar with Join Waitlist", "Mountain and field horizon"]
+  headline: {text: "Focus in a Constantly Distracted World", lines: 2, cap_height_px: 38, font_size_est_px: 55, line_height_est: 1.05, max_width_px: 484, confidence: "WEAK: cap estimated from the 43 px ascender-to-baseline; ~66 px @1440"}
+  subheadline: {text: "Cut through the noise of notifications, endless feeds, and constant interruptions. Learn how to reclaim your attention and do meaningful work that truly matters.", font_size_est_px: 17, max_width_px: 560}
+  ctas: [{label: "Join Waitlist", role: primary, style: "white pill 102x37 inside frosted email bar 520x44", height_px: 37, radius: "full"}, {label: "Get Started", role: secondary, style: "white pill in the right pane, 96x28", height_px: 28, radius: "full"}]
+  nav: {style: floating-pill, height_px: 40, items: 4, cta_in_nav: "Get Started white pill on the right pane", logo: "cloud glyph + Railroad.ai on the dark frame"}
+  fold: "Central pane ends near y612; the lower 20 percent of the image is dark sill and seats."
+typography:
+  display: {classification: geometric-sans, character: "medium-light, tight, dark navy-black ink; glare makes 'te' of Distracted paler", weight_est: "400-500", tracking: tight, case: "Title Case"}
+  body: {classification: geometric-sans, size_est_px: 17, line_height_est: 1.2, color: "dark grey on sky, about 5.7:1"}
+  accents: ["10K+ already subscribed chip", "white pills on glass"]
+  scale_observed_px: [55, 17, 13, 10]
+  candidate_fonts: []
+  confidence: "WEAK (soft compositing, JPEG)"
+color:
+  background: ["sky #6ea7d1 top, #9cc4de mid, #c1d4dd horizon", "mountains #b6cedb", "grass #70835e", "train interior #2f3836 and #191d22", "seat orange #4b2525 and #823c2c"]
+  text: ["#030f17 headline"]
+  accents: ["orange seats at the edges only", "white pills"]
+  gradients: ["natural sky gradient and glass reflection streaks"]
+  distribution: "34.6 percent of pixels are dark interior (luminance under 90), 38 percent sky-blue (desaturated, S47), 16 percent blue-hue by the sat>30 test."
+  confidence: VERIFIED (sampled)
+layout:
+  container_px: 1200
+  content_width_px: 560
+  grid: "three window panes; central pane x230-960 hosts the UI; logo outside it on the left frame, CTA on the right pane"
+  gutter_px: 0
+  section_padding_px: [0, 0]
+  density_profile: "Light central pane, dark framing mass around it"
+  rhythm: "badge y200, headline y231-333, sub y352-385, email bar y452-496, dark sill y615-776"
+sections:
+  - {order: 1, y: [0, 776], type: hero, summary: "Train interior with three windows; nav pill, badge, headline, sub, frosted email bar on the central pane", composition: "UI on the glass of a framed scene", why_here: "Image is the argument"}
+visual_assets:
+  - {type: photography, where: "whole image", purpose: "Metaphor: slow, focused travel", essential: true, creation_hypothesis: "photoreal train interior scene, likely AI-generated or composited (smear artefacts at the glass edge)", implementation_candidates: ["single high-quality hero photo with safe text zone and art-directed mobile crop", "layered window frame PNG over a landscape video or image"], confidence: WEAK}
+  - {type: glass-3d, where: "nav pill, badge, email bar", purpose: "UI on glass", essential: true, creation_hypothesis: "frosted translucent HTML pills", implementation_candidates: ["CSS backdrop-filter"], confidence: STRONG}
+surfaces: {radii_px: [999, 60], shadows: "none visible on UI", borders: "light 1 px on glass pills; metal rim on the window frame", glass: "frosted nav, chip and email bar over the sky", textures: "photographic metal, rivets, fabric"}
+motion:
+  observed: false
+  inferred:
+    - {pattern: "window landscape may move (parallax or video)", evidence: "conceptual train window; no trace in the still", confidence: WEAK}
+capture_artifacts: ["photo-composite concept, not a live page", "horizontal smear artefacts at the right end of the email bar", "gradient or glare crossing the headline letters te"]
+copy:
+  headline_formula: "Verb in a [adjective] [noun]"
+  voice: "calm, aspirational"
+  cta_language: ["Join Waitlist", "Get Started"]
+  proof_devices: ["10K+ already subscribed"]
+  narrative_arc: "Problem world > reclaim attention > waitlist"
+signature_moves:
+  - "The page lives inside a train window"
+  - "Dark ink on pale sky with a desaturated real-world blue"
+  - "Orange seat edges as the only warm accent"
+expensive_because:
+  - "photographic realism, desaturated blue, frosted glass and a dark framing mass"
+removable_without_harm:
+  - "10K+ already subscribed chip if the headline stands"
+essential_to_identity:
+  - "window frame as composition"
+  - "dark ink"
+  - "calm horizon"
+weaknesses:
+  - "Possible AI artefacts (smeared glass edge, warped rim)"
+  - "Sub copy over busy sky and mountain detail"
+  - "Nav on the sky while the logo sits on the dark frame: two surfaces"
+  - "Hard to reproduce responsively; high image dependency"
+reusable_principles:
+  - "Frame the hero inside a physical object so the atmosphere has a reason"
+  - "Use dark ink on a pale desaturated sky for legibility"
+  - "Keep one safe text zone in the image and art-direct the mobile crop"
+reference_specific:
+  - "train metaphor tied to focus"
+implementation_complexity: very-high
+observation_ids: [OBS-032-001, OBS-032-002, OBS-032-003, OBS-032-004, OBS-032-005, OBS-032-006, OBS-032-007, OBS-032-008, OBS-032-009, OBS-032-010, OBS-032-011, OBS-032-012, OBS-032-013]
+limitations:
+  - "Concept image; may be AI-generated; licensing and origin unknown"
+  - "Cap height and sizes WEAK; hero only"
+  - "Motion not observable"

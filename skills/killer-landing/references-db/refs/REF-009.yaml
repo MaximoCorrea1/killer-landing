@@ -1,0 +1,160 @@
+id: REF-009
+identity:
+  site: "Portal"
+  site_confidence: VERIFIED   # wordmark "Portal" in nav and in copy; inventory identity matches
+  url: null
+  category: "productivity"    # freelance proposals/payments toolkit; closest vocab is productivity (fintech-payments is secondary)
+  source_type: live-capture
+  files:
+    original: "full-page-screenshot (8).jpeg"
+    tiles_dir: "research/tiles/REF-009"
+    overview: "research/overviews/REF-009_overview.jpg"
+    crops:
+      - "research/crops/REF-009/REF-009_nav-hero_y0-480.jpg"
+      - "research/crops/REF-009/REF-009_hero-frame_y540-1220.jpg"
+      - "research/crops/REF-009/REF-009_intro-icons_y1250-2100.jpg"
+      - "research/crops/REF-009/REF-009_toolkit-cards_y2440-3880.jpg"
+      - "research/crops/REF-009/REF-009_payments-grid_y4380-5110.jpg"
+      - "research/crops/REF-009/REF-009_showcase_y5540-5850.jpg"
+      - "research/crops/REF-009/REF-009_steps-pricing_y6180-7300.jpg"
+      - "research/crops/REF-009/REF-009_founder-memo_y7360-8080.jpg"
+      - "research/crops/REF-009/REF-009_final-cta-footer_y8160-9112.jpg"
+  viewport: {width_css: 1920, confidence: STRONG}
+  page_height_px: 9112        # VERIFIED (PIL image size)
+aesthetic:
+  primary: [atmospheric-sky, painterly-illustrative]
+  secondary: [warm-paper-tactile, minimal-typographic]
+  mode: mixed                 # saturated dusk sky hero, then flat #f5f5f5 for ~87% of the page
+  one_line: "A painted dusk-sky hero that melts into a quiet, serif-and-hairline founder's letter of a page, with tilted paper-like UI cards and hand-written marginalia."
+hero:
+  composition: "centered-stack-over-product"   # text stack above a framed product window that is itself a painting
+  alignment: center
+  dominant_focal_point: "White serif headline on the violet-blue sky, then the 1000x645 white-bezelled portal frame with the orange robot."
+  eye_path: ["white serif headline (y186-281) on saturated sky", "white 'Join beta' pill (y414-461)", "orange robot / portal frame (y552-1197), the only warm spot in the hero"]
+  headline:
+    text: "Your beautiful freelance toolkit. From sending proposals to getting paid"
+    lines: 2
+    cap_height_px: 36
+    font_size_est_px: 52
+    line_height_est: 0.92
+    max_width_px: 684
+    confidence: "STRONG (cap 36 px VERIFIED by PIL, size from cap/0.69 serif ratio, +-8%)"
+  subheadline: {text: "Make your services stand out by presenting them with finesse. Forget emailing PDFs, late payments, or not hearing back. ...", font_size_est_px: 18, max_width_px: 556}
+  ctas:
+    - {label: "Join beta", role: primary, style: "white pill on gradient, dark navy label", height_px: 48, radius: "full (24)"}
+  nav: {style: "transparent-over-hero", height_px: 100, items: 3, cta_in_nav: "none", logo: "white rounded-square mark + serif wordmark, 111x35 at x64"}
+  fold: "y=1080 cuts the product frame at ~82% (frame spans 552-1197); the painted mist fades the lower corners into the page colour right at the fold, so the fold reads as a soft horizon, not an edge."
+typography:
+  display: {classification: "transitional-serif", character: "condensed high-contrast text serif, negative tracking, tight leading", weight_est: "regular-medium (400-500)", tracking: tight, case: "sentence"}
+  body: {classification: "geometric-sans", size_est_px: 16, line_height_est: 1.35, color: "#1b1b1b-#333 on #f5f5f5 (darkest stroke px #1b1b1b, JPEG)"}
+  accents:
+    - "handwritten script annotation 'Latest feature release' with curved arrow (blue) at y~1990"
+    - "handwritten signature 'With love, Roman' in founder memo"
+    - "tiny serif titles inside UI mock cards (~14 px)"
+    - "serif numerals in the scalloped '1%' badge"
+  scale_observed_px: [52, 37, 20, 18, 16, 12]
+  candidate_fonts: []          # nothing identifiable with evidence; serif and sans both UNKNOWN
+  confidence: "STRONG for classification, UNKNOWN for family names"
+color:
+  background:
+    - "#f5f5f5 page body y~1100-9112 (VERIFIED sampled)"
+    - "hero sky #4063fd (y0) -> #667ef4 (y300) -> #898aea (y500) -> #be7bdc (y700) -> pink/magenta horizon (VERIFIED sampled)"
+    - "mist #283b42 (y880) -> #55666d (940) -> #bcc1c5 (1000) -> #edefee (1040) -> #f5f5f5 (1080)"
+  text: ["#000 headings (darkest px 0,0,0)", "#1b1b1b-#333 body", "#fff on sky"]
+  accents: ["UI blue #0960fe (final CTA) / #1457ee (step circles) / #0961f7 (icons)", "green #43c01a", "orange #ff8718", "Klarna pink", "painted robot orange"]
+  gradients:
+    - "vertical sky: #4063fd -> #667ef4 -> #898aea -> #be7bdc -> pink, y0-800, hero only"
+    - "mist overlay painted bottom corners y880-1080"
+  distribution: "All chroma is front-loaded into the hero sky and the painted frame. After y~1100 the page is #f5f5f5 + black, and colour comes back only as small semantic icon circles, one blue button and the closing mountain painting."
+  confidence: VERIFIED (sampled)
+layout:
+  container_px: 1920
+  content_width_px: 600       # x660-1260 for all text sections; hero frame 1000; tilted cards reach ~850
+  grid: "single centred 600 px text column; feature rows are 2-up (card 340 wide + text 330 wide) that overflow the column; payments block is a 2x2 grid with dashed hairlines"
+  gutter_px: 40
+  section_padding_px: [77, 120]   # above dashed rule 77-120, below rule 84-86 (VERIFIED from tile offsets); feature rows inside block 55-73 apart
+  density_profile: "Dense with copy in the 600 px column (long paragraphs, 5-7 lines each), airy at the sides (660 px empty margins both sides = 69% of width). Densest point: how-it-works steps and payments grid."
+  rhythm: "Uniform. Every block is: serif H2 (2-4 lines), grey-black paragraph, then a visual or list; blocks separated by dashed rules every ~900-1100 px. No background change after the hero."
+sections:
+  - {order: 1, y: [0, 1200], type: "hero", summary: "Sky gradient with stars, serif headline, one Join beta pill, large white-bezel product frame containing a painted robot scene and portal UI.", composition: "centered stack over tablet frame", why_here: "Sets mood (dusk, calm, craft) before any claim is read."}
+  - {order: 2, y: [1200, 2074], type: "manifesto-statement", summary: "Serif H2 'Your projects deserve a beautiful digital home, not another PDF', three paragraphs, then 9-item icon feature index with hand-drawn 'Latest feature release' arrow.", composition: "left aligned 600 px column", why_here: "States the problem (PDF) and previews the whole feature set before the deep dives."}
+  - {order: 3, y: [2074, 4042], type: "feature-alternating", summary: "Long H2 + paragraph, then four alternating rows: project types card stack, subscriptions list with payment notification, file-transfer fan, contract signing.", composition: "card-left/text-right then text-left/card-right, cards tilted 1-4 degrees", why_here: "Each row is a physical-object metaphor (cards, files, signature)."}
+  - {order: 4, y: [4042, 5152], type: "feature-card-grid", summary: "'Stop chasing clients for payments' H2, paragraph, 2x2 grid of payment features with dashed dividers, 3D blue Pay key.", composition: "2x2 grid inside the 600 column", why_here: "Core money value, set as a compact reference grid."}
+  - {order: 5, y: [5152, 5931], type: "product-showcase", summary: "'Present your services with style': paragraph and a 600x260 fanned strip of themed portal screenshots.", composition: "full column-width strip", why_here: "Shows customisability (the only place the product is shown in multiple skins)."}
+  - {order: 6, y: [5931, 6916], type: "how-it-works-steps", summary: "'Go from proposal to getting paid. Here's how.' Five numbered steps joined by a dashed vertical line.", composition: "vertical timeline, 36 px blue circles", why_here: "Reduces perceived complexity just before pricing."}
+  - {order: 7, y: [6916, 7300], type: "pricing", summary: "'Pricing? Glad you asked.' One sentence: as low as 1% per finalised project, badge, plus 20% competitor comparison blockquote.", composition: "badge left + text right, quote below", why_here: "Price disclosed in plain language instead of tiers."}
+  - {order: 8, y: [7300, 8120], type: "other:founder-note", summary: "Tilted white paper card 'Founder memo' with signature and portrait.", composition: "centred rotated card (~-2 degrees) with grainy stacked-paper edge", why_here: "Trust substitute for missing testimonials and logos."}
+  - {order: 9, y: [8160, 8620], type: "final-cta", summary: "App icon, serif H2 'Grow your freelance business with Portal. Join beta now.', paragraph, blue Join beta pill.", composition: "centred stack", why_here: "Repeats the hero CTA with the page's one saturated button."}
+  - {order: 10, y: [8620, 9112], type: "footer", summary: "Two-paragraph cross-link note ('With much love from Berlin, Germany'), Contact/Blog/Legal, copyright, painted mountain bleeding off the page end.", composition: "600 px left text + right link column", why_here: "Human sign-off; illustration bookends the hero painting."}
+visual_assets:
+  - {type: "painterly-illustration", where: "hero frame scene (robot on hill at dusk), portal theme strip, closing mountain", purpose: "Mood and brand character; gives UI mock a world", essential: true, creation_hypothesis: "Illustrated or AI-assisted pixel-textured painting with grain; palette matched to hero sky", implementation_candidates: ["WebP/AVIF raster crops", "CSS gradient sky + raster painting"], confidence: STRONG}
+  - {type: "product-ui-html", where: "hero frame, tilted cards in section 3, contract/signature card", purpose: "Show product as stylised floating cards", essential: true, creation_hypothesis: "Real HTML/CSS cards or exported screenshots with 1-4 degree rotation and soft shadow", implementation_candidates: ["CSS transform rotate on cards", "screenshot PNG with shadow"], confidence: WEAK}
+  - {type: "3d-render-object", where: "blue 'Pay' key, y~4980, ~195x95", purpose: "Tactile metaphor for one-click pay", essential: false, creation_hypothesis: "Blender/Spline style render exported as transparent PNG", implementation_candidates: ["PNG/WebP with alpha", "Spline"], confidence: WEAK}
+  - {type: "icon-set-flat", where: "36-48 px solid colour circles in feature index and payments grid", purpose: "Scan anchors, semantic colour", essential: true, creation_hypothesis: "SVG icons in circles", implementation_candidates: ["inline SVG"], confidence: STRONG}
+  - {type: "hand-drawn", where: "'Latest feature release' arrow note, 'With love, Roman' signature", purpose: "Human warmth", essential: false, creation_hypothesis: "Handwriting webfont or SVG paths", implementation_candidates: ["SVG path", "script webfont"], confidence: WEAK}
+  - {type: "grain-texture", where: "paper-stack edge under founder memo card, scene paintings", purpose: "Tactile paper feel", essential: false, creation_hypothesis: "noise PNG/SVG filter", implementation_candidates: ["SVG feTurbulence", "PNG noise"], confidence: WEAK}
+surfaces:
+  radii_px: [58, 46, 28, 24, 16, 14, 18]   # hero frame outer ~58, inner screen ~46, showcase frames ~28, inner card ~24, stack cards ~16, memo ~14, pills full
+  shadows: "Soft, large-blur, low-opacity drop shadows under frame and tilted cards; offset paper-stack shadow under memo."
+  borders: "1px dashed hairlines (x660-1260) as the only structural device; 3 px blue left rule on blockquote."
+  glass: "Frosted translucent card over the painting inside the hero frame (card blurs painting behind)."
+  textures: "Grainy stacked-paper edge on memo card; mist/fog painted edges in hero."
+motion:
+  observed: false
+  inferred:
+    - {pattern: "tilted floating cards likely parallax/scroll-in", evidence: "cards rotated 1-4 degrees and overlapping their own stack, as if frozen mid-animation", confidence: WEAK}
+    - {pattern: "showcase strip is a carousel/stack", evidence: "4 frames fanned with only the first fully visible", confidence: STRONG}
+capture_artifacts:
+  - "No blank/half-faded blocks found; every tile renders fully."
+  - "Nav is present only in t01 (not repeated in t02+) so no sticky nav is visible in the stitched capture (STRONG)."
+copy:
+  headline_formula: "'Your beautiful [noun].' + 'From [step] to [outcome].' - two-sentence promise, outcome second"
+  voice: "Warm indie-founder, playful and slightly self-aware ('rad as heck, I know!', 'Smooth like butter', 'Cherry on top')."
+  cta_language: ["Join beta", "Join beta now"]
+  proof_devices: ["founder memo with name, photo and signature", "transparent pricing + competitor fee comparison (1% vs 20%)", "Stripe/Klarna/Apple Pay/PayPal marks as credibility by association"]
+  narrative_arc: "promise -> problem (PDFs) -> feature index -> four deep dives (types, subscriptions, files, contracts) -> payments -> branding -> how it works -> price -> founder letter -> beta CTA"
+signature_moves:
+  - "Hero sky painting that fades into the page via painted mist, no hard edge"
+  - "Product shown as a painted scene in a white-bezel tablet frame"
+  - "Dashed hairlines instead of background changes to separate every block"
+  - "Tilted, overlapping floating UI cards that behave like physical objects"
+  - "Hand-written marginalia and signature, tilted paper founder memo"
+  - "Serif display + grotesk body in a single 600 px reading column"
+expensive_because:
+  - "Single coherent illustrated world (sky -> robot -> mountain) bookends the page"
+  - "Restraint after the hero: no stock icons, no gradients, only #f5f5f5 and black"
+  - "Large soft radii (58 px frame) and white bezel feel like physical product"
+  - "Tight serif headlines with disciplined negative tracking"
+removable_without_harm:
+  - "Duplicate 'Personalize your portals' index item and the whole index (it repeats the deep dives)"
+  - "Second paragraph in intro and long paragraphs in section 3 and 5"
+  - "Nine-item feature list (duplicates later sections)"
+essential_to_identity:
+  - "Dusk sky + painted robot"
+  - "Serif headlines"
+  - "Hand-drawn notes and founder memo"
+  - "Dashed hairline structure"
+weaknesses:
+  - "Page is a long document: 600 px column leaves 69% of a 1920 viewport empty and the body never changes background, so rhythm flattens after y~1200."
+  - "Product UI inside hero frame is 7-9 px type, unreadable at page scale; the frame sells mood, not function."
+  - "Feature illustrations (stacked cards, files) use ~12-14 px type and cannot be read without zoom."
+  - "Copy is long and has typos ('Recieve', 'paid our to', 'to you connected Stripe account') and a duplicated list item; undermines the 'beautiful' promise."
+  - "Only one CTA style, and no CTA between the hero and y~8500 (7,400 px)."
+  - "No logos, testimonials or numbers; trust relies on a single founder letter."
+reusable_principles:
+  - "Let the hero image dissolve into the page colour (painted mist) so the fold never reads as a seam."
+  - "After a saturated hero, drop to one neutral background and carry rhythm with hairlines and type scale."
+  - "Show product as stylised floating objects (tilted cards) instead of full screenshots."
+  - "Use one illustrated character/world at both ends of the page as a bookend."
+  - "Replace missing social proof with a human letter and plain-language pricing."
+reference_specific:
+  - "Orange robot mascot and the sky-to-mountain painting"
+  - "Handwritten 'Latest feature release' note"
+  - "Scalloped 1% badge"
+implementation_complexity: medium
+observation_ids: ["OBS-009-001 to OBS-009-038"]
+limitations:
+  - "Motion, hover and scroll behaviour NOT CHECKED (stills only)."
+  - "Fonts UNKNOWN; sizes are from cap height (+-8%)."
+  - "Text inside UI mocks too small to read; transcribed only where legible."
+  - "Dashed-line y positions read from tile offsets and spot-checked with PIL."

@@ -1,0 +1,142 @@
+id: REF-002
+identity:
+  site: "WorkOS Atlas (WorkOS)"
+  site_confidence: STRONG   # WorkOS logo + 'WorkOS Atlas' kicker legible; inventory identity confirmed
+  url: null
+  category: "dev-tool"      # AI app-building platform for enterprise IT; also ai-saas
+  source_type: live-capture
+  files:
+    original: "full-page-screenshot (1).jpeg"
+    tiles_dir: "research/tiles/REF-002"
+    overview: "research/overviews/REF-002_overview.jpg"
+    crops:
+      - research/crops/REF-002/REF-002_nav-hero-head_y0-520.jpg
+      - research/crops/REF-002/REF-002_hero-icon-grid_y620-1100.jpg
+      - research/crops/REF-002/REF-002_feature-cards_y1500-1900.jpg
+      - research/crops/REF-002/REF-002_dark-security_y3440-3720.jpg
+      - research/crops/REF-002/REF-002_product-showcase_y4620-5320.jpg
+      - research/crops/REF-002/REF-002_app-cluster_y5700-6200.jpg
+      - research/crops/REF-002/REF-002_final-cta_y6400-7000.jpg
+  viewport: {width_css: 1920, confidence: STRONG}
+  page_height_px: 7627      # VERIFIED (PIL)
+aesthetic:
+  primary: [clean-light-saas]
+  secondary: [glass-3d, other:enterprise-restraint]
+  mode: mixed               # light with one dark band (~19% of height)
+  one_line: "Quiet enterprise-grade neutrals with one periwinkle gradient spent only at the top and bottom; the colour and fun live inside emoji-tile product art, the type does the talking."
+hero:
+  composition: "centered-stack-over-product"
+  alignment: center
+  dominant_focal_point: "Two-line headline 'Vibe-code anything. Secure everything.' (black on pale gradient), with the 10x4 emoji-app grid as the second anchor"
+  eye_path: ["Headline (y208-335)", "Black pill 'Request early access' (y446)", "Centre 'A' glass tile inside emoji grid (y~865)"]
+  headline: {text: "Vibe-code anything. Secure everything.", lines: 2, cap_height_px: 48, font_size_est_px: 69, line_height_est: 0.94, max_width_px: 585, confidence: "STRONG (cap VERIFIED, size derived)"}
+  subheadline: {text: "Build internal software with AI. Atlas secures every app with SSO, role-based access and audit logs.", font_size_est_px: 24, max_width_px: 523}
+  ctas:
+    - {label: "Request early access", role: primary, style: "solid black pill", height_px: 44, radius: "full pill (22)"}
+    - {label: "Watch the keynote", role: secondary, style: "grey pill with play-circle icon", height_px: 44, radius: "full pill (22)"}
+  nav: {style: "transparent-over-hero", height_px: 84, items: 5, cta_in_nav: "No filled CTA; outlined pill 'Sign in' only", logo: "mark + wordmark, black, left at x360"}
+  fold: "y1080 cuts through the 4th row of the emoji grid; the grid keeps running to y1092 and the hero gradient ends hard at y1157, so the whole product art is nearly one screen."
+typography:
+  display: {classification: "grotesque", character: "bold, very tight negative tracking, closed apertures, heavy 'y' tails; period after every headline", weight_est: "600-700", tracking: tight, case: "sentence case"}
+  body: {classification: "grotesque", size_est_px: 17, line_height_est: 1.5, color: "#36353a (section subs), #434446 (hero sub), #212123 (list items)"}
+  accents: ["kicker label 'WorkOS Atlas' in mid-grey above hero headline", "tiny 9-11 px UI type inside product mocks (illegible at page scale)"]
+  scale_observed_px: [69, 54, 52, 30, 24, 17, 15]
+  candidate_fonts: []       # UNKNOWN: no legible family evidence; neo/grotesque character only
+  confidence: "STRONG for classification, UNKNOWN for family"
+color:
+  background: ["#f7f7f5 hero top", "#b4c2e9 hero bottom", "#ffffff sec 2 / sec 7", "#f2f2f4 sec 3 band + cards", "#131313 dark band", "#f7f7f9 footer"]
+  text: ["#000000 headlines (hero, nav)", "#36353a/#434446 sub copy", "#c7c7c7 sub on dark", "#74757a footer links"]
+  accents: ["#b4c2e9..#bcc2e0 periwinkle (gradient only)", "#bcbed4 footer logo tint", "green 'Protected by SSO' chip and red/orange emoji inside art"]
+  gradients:
+    - "hero: vertical #f7f7f5 (y100) -> #dee2ee (y600) -> #b4c2e9 (y1130), hard cut to #fff at y1157"
+    - "showcase section 6: #f5f4f2 (y4700) -> #b8c6eb (y5290), hard cut to #fff at y5318"
+    - "final CTA: #f7f6f4 (y6400) -> #b9c7ec (y7000), hard cut to #f7f7f9 footer at y7037"
+  distribution: "Neutral greys carry 80% of the page; the only chromatic field is the periwinkle gradient, repeated three times at the bottom of light sections (hero, showcase, CTA), each ending on a hard edge. Dark band (#131313) occupies y3057-4540."
+  confidence: "VERIFIED (sampled, JPEG +-3)"
+layout:
+  container_px: 1200        # nav/footer 360-1560
+  content_width_px: 1136    # 392-1528 for headings and cards
+  grid: "left-aligned heading + 2/3-column card rows; hero, sec 5, sec 7 and CTA centred"
+  gutter_px: 20
+  section_padding_px: [120, 130]
+  density_profile: "Dense: section 2 (17 list items + 2 headings in ~1000 px) and the dark 3-column list. Airy: hero text block, section 7 headline, CTA."
+  rhythm: "gradient(1157) / white(1106) / grey(793) / dark(1483) / gradient-light(778) / white(1034) / gradient(685) / footer(590): light-light-dark-light with identical ~120 px section padding."
+sections:
+  - {order: 1, y: [0, 1157], type: "hero", summary: "Kicker, 2-line headline, sub, 2 pills, emoji-app grid with glass Atlas tile", composition: "centred stack over product grid", why_here: "Promise first, then a visual proof of 'anything' = 40 different apps"}
+  - {order: 2, y: [1158, 2264], type: "feature-card-grid", summary: "'Every app comes with the whole platform.' two grey cards listing 17 platform features with icon chips", composition: "left heading, 2 equal cards (558 wide, gap 20)", why_here: "Turns 'secure' into a checklist; densest block"}
+  - {order: 3, y: [2264, 3057], type: "how-it-works-steps", summary: "'Turn an idea into an app your coworkers can use.' three white cards Prompt / Deploy / Share on grey band", composition: "left heading + 3 cards 365 wide", why_here: "Three-verb mental model after the feature inventory"}
+  - {order: 4, y: [3057, 3900], type: "security-compliance", summary: "Dark band: 'Enterprise-grade security on every app, automatically.' + one 3-column bordered card, 12 checkmarked claims", composition: "left heading, wide hairline card", why_here: "Dark = trust/serious tone change before the admin story"}
+  - {order: 5, y: [3900, 4540], type: "integrations", summary: "'Connect your company's tools once. Every app can use them.' centred on same dark bg, white pill CTA, ghost tilted tiles at left", composition: "centred stack", why_here: "Second CTA at the dark band's bottom"}
+  - {order: 6, y: [4540, 5318], type: "product-showcase", summary: "'Built for the work your company actually does.' left; Flashboard dashboard + chat window bleeding off the right edge", composition: "text left / overlapping UI windows right, cropped by viewport", why_here: "First look at a real finished app UI"}
+  - {order: 7, y: [5318, 6352], type: "use-cases", summary: "'Your next 50 apps are already secure.' centred; staggered carousel of prompt-quote cards + browser mocks + floating app icons", composition: "bleeding horizontal cluster at varying heights", why_here: "Proves breadth (50 apps) and ties each to an integration chip"}
+  - {order: 8, y: [6352, 7037], type: "final-cta", summary: "Atlas app icon, 'Let everyone build. Keep IT in control.', same two pills", composition: "centred stack on gradient (hero bookend)", why_here: "Repeat of hero offer"}
+  - {order: 9, y: [7037, 7627], type: "footer", summary: "Muted logo + 4 link columns (Products 13, Developers 3, Resources 6, Company 8), social row", composition: "logo left, columns right", why_here: "Enterprise discovery of the other WorkOS products"}
+visual_assets:
+  - {type: "icon-set-3d", where: "hero grid (40 tiles)", purpose: "Show breadth of apps users could build", essential: true, creation_hypothesis: "Apple-emoji style glyphs set on rounded glassy squares, soft inner highlight + drop shadow; grid with hairline cell borders", implementation_candidates: ["CSS rounded squares + emoji or 3D PNG icons", "SVG grid with CSS box-shadow"], confidence: "STRONG"}
+  - {type: "glass-3d", where: "hero centre tile, CTA app icon (120x120)", purpose: "Brand symbol 'A' as tactile app", essential: true, creation_hypothesis: "3D-rendered or layered gradient glass tile", implementation_candidates: ["rendered PNG/WebP", "layered CSS gradients"], confidence: "WEAK"}
+  - {type: "product-ui-html", where: "section 6 (Flashboard dashboard + chat) and section 7 cards", purpose: "Concrete proof of output", essential: true, creation_hypothesis: "Real HTML/CSS UI reproduction (text-based, crisp at 9-11 px) rather than a bitmap screenshot", implementation_candidates: ["HTML component mock", "static SVG/PNG export"], confidence: "STRONG that it is crisp vector/DOM-like; UNKNOWN which"}
+  - {type: "icon-set-flat", where: "section 2/3/4 lists (line icons in 40 px rounded chips)", purpose: "Scannability", essential: false, creation_hypothesis: "Outline icon library, 1.5 px stroke", implementation_candidates: ["any outline icon set"], confidence: "STRONG"}
+surfaces:
+  radii_px: [22, 24, 28, 40]   # pill buttons 22; cards ~24 (+-4); app tile ~18-20; CTA app icon ~28; chat window ~16
+  shadows: "Almost none on cards (flat grey fills). Soft diffuse shadows only on glass app tiles and the floating chat window."
+  borders: "1px hairlines: hero grid cells (#cfd5ed on periwinkle), dark 3-column card (#2a2a2a-ish on #191919), outlined 'Sign in' pill"
+  glass: "Hero grid tiles and Atlas tile: frosted white with inner highlight"
+  textures: "none; smooth gradients"
+motion:
+  observed: false
+  inferred:
+    - {pattern: "Horizontal carousel/marquee of app cards in section 7", evidence: "Cards cut at both x<0 and x>1860; staggered y offsets; icons floating between", confidence: "STRONG"}
+    - {pattern: "Scroll-in / parallax of ghost tilted tiles in dark section 5", evidence: "Cropped translucent rounded squares at x316-520, y~3980-4230", confidence: "WEAK"}
+    - {pattern: "Staged reveal of emoji grid", evidence: "Empty grid cells and a half-empty 5th column", confidence: "WEAK"}
+capture_artifacts:
+  - "Cropped ghost tiles in the dark band look like mid-animation frames (WEAK)"
+  - "Section 7 cards cut by both viewport edges: horizontal overflow (carousel) rather than a layout error"
+  - "No repeated header: nav is not fixed in the capture (nav appears once), or sticky was flattened (WEAK)"
+  - "Hero duplicated in REF-022 per inventory (not a correction)"
+copy:
+  headline_formula: "Imperative antithesis 'X anything. Y everything.' for the hero; plain declarative benefit sentence with period for every section: 'Every app comes with the whole platform.'"
+  voice: "Calm, precise, enterprise-literate; short sentences, concrete nouns (SSO, audit log, secrets)"
+  cta_language: ["Request early access", "Watch the keynote", "Sign in"]
+  proof_devices: ["Concrete UI mock data ($96,000, 1,200 leads)", "Named integrations (Slack, Notion, Linear, GitHub, Stripe)", "'Protected by SSO' badges on app icons"]
+  narrative_arc: "Promise (vibe-code + secure) -> what every app gets -> how in 3 verbs -> why IT can trust it (dark) -> how it connects -> proof of real outputs -> breadth of use cases -> repeat offer."
+signature_moves:
+  - "Emoji-app grid as hero art: 40 tiny apps = 'anything', in a hairline-ruled field"
+  - "Antithetical two-line hero headline in tight, heavy grotesque"
+  - "One dark band in an otherwise pale page to carry the security story"
+  - "Hard-edged periwinkle gradient bookends (hero/showcase/CTA)"
+  - "Cards inverted tone between sections (grey-on-white then white-on-grey)"
+expensive_because:
+  - "Restraint: three neutrals + one hue, same 120 px padding, same left edge x392 for every heading"
+  - "Typographic tracking and size consistency (54 px for every H2)"
+  - "Product art is real-looking, crisp UI instead of abstract decoration"
+  - "Soft glass tiles with consistent light direction"
+removable_without_harm:
+  - "The ghost tilted tiles in the dark section (no reading value)"
+  - "Section 3 and section 2 could merge: both explain what you get"
+  - "Footer with 30 links (enterprise default) could be shortened for a one-product page"
+essential_to_identity:
+  - "Emoji tile grid + glass 'A'"
+  - "Periwinkle gradient + near-black"
+  - "Two-line antithesis headline"
+weaknesses:
+  - "Sections 2, 3 are left-heavy: half the row (x>940) empty beside the heading, so scanning feels like a document, not a story"
+  - "Product UI in section 6 uses 9-11 px type that cannot be read at page scale; the clip off the right edge reads as accidental"
+  - "Dark section 4 card is nearly invisible (ΔL≈6 over bg); it is whisper-quiet, security checklist has no hero moment"
+  - "Section 7 cluster is busy and carries three card types with no obvious reading order"
+  - "No customer proof or logos anywhere (early-access product), so trust relies entirely on copy"
+reusable_principles:
+  - "Spend one chromatic gradient only at the page's top and bottom and keep everything between neutral"
+  - "Give a heading system one size, one left edge, one padding value and let the content vary"
+  - "Prove 'anything' with a grid of many small distinct objects, not one big screenshot"
+  - "Change tone (light to dark) once, for the content that needs the most trust"
+  - "Invert component tone (grey card on white, white card on grey) to reuse one component across adjacent sections"
+reference_specific:
+  - "Emoji app grid + 'A' glass tile tied to Atlas branding"
+  - "'Vibe-code' voice (enterprise sells to AI-curious IT)"
+implementation_complexity: medium
+observation_ids: [OBS-002-001, OBS-002-002, OBS-002-003, OBS-002-004, OBS-002-005, OBS-002-006, OBS-002-007, OBS-002-008, OBS-002-009, OBS-002-010, OBS-002-011, OBS-002-012, OBS-002-013, OBS-002-014, OBS-002-015, OBS-002-016, OBS-002-017, OBS-002-018, OBS-002-019, OBS-002-020, OBS-002-021, OBS-002-022, OBS-002-023, OBS-002-024, OBS-002-025, OBS-002-026, OBS-002-027, OBS-002-028, OBS-002-029, OBS-002-030, OBS-002-031, OBS-002-032, OBS-002-033, OBS-002-034]
+limitations:
+  - "Still image only: all motion is inferred (WEAK/STRONG), never verified"
+  - "Font family UNKNOWN"
+  - "Corner radii estimated from curves (+-4 px)"
+  - "Hover/focus/dropdown states (Products, Resources menus) not visible"

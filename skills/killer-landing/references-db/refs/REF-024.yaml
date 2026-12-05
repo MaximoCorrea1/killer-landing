@@ -1,0 +1,97 @@
+id: REF-024
+identity:
+  site: "CentryAI (concept)"
+  site_confidence: VERIFIED (wordmark and headline read)
+  url: null
+  category: ai-saas
+  source_type: design-concept
+  files: {original: "HX9VwtsaQAAzBVM.jfif", tiles_dir: null, overview: null, crops: ["research/crops/REF-024/REF-024_nav_pill.png", "research/crops/REF-024/REF-024_store_buttons.png", "research/crops/REF-024/REF-024_phone_stickers.png", "research/crops/REF-024/REF-024_icon_pile_left.png", "research/crops/REF-024/REF-024_glows_page.png"]}
+  viewport: {width_css: 1440, confidence: STRONG (frame inside the shot measures exactly 1440x1024; concept, not a live viewport)}
+  page_height_px: 1024
+aesthetic:
+  primary: [clean-light-saas, apple-product-marketing]
+  secondary: [glass-3d]
+  mode: light
+  one_line: "Neutral paper page with a tight near-black question, a dark phone rising from the bottom edge and a pile of greyed 3D app tiles that stands for forgotten subscriptions."
+hero:
+  composition: centered-stack-over-product
+  alignment: center
+  dominant_focal_point: "Dark phone UI (only dark mass), centred below the copy"
+  eye_path: ["Headline Forgotten subscriptions? Never again.", "Black Google Play badge", "Phone with Netflix and cancelled HBO tiles"]
+  headline: {text: "Forgotten subscriptions? Never again.", lines: 2, cap_height_px: 47, font_size_est_px: 67, line_height_est: 1.0, max_width_px: 718, confidence: "VERIFIED on a 1440 frame (concept: WEAK for a real viewport)"}
+  subheadline: {text: "CentryAI scans your Gmail or iCloud inbox, finds every subscription you're paying for, and tells you which ones to cut.", font_size_est_px: 22, max_width_px: 614}
+  ctas: [{label: "Google Play (GET IT ON)", role: primary, style: "black store badge 192x64", height_px: 64, radius: "~32"}, {label: "App Store (Coming soon on the)", role: secondary, style: "light store badge 174x64", height_px: 64, radius: "~32"}, {label: "Download app", role: primary, style: "blue gradient pill #57a8fc to #3482fe with arrow circle, 180x54, inside nav", height_px: 54, radius: "full"}]
+  nav: {style: floating-pill, height_px: 58, items: 6, cta_in_nav: "blue Download app pill", logo: "shield glyph + CentryAI"}
+  fold: "Frame bottom at y1104 (hero ~1016 px) cuts the phone inside the Netflix card; stats section follows."
+typography:
+  display: {classification: grotesque, character: "medium weight, very tight tracking so word spaces nearly close, LH 1.0", weight_est: "500-600", tracking: tight, case: "sentence case"}
+  body: {classification: grotesque, size_est_px: 22, line_height_est: 1.27, color: "#525356 (7.2:1)"}
+  accents: ["13 px microcopy 7-day free trial", "numerals in phone UI at large size"]
+  scale_observed_px: [67, 49, 22, 18, 15, 13]
+  candidate_fonts: []
+  confidence: "STRONG sizes on 1440 frame; UNKNOWN family"
+color:
+  background: ["#f7f7f7 hero page", "#f6f6f6 lower page", "#d8dce7 canvas", "glows #ced9f0 (blue), #f4ede5 (peach), #e3ebfb top-right"]
+  text: ["#07070a headline", "#525356 sub"]
+  accents: ["#57a8fc to #3482fe nav CTA", "orange-peach arc and magenta-pink card inside phone", "Netflix red tile"]
+  gradients: ["radial pastel glows behind the phone and in the page corner, all under 15 percent saturation", "nav CTA vertical blue"]
+  distribution: "Page neutral; brand blue only on the nav CTA; product colour contained in the phone and tiles; 0.4 percent of the page is blue-hue."
+  confidence: VERIFIED (sampled)
+layout:
+  container_px: 1440
+  content_width_px: 718
+  grid: "centred single axis x800; phone 320 wide (x640-960); nav pill 844 wide"
+  gutter_px: 0
+  section_padding_px: [92, 225]
+  density_profile: "Compact copy block (~330 px), dark phone and tiles fill the lower 40 percent"
+  rhythm: "nav-headline 107, headline-sub 23, sub-badges ~38, badges-microcopy 9, microcopy-phone ~36"
+sections:
+  - {order: 1, y: [88, 1104], type: hero, summary: "Floating nav, headline, sub, store badges, microcopy, phone with stickers, tile pile", composition: "centred stack over product", why_here: "Frame is one hero"}
+visual_assets:
+  - {type: device-mockup, where: "centre", purpose: "Show the dial of spend and a renewal card", essential: true, creation_hypothesis: "iPhone-style frame with dark UI render; screen designed in Figma", implementation_candidates: ["static WebP with CSS clip at the hero bottom", "HTML phone with real UI components"], confidence: STRONG}
+  - {type: 3d-render-object, where: "Netflix and HBO stickers at the phone corners; tile pile at the bottom", purpose: "Story: cancelled subscriptions and a zombie heap", essential: true, creation_hypothesis: "3D rounded-square app tiles rendered with soft lighting, greyed with opacity for the pile", implementation_candidates: ["pre-rendered PNG sprites", "CSS 3D with layered shadows"], confidence: STRONG}
+  - {type: gradient-mesh, where: "behind the phone", purpose: "soft blue and peach depth", essential: false, creation_hypothesis: "radial gradients at low opacity", implementation_candidates: ["CSS radial-gradient layers"], confidence: STRONG}
+surfaces: {radii_px: [14, 32, 999], shadows: "soft shadow under the nav pill and tiles", borders: "1 px light border on the nav pill", glass: "white pill with soft shadow, not frosted", textures: "none"}
+motion:
+  observed: false
+  inferred:
+    - {pattern: "phone UI and tile stickers may animate (gauge fill, tile drop)", evidence: "stickers are tilted mid-state; HBO tile greyed with an x badge", confidence: WEAK}
+capture_artifacts: ["shot canvas #d8dce7 around a 1440x1024 frame", "phone clipped by the frame bottom", "tiles at the bottom edge fade to the page colour"]
+copy:
+  headline_formula: "Problem phrase? Never again."
+  voice: "plain, wry"
+  cta_language: ["Download app", "GET IT ON Google Play", "Coming soon on the App Store"]
+  proof_devices: ["7-day free trial", "No bank account needed"]
+  narrative_arc: "Pain > promise > store badges > product dial"
+signature_moves:
+  - "Greyed, crossed-out HBO tile beside a saturated Netflix tile"
+  - "Pile of faded 3D tiles as zombie subscriptions"
+  - "Dark phone on a light page"
+expensive_because:
+  - "neutral paper, near-black ink at 18.9:1, one blue CTA"
+  - "product colour contained inside the phone"
+  - "pastel glows under 15 percent saturation"
+removable_without_harm:
+  - "moon icon in the nav"
+  - "one of the two glows"
+essential_to_identity:
+  - "tight headline"
+  - "dark phone against light page"
+  - "cancelled-tile story"
+weaknesses:
+  - "Store badges with a coming-soon half split the primary action"
+  - "Tile pile is greyed and partly illegible, risks looking like dirt"
+  - "Pill nav with theme toggle and 3D app tiles are trend elements"
+reusable_principles:
+  - "Show the problem as an object (a pile) and the cure as a gesture (cancelled tile)"
+  - "Contain colour inside the product and keep the page neutral"
+  - "Place risk reversal 9 px under the CTA"
+  - "Crop the device at the frame bottom"
+reference_specific:
+  - "subscription tiles and zombie metaphor"
+implementation_complexity: high
+observation_ids: [OBS-024-001, OBS-024-002, OBS-024-003, OBS-024-004, OBS-024-005, OBS-024-006, OBS-024-007, OBS-024-008, OBS-024-009, OBS-024-010, OBS-024-011, OBS-024-012, OBS-024-013, OBS-024-014]
+limitations:
+  - "Design concept; one section; no responsive proof"
+  - "CROSS-LINK: REF-025 reproduces this hero at 0.422x and adds the stats section and the start of how-it-works; REF-026 continues down to a feature carousel and an alternating inbox-scanner section. This record holds the hero analysis."
+  - "Motion inferred only; font UNKNOWN"

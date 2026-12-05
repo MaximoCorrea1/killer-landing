@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "killer-landing",
+  "description": "Skills that make Claude build distinctive, art-directed landing pages.",
+  "owner": {
+    "name": "Maximo Correa",
+    "url": "https://github.com/MaximoCorrea1"
+  },
+  "plugins": [
+    {
+      "name": "killer-landing",
+      "source": "./",
+      "description": "A creative-director orchestrator, asset and motion specialists, screenshot QA and an independent review loop for landing pages.",
+      "homepage": "https://github.com/MaximoCorrea1/killer-landing",
+      "license": "MIT",
+      "keywords": ["landing-page", "design", "art-direction", "web-design", "motion"]
+    }
+  ]
+}

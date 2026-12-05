@@ -1,0 +1,96 @@
+id: REF-023
+identity:
+  site: "ContextCon (wordmark reads CONTEXT / CON)"
+  site_confidence: STRONG
+  url: null
+  category: event-community
+  source_type: live-capture
+  files: {original: "adasdasd.PNG", tiles_dir: null, overview: null, crops: ["research/crops/REF-023/REF-023_nav_pill.png", "research/crops/REF-023/REF-023_timer_headline.png", "research/crops/REF-023/REF-023_cta_proof.png", "research/crops/REF-023/REF-023_globe_labels.png", "research/crops/REF-023/REF-023_globe_left.png"]}
+  viewport: {width_css: 1847, confidence: STRONG (DPR 1; 1 px window edge)}
+  page_height_px: 977
+aesthetic:
+  primary: [minimal-typographic, bold-color-block]
+  secondary: [clean-light-saas]
+  mode: light
+  one_line: "A flat warm-white page with a heavy black question, one orange button and a huge pastel map globe rising from the bottom edge like a horizon."
+hero:
+  composition: centered-stack-over-product
+  alignment: center
+  dominant_focal_point: "Heavy black 2-line headline"
+  eye_path: ["Headline Where should the next one be?", "Orange Vote for your city pill", "Globe at the bottom edge"]
+  headline: {text: "Where should the next one be?", lines: 2, cap_height_px: 52, font_size_est_px: 74, line_height_est: 0.9, max_width_px: 575, confidence: "VERIFIED cap/width; font STRONG"}
+  subheadline: {text: "We're hosting a free, two-day creative tech conference and bringing creators, builders and founders together in one room. Help us decide where to host it.", font_size_est_px: 20, max_width_px: 465}
+  ctas: [{label: "Vote for your city ->", role: primary, style: "orange pill #ed4508, white bold text, 241x56", height_px: 56, radius: "full"}, {label: "Vote ->", role: primary, style: "orange pill #e94307 inside the dark nav pill, 84x48", height_px: 48, radius: "full"}]
+  nav: {style: floating-pill, height_px: 56, items: 4, cta_in_nav: "orange Vote pill", logo: "blocky white wordmark CONTEXT / CON on black pill"}
+  fold: "Viewport 977 cuts the globe at ~35 percent of its height (top at y637); the globe fills the bottom third."
+typography:
+  display: {classification: neo-grotesque, character: "extra bold, very tight leading, tight tracking", weight_est: "800", tracking: tight, case: "sentence case"}
+  body: {classification: neo-grotesque, size_est_px: 20, line_height_est: 1.4, color: "#6b6b6b (5.0:1)"}
+  accents: ["tiny caps map labels 9-11 px", "bold 15 px nav links", "orange and blue status dots"]
+  scale_observed_px: [74, 20, 18, 15, 13, 10]
+  candidate_fonts: [{name: "Inter-like heavy grotesque", reason: "visual resemblance only: flat-terminal t, uniform strokes, tight heavy setting; not confirmed"}]
+  confidence: "STRONG sizes; UNKNOWN family"
+color:
+  background: ["#f7f7f7 page", "globe ocean #92d5fc and #7cd0fe, land #c4e9c5, rim #edf5fe"]
+  text: ["#111111 headline", "#6b6b6b body"]
+  accents: ["#ed4508 / #e94307 orange (nav, CTA, map pin, vote dot)", "blue dot for here now"]
+  gradients: ["globe rim halo only"]
+  distribution: "About 70 percent neutral, 6.5 percent blue-hue (globe, partly in frame), orange limited to three small spots; saturation comes only from the globe and the CTA."
+  confidence: VERIFIED (sampled)
+layout:
+  container_px: 1847
+  content_width_px: 575
+  grid: "centred single column on axis x923; globe diameter ~1580 (86 percent of the viewport)"
+  gutter_px: 0
+  section_padding_px: [28, 140]
+  density_profile: "Dense centred stack (about 30 px steps), then the globe as a single mass"
+  rhythm: "chip y140, headline y204, body y359, CTA y465, stats y549, avatars y577, globe y637"
+sections:
+  - {order: 1, y: [0, 977], type: hero, summary: "Floating nav, countdown chip, headline, body, orange CTA, live votes and avatars, map globe", composition: "centred stack over horizon globe", why_here: "Single viewport capture"}
+visual_assets:
+  - {type: map-globe, where: "bottom of hero", purpose: "Product and proof: the vote is about places", essential: true, creation_hypothesis: "map-styled globe render with labelled regions and an orange pin; maybe WebGL (WEAK)", implementation_candidates: ["WebGL globe (three.js/globe.gl class)", "pre-rendered WebP with pin overlays"], confidence: WEAK}
+  - {type: avatars, where: "just voted stack", purpose: "live social proof", essential: false, creation_hypothesis: "overlapped avatar chips (initials and photos)", implementation_candidates: ["CSS overlapped circles"], confidence: STRONG}
+surfaces: {radii_px: [999, 36], shadows: "heavy soft shadow under the dark nav pill", borders: "1 px hairline on the countdown chip", glass: "none", textures: "none"}
+motion:
+  observed: false
+  inferred:
+    - {pattern: "live counters and just-voted avatars", evidence: "4,760 votes, 6 here now, countdown with seconds", confidence: WEAK}
+    - {pattern: "interactive or rotating globe", evidence: "orange pin on a map sphere cropped at the fold", confidence: WEAK}
+capture_artifacts: ["1 px window edge at x0", "viewport capture not full page", "countdown frozen at 7d 12h 02m 08s"]
+copy:
+  headline_formula: "Question about the audience's own choice"
+  voice: "direct, community, informal"
+  cta_language: ["Vote for your city", "Vote", "Log in"]
+  proof_devices: ["4,760 votes counter", "6 here now", "avatar stack with just voted", "countdown urgency chip"]
+  narrative_arc: "Question > why > act > live evidence > map"
+signature_moves:
+  - "One orange repeated in nav, button and map pin"
+  - "Giant globe cropped like a horizon"
+  - "Live votes and avatars 40 px under the button"
+expensive_because:
+  - "flat neutral page, one black pill, one orange pill"
+  - "headline at LH 0.9 and 17.6:1 contrast"
+removable_without_harm:
+  - "countdown chip if urgency is carried elsewhere"
+  - "Live nav item if not primary"
+essential_to_identity:
+  - "single orange action colour"
+  - "horizon globe"
+  - "live proof under the CTA"
+weaknesses:
+  - "Globe uses a stock-map look (pale labels, tiny caps) rather than a branded object"
+  - "Avatar stack mixes initials and generic photos"
+  - "Nav wordmark small and hard to read"
+reusable_principles:
+  - "Use one action hue everywhere (nav CTA, hero CTA, visual accent)"
+  - "Put live proof within 40 px of the primary CTA"
+  - "Crop a large object at the fold as a horizon that doubles as the product"
+  - "Keep display type heavy and tight instead of larger"
+reference_specific:
+  - "city-vote globe"
+implementation_complexity: high
+observation_ids: [OBS-023-001, OBS-023-002, OBS-023-003, OBS-023-004, OBS-023-005, OBS-023-006, OBS-023-007, OBS-023-008, OBS-023-009, OBS-023-010, OBS-023-011, OBS-023-012, OBS-023-013, OBS-023-014, OBS-023-015]
+limitations:
+  - "Not full page; nothing below y977"
+  - "INVENTORY CORRECTION: identity was unknown; the wordmark reads CONTEXT / CON, so the site is ContextCon (STRONG)"
+  - "Globe technology UNKNOWN; motion inferred only"

@@ -1,0 +1,177 @@
+id: REF-003
+identity:
+  site: "Vovy (vovy.ai, computer-use agent for Mac and Windows)"
+  site_confidence: VERIFIED   # 'vovy' pixel wordmark in nav and footer, vovy.ai and team@vovy.ai visible
+  url: null
+  category: ai-saas
+  source_type: live-capture
+  files:
+    original: "full-page-screenshot (2).jpeg"
+    tiles_dir: "research/tiles/REF-003"
+    overview: "research/overviews/REF-003_overview.jpg"
+    crops:
+      - "research/crops/REF-003/REF-003_nav_y0-120.jpg"
+      - "research/crops/REF-003/REF-003_hero-headline-cta_y100-560.jpg"
+      - "research/crops/REF-003/REF-003_hero-product_y560-1460.jpg"
+      - "research/crops/REF-003/REF-003_app-icon-cloud_y1560-2290.jpg"
+      - "research/crops/REF-003/REF-003_feature-cards_y2440-3380.jpg"
+      - "research/crops/REF-003/REF-003_work-explain-modes_y3480-4400.jpg"
+      - "research/crops/REF-003/REF-003_pricing_y4540-5480.jpg"
+      - "research/crops/REF-003/REF-003_faq_y5590-6200.jpg"
+      - "research/crops/REF-003/REF-003_final-cta-fade_y6340-7060.jpg"
+      - "research/crops/REF-003/REF-003_footer-wordmark_y7000-7699.jpg"
+  viewport: {width_css: 1920, confidence: STRONG}
+  page_height_px: 7699        # VERIFIED
+aesthetic:
+  primary: [clean-light-saas, playful-3d]
+  secondary: [retro-nostalgic, bold-color-block]
+  mode: mixed
+  one_line: "White page, chunky sky-blue 3D-edged buttons and a rendered robot mascot; a very heavy tight hero headline with a blue gradient 'Vovy builds.', ending in a full-bleed saturated-blue footer with a giant pixel-font wordmark."
+hero:
+  composition: centered-stack-over-product
+  alignment: center
+  dominant_focal_point: "Two-line extra-bold headline: black 'You talk.' over gradient-blue 'Vovy [mascot] builds.'"
+  eye_path:
+    - "'You talk.' black ultra-bold headline"
+    - "Blue gradient 'Vovy' + inline mascot + 'builds.' (colour and mascot pull the eye down-right)"
+    - "Chunky blue 'Email me the Mac link' button, then the macOS desktop demo with the voice prompt 'Build me a booking app for my dog walkers'"
+  headline: {text: "You talk. Vovy builds.", lines: 2, cap_height_px: 72, font_size_est_px: 100, line_height_est: 100, max_width_px: 610, confidence: "VERIFIED (cap Y 140-212); size STRONG"}
+  subheadline: {text: "Vovy is a computer use agent that works like a technical co-founder. Say what you want and watch it build in any app on your computer.", font_size_est_px: 21, max_width_px: 645}
+  ctas:
+    - {label: "Email me the Mac link", role: primary, style: "solid #1793e3 with 4 px darker bottom edge (#0c64a8) giving a pressable 3D look, mail icon", height_px: 51, radius: "~14px"}
+    - {label: "See how it works", role: secondary, style: "white with light-blue 3-4 px bottom edge, blue text", height_px: 51, radius: "~14px"}
+  nav: {style: floating-pill, height_px: 52, items: 3, cta_in_nav: "Email me the Mac link (blue 3D button, ~170x34)", logo: "Mascot head icon + pixel-font 'vovy.ai' wordmark in sky blue"}
+  fold: "y=1080 sits inside the macOS desktop demo (frame 348-1571 x 567-1347) just below the browser toolbar and over the product UI (PawPals booking mock). The prompt bubble and cursor mascot are on screen. Scenario tabs (Building / Work / School / Everyday) are beneath the fold at y 1376."
+typography:
+  display: {classification: "heavy grotesque / neo-grotesque (hero only, UNKNOWN family); later headings fall back to a system wide bold sans", character: "Hero: ultra-bold (about 800-900), very tight negative tracking, solid 1.0 leading. Lower headings: fallback bold, ~60 px, 1.0 leading", weight_est: "800 (hero), 700 (fallback)", tracking: tight, case: "sentence case with full stops"}
+  body: {classification: "hero sub in a legible grotesque; below the fold in a system fallback sans", size_est_px: 20, line_height_est: 28, color: "slate grey (~#4b5563-ish) with a black second sentence"}
+  accents:
+    - "Gradient blue text on 'Vovy builds.' with an inline mascot image between words"
+    - "Bold uppercase CTA labels with letter-spacing (GET PRO, EMAIL ME THE MAC LINK)"
+    - "Mono for generated file names (Hero.tsx) inside product art"
+    - "Keycap chips (fn + control, option + control) beside mode headings"
+    - "Pixel display font for the wordmark only"
+    - "Grey bold quoted example commands in each mode ('Put my app live')"
+  scale_observed_px: [100, 60, 36, 30, 21, 20, 17, 14]
+  candidate_fonts: []
+  confidence: "STRONG for classes; UNKNOWN for families; fallback evident from y~1100 down"
+color:
+  background:
+    - "#ffffff page"
+    - "#f6f7fb feature cards"
+    - "#277ecd footer solid blue"
+    - "macOS desktop demo uses a warm sunset Golden Gate wallpaper (orange/purple) as the only warm block"
+  text:
+    - "#0b0f19-ish near-black headlines"
+    - "slate grey body"
+    - "#ffffff on blue footer with ~70% white links"
+  accents:
+    - "Primary blue #1793e3 (buttons), darker edge #0c64a8"
+    - "Hero gradient blue light #b6e3fa to #76bdf6 ('Vovy') to #1b86e0 ('builds.')"
+    - "Orange selected date in the demo UI (only warm accent besides the wallpaper)"
+  gradients:
+    - "Hero text: left cyan to right deeper blue across 'Vovy [mascot] builds.'"
+    - "Max pricing card: #73b8e9 top-left to #3b8dd3 bottom-right, white text"
+    - "Radial blue glow behind central Vovy app icon in app cloud"
+    - "Final CTA to footer: white to #277ecd over ~300 px vertical (y 6690-7000)"
+    - "Giant footer wordmark has a white-to-transparent top fade"
+  distribution: "One hue (sky blue) is the whole palette. Neutral white for 6000 px, then all colour is dumped in the footer at the end. Mascot and buttons carry the blue through the page."
+  confidence: VERIFIED (sampled, JPEG +-3)
+layout:
+  container_px: 1152          # cards 384-1536
+  content_width_px: 1152
+  grid: "Hero demo frame 1200 wide (360-1560); feature cards 3x2 (373 w, gutter 16-17); pricing cards 2 x 372 wide (576-1344, gutter 24); FAQ 768 wide (576-1344); mode showcases use 2-col split (laptop 540 wide left, text right, then mirrored); footer 232-1637"
+  gutter_px: 16
+  section_padding_px: [120, 260]
+  density_profile: "Airy. Peak density: 6-card capability grid and the 24-icon app cloud. Hero is sparse text over one large image."
+  rhythm: "Centred heading + sub + visual blocks, then one alternating pair (Work Mode left image, Explain Mode right image), pricing, FAQ, final CTA, blue footer. Mascot appears above headings in 3 of 7 sections."
+sections:
+  - {order: 1, y: [0, 1440], type: hero, summary: "Floating notch nav pill, two-line headline with inline mascot, sub, two CTAs, Windows link, macOS desktop demo with voice prompt and PawPals build, scenario tabs", composition: "centered-stack-over-product", why_here: "Show the whole promise (voice in, app out) in one frame"}
+  - {order: 2, y: [1582, 2270], type: integrations, summary: "Mascot with graduation cap, 'Every app. One Vovy.', two rows of 12 app icons around a glowing central Vovy app icon, 'View Example Tasks' CTA", composition: "centered-stack-floating-objects", why_here: "Compatibility claim made visual"}
+  - {order: 3, y: [2455, 3350], type: feature-card-grid, summary: "'Works on your whole computer.' 3x2 cards (screen, apps, browser, files, coding agents, any app), each with the same mascot, title, 2-line description and tiny app icons", composition: "3x2 grid", why_here: "Capability breadth as scannable cards"}
+  - {order: 4, y: [3540, 4370], type: feature-alternating, summary: "Work Mode (laptop left, text right, 'Put my app live') then Explain Mode (text left, laptop right, 'What is this error?') with keycap chips", composition: "alternating split", why_here: "Demonstrates two interaction modes with concrete example prompts"}
+  - {order: 5, y: [4560, 5430], type: pricing, summary: "Mascot, 'Simple pricing.', 7-day trial, Monthly/Yearly toggle (SAVE UP TO 33%), two cards: Pro $30 white, Max $100 blue gradient 'Most popular'", composition: "2 cards, one inverted", why_here: "Short, anchored two-tier pricing"}
+  - {order: 6, y: [5620, 6180], type: faq, summary: "'Frequently asked questions.' tab pill (4 categories) and 4 collapsed accordion rows", composition: "centered 768 col", why_here: "Objections incl. 'Do I need to know how to code?' and Windows"}
+  - {order: 7, y: [6370, 7000], type: final-cta, summary: "'Hold fn + Control. Say what you want.' sub, big uppercase blue button, small platform note; background fades white to blue", composition: "centered-stack", why_here: "Instruction-style headline doubles as how-it-works"}
+  - {order: 8, y: [7000, 7699], type: footer, summary: "Solid #277ecd footer: logo, copyright, founder-call button, social icons, 5 link columns, giant pixel 'vovy.ai' wordmark with mascot head cropped at page bottom", composition: "multi-column plus oversized wordmark", why_here: "Brand stamp; only saturated area of the page"}
+visual_assets:
+  - {type: character-mascot, where: "hero inline, above 3 section headings, repeated 6 times in the capability cards, nav and footer", purpose: "Personality and brand recall", essential: true, creation_hypothesis: "3D-rendered or AI-generated glossy robot in 3 poses (laptop, grad cap, head-only)", implementation_candidates: ["PNG with transparent background", "Lottie/video if animated (UNKNOWN)"], confidence: STRONG}
+  - {type: device-mockup, where: "hero macOS desktop (1224 wide) and two laptop frames in Work/Explain Modes", purpose: "Show the product doing work in real apps", essential: true, creation_hypothesis: "Composed screenshot: wallpaper, Dock, browser with Lovable-style app UI, prompt overlay, cursor mascot", implementation_candidates: ["static image", "video loop"], confidence: STRONG}
+  - {type: icon-set-flat, where: "app cloud (24 third-party app icons) and app chips in cards", purpose: "Compatibility proof", essential: true, creation_hypothesis: "Official app icons as rounded tiles in two rows with edge fade", implementation_candidates: ["marquee of icon tiles", "static grid"], confidence: STRONG}
+  - {type: light-effects, where: "blue radial glow behind central app icon; blue shadow under Max card", purpose: "Focus and depth", essential: false, creation_hypothesis: "CSS radial gradient / blur", implementation_candidates: ["CSS radial-gradient"], confidence: STRONG}
+  - {type: other:pixel-wordmark, where: "nav logo and giant footer logo", purpose: "Retro-tech brand voice against clean page", essential: true, creation_hypothesis: "Custom pixel-style letterforms as SVG", implementation_candidates: ["SVG"], confidence: STRONG}
+  - {type: photography, where: "Golden Gate wallpaper, dog photo in PawPals mock, bread photo in Work Mode mock", purpose: "Make fake UIs feel real", essential: false, creation_hypothesis: "Stock photos inside mock UIs", implementation_candidates: ["img"], confidence: STRONG}
+surfaces:
+  radii_px: [12, 14, 28, 999]   # cards ~12, buttons ~14, pricing cards ~28, pills round (estimates +-4)
+  shadows: "Nav pill: soft grey shadow plus a thin blue gradient line along its bottom edge. Buttons: hard 3-4 px offset darker bottom edge (not blur). Hero desktop frame: long soft shadow. Max card: large blue glow shadow"
+  borders: "1px #e5e7eb hairline on Pro card and FAQ rows; feature cards borderless on #f6f7fb"
+  glass: "none observed"
+  textures: "none"
+motion:
+  observed: false
+  inferred:
+    - {pattern: "Scenario tabs (Building / Work / School / Everyday) swap the demo", evidence: "Segmented control under the hero demo", confidence: STRONG}
+    - {pattern: "App icon cloud scrolls or reveals; edge icons are cut off at x 450 and 1450", evidence: "Rows are clipped at both sides with partial icons", confidence: STRONG}
+    - {pattern: "Cursor-mascot and prompt bubble animate in the hero demo (typing, clicking)", evidence: "Prompt pill at top of screen, mascot cursor next to the input", confidence: WEAK}
+    - {pattern: "Billing toggle changes prices", evidence: "Monthly/Yearly segmented control with SAVE UP TO 33% chip", confidence: STRONG}
+    - {pattern: "Press-down on 3D buttons", evidence: "Visible hard-edge bottom border", confidence: WEAK}
+capture_artifacts:
+  - "Web font appears to load only for the top of the page: nav, hero headline, sub and CTAs are in a refined grotesque, while all headings, cards, pricing and FAQ from y~1750 down are in a wide system-fallback bold sans (STRONG)"
+  - "Hero prompt bubble has a black rectangle at top centre (y 567-595): redaction or unrendered element"
+  - "Icon cloud is cropped at both sides with half-visible icons: marquee or mask"
+  - "Footer wordmark is cut by the page bottom (descender flush at y 7688-7699)"
+  - "Nav not repeated on later tiles: not sticky in capture"
+copy:
+  headline_formula: "Short imperative or parallel pairs with full stops: 'You talk. Vovy builds.' / 'Every app. One Vovy.' / 'Hold fn + Control. Say what you want.' Instruction-style closer."
+  voice: "Plain, direct, first-name product personification (Vovy does X); FAQ intro says 'what to know about me'"
+  cta_language: ["Email me the Mac link", "See how it works", "View Example Tasks", "GET PRO", "GET MAX", "EMAIL ME THE MAC LINK", "BOOK A FOUNDER CALL"]
+  proof_devices: ["Concrete example commands ('Put my app live', 'What is this error?')", "24 recognisable app icons", "7-day free trial with 100 credits", "Founder call button"]
+  narrative_arc: "Promise + demo > compatible with every app > capabilities > two modes with example prompts > pricing > FAQ > repeat promise as instruction > brand stamp"
+signature_moves:
+  - "Inline mascot sitting between two words of the H1"
+  - "Gradient-blue second line against black first line"
+  - "Pressable 3D buttons with hard bottom edge"
+  - "Giant pixel wordmark cropped at the bottom of a blue footer"
+  - "White-to-blue page fade into the footer"
+  - "Keycap chips next to mode names (fn + control)"
+expensive_because:
+  - "Large hero scale (about 100 px with tight tracking) and confident two-line shape"
+  - "Real-looking demo frame with prompt overlay"
+  - "Single-hue discipline"
+removable_without_harm:
+  - "Repeated mascot in all six capability cards (same pose, no information)"
+  - "The mascot above pricing and above app cloud (could be one)"
+  - "FAQ category tabs on only four questions"
+  - "Windows link under CTAs (or fold into footer)"
+essential_to_identity:
+  - "Mascot plus pixel wordmark"
+  - "Blue 3D buttons"
+  - "Tight ultra-bold hero headline"
+  - "Voice-prompt demo overlay"
+weaknesses:
+  - "Typography collapses below the hero (fallback sans at 60 px bold reads blunt and not matched to the hero)"
+  - "Six identical mascot images in the capability cards add no information"
+  - "Large unstructured whitespace and weak mid-page narrative: only text and cards between hero and pricing"
+  - "Mode showcases are small laptops (540 wide) with 11px UI, unreadable at page scale"
+  - "Only one section (footer) uses the colour; middle of page is grey-white and bland"
+  - "Heavy 3D-edge buttons clash with flat cards and thin-line FAQ rows"
+  - "Footer wordmark is cropped awkwardly at page bottom"
+reusable_principles:
+  - "Make the H1 the largest thing on the page and set it tight and ultra-bold"
+  - "Put a character inline in the headline to give a product a face"
+  - "Give primary buttons a hard offset bottom edge for a tactile feel"
+  - "Show the product doing a concrete job in the hero (prompt in, result out)"
+  - "End with an instruction-style final CTA that repeats how to start"
+  - "Fade the page background into a saturated footer to mark the ending"
+  - "Use keycap chips to show a shortcut next to a feature name"
+reference_specific:
+  - "Robot mascot and pixel wordmark"
+  - "fn + Control voice trigger"
+  - "Computer-use agent compatibility cloud"
+implementation_complexity: medium
+observation_ids: ["OBS-003-001", "OBS-003-002", "OBS-003-003", "OBS-003-004", "OBS-003-005", "OBS-003-006", "OBS-003-007", "OBS-003-008", "OBS-003-009", "OBS-003-010", "OBS-003-011", "OBS-003-012", "OBS-003-013", "OBS-003-014", "OBS-003-015", "OBS-003-016", "OBS-003-017", "OBS-003-018", "OBS-003-019", "OBS-003-020", "OBS-003-021", "OBS-003-022", "OBS-003-023", "OBS-003-024", "OBS-003-025", "OBS-003-026", "OBS-003-027", "OBS-003-028", "OBS-003-029", "OBS-003-030", "OBS-003-031", "OBS-003-032", "OBS-003-033"]
+limitations:
+  - "Intended web font unknown; fallback seen below y~1100"
+  - "Motion not provable from stills"
+  - "Whether the 'ai' in the wordmark is part of the brand is clear (vovy.ai), but redacted area in hero prompt bubble is unknown"
+  - "Radii estimated from corner curves (+-4 px)"

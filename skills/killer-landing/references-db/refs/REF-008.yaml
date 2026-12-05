@@ -1,0 +1,172 @@
+id: REF-008
+identity:
+  site: "Cluely (AI meeting assistant for Mac)"
+  site_confidence: VERIFIED   # 'Cluely' wordmark in nav/footer, copy and footer 'Cluely vs Otter', matches inventory headline
+  url: null
+  category: ai-saas
+  source_type: live-capture
+  files:
+    original: "full-page-screenshot (7).jpeg"
+    tiles_dir: "research/tiles/REF-008"
+    overview: "research/overviews/REF-008_overview.jpg"
+    crops:
+      - "research/crops/REF-008/REF-008_nav-hero-type_y0-620.jpg"
+      - "research/crops/REF-008/REF-008_hero-product_y500-1300.jpg"
+      - "research/crops/REF-008/REF-008_how-it-helps-cards_y1440-2200.jpg"
+      - "research/crops/REF-008/REF-008_instant-notes-panel_y2400-3160.jpg"
+      - "research/crops/REF-008/REF-008_undetectable-cards_y3380-4260.jpg"
+      - "research/crops/REF-008/REF-008_transcription-stats_y4440-5160.jpg"
+      - "research/crops/REF-008/REF-008_faq_y5420-5920.jpg"
+      - "research/crops/REF-008/REF-008_final-cta-footer_y5900-6946.jpg"
+  viewport: {width_css: 1920, confidence: STRONG}
+  page_height_px: 6946        # VERIFIED
+aesthetic:
+  primary: [atmospheric-sky, clean-light-saas]
+  secondary: [glass-3d, editorial]
+  mode: light
+  one_line: "A painted blue-sky hero with a serif white headline and a glowing macOS demo, then a calm white page of lavender-grey rounded panels and slate gradient-text headings that dissolves into a lavender footer with tilted glass keycaps."
+hero:
+  composition: centered-stack-atmospheric
+  alignment: center
+  dominant_focal_point: "White light-weight serif headline '#1 Undetectable AI for Meetings' on a saturated blue sky; the glowing macOS demo window below is the second mass."
+  eye_path:
+    - "Serif headline on the deep-blue sky (high contrast white on #236dcc)"
+    - "Blue glossy 'Get for Mac' button (the only saturated control, with glow)"
+    - "Orange/blue macOS desktop demo with video call and dark Cluely overlay"
+  headline: {text: "#1 Undetectable AI for Meetings", lines: 2, cap_height_px: 56, font_size_est_px: 80, line_height_est: 73, max_width_px: 481, confidence: "STRONG (cap from '#' 143-199 and A-line; serif ratio ~0.7)"}
+  subheadline: {text: "Cluely takes perfect meeting notes and gives real-time answers, all while completely undetectable", font_size_est_px: 20, max_width_px: 546}
+  ctas: [{label: "Get for Mac", role: primary, style: "glossy blue (#1f77e0) with Apple glyph, bevel and soft blue glow", height_px: 44, radius: "~8px"}]
+  nav: {style: transparent-over-hero, height_px: 64, items: 3, cta_in_nav: "none visible", logo: "Circular glyph + 'Cluely' wordmark, white, left at x=396"}
+  fold: "y=1080 is inside the macOS demo, over the video-call tiles and the overlay input (frame spans y 524-1201); the mic/End bar and Dock are just under the fold."
+typography:
+  display: {classification: "high-contrast transitional/old-style serif for the H1 only (UNKNOWN family); grotesque sans for all other headings", character: "H1: light serif, white, mid contrast, tight leading. H2s: regular grotesque, tight negative tracking, gradient from black to slate (#030305 to #2c2b31 sampled)", weight_est: "400", tracking: tight, case: "sentence case"}
+  body: {classification: "grotesque sans", size_est_px: 20, line_height_est: 28, color: "mid grey (darkest sample #696a6e) on white; white on hero"}
+  accents:
+    - "Serif only on the H1: the single editorial gesture"
+    - "Gradient text on H2s (black fading to slate across the line)"
+    - "Inline pill highlights inside card headings ('listens', 'assists') with small icons"
+    - "Large light numerals for stats (12+, 300ms, 95%) with a smaller unit"
+    - "Small uppercase tracked label 'COMPATIBLE WITH EVERY TOOL'"
+    - "Bold lead-in then grey text in 3-card captions"
+  scale_observed_px: [80, 54, 50, 36, 28, 20, 16, 14, 12]
+  candidate_fonts: []
+  confidence: "STRONG for classes; UNKNOWN for families"
+color:
+  background:
+    - "#236dcc deep blue at hero top, easing to #7ac0ea mid and to #ffffff by y~600 at the sides (painted sky)"
+    - "#ffffff main page"
+    - "#b6c0db to #d5dbeb lavender-grey panel gradients (notes panel, feature cards, transcription panel)"
+    - "#d5dbeb final CTA + footer, reached by a white to lavender fade over y 5960-6200"
+    - "#3d69e5 to #4e78f0 saturated blue left card"
+  text:
+    - "#030305 near-black H2 start, fading to ~#2c2b31"
+    - "mid grey ~#696a6e body and subs"
+    - "white on hero and on blue card"
+  accents:
+    - "Cluely blue #1f77e0 button / #4884e6 footer button gradient"
+    - "Warm orange/peach macOS wallpaper in hero demo with purple/magenta in the third card"
+    - "Neon green selection frame inside 'invisible to screen share' card"
+  gradients:
+    - "Hero sky: vertical #236dcc top to white bottom, with a bright sun glow behind the window right (x~1420) and painted blue mountain silhouettes behind the window at left and right"
+    - "Hero demo window has a coloured halo shadow: blue left, orange right"
+    - "H2 gradient text: dark to slate"
+    - "Lavender panels: #b6c0db top to #d5dbeb bottom, with radial light spot"
+    - "Footer fade: #ffffff to #d5dbeb"
+  distribution: "Saturation is front-loaded in the hero sky and the demo wallpaper, concentrated once more in the single blue card, then the rest of the page is desaturated lavender-grey; the footer is a calm lavender with a few glassy keycaps."
+  confidence: VERIFIED (sampled, JPEG +-3)
+layout:
+  container_px: 1216          # content 352-1568
+  content_width_px: 1216
+  grid: "Hero demo 1152 wide (384-1536); 2-up cards 594 wide (352-946, 975-1568) gutter 28; 3-up cards 384 wide (352-736, 768-1152, 1184-1568) gutter 32; notes panel 896 centred (512-1408); stats split 463 left card + text from x=920; FAQ rows 1216 wide; footer 352-1568"
+  gutter_px: 30
+  section_padding_px: [210, 360]
+  density_profile: "Sparse. The 3-card capability row and the stats list are the densest areas; each section is one idea. FAQ is a quiet list."
+  rhythm: "Unusually slow: ~270-360 px of white between every section, H2 + short sub + one large rounded panel, with left-aligned heading in section 2 and 5, centred in 3 and 4."
+sections:
+  - {order: 1, y: [0, 1260], type: hero, summary: "Transparent nav over painted blue sky and mountains; serif H1; sub; Get for Mac; macOS demo window with video call and a dark Cluely overlay ('What should I say?') with halo shadow", composition: "centered-stack-atmospheric", why_here: "Put the product in a believable meeting immediately"}
+  - {order: 2, y: [1470, 2160], type: feature-bento, summary: "'How Cluely helps during a meeting' left-aligned H2 and two cards: saturated blue 'Cluely listens in to the conversation' (timer, waveform) and light glass 'When you need help, Cluely assists you instantly' (dark overlay mock)", composition: "2-up cards", why_here: "Explain the two states: passive listening vs on-demand assist"}
+  - {order: 3, y: [2429, 3125], type: product-showcase, summary: "'Instant meeting notes' centred H2 + sub; 896 wide lavender panel containing a meeting-notes document screenshot", composition: "centered, single panel", why_here: "Second core feature: output (notes)"}
+  - {order: 4, y: [3395, 4200], type: feature-card-grid, summary: "'Undetectable in every way': 3 lavender cards (participants list 'No bots detected', Visible to you / Invisible to others split, keyboard keys), bold-lead captions, then 'COMPATIBLE WITH EVERY TOOL' with 5 app names (Zoom, Slack, Webex, Microsoft Teams, Google Meet)", composition: "3-up cards plus logo row", why_here: "Core differentiator proven three ways"}
+  - {order: 5, y: [4516, 5110], type: stats, summary: "'Real-time transcription': left lavender card with transcript screenshot, right three stat rows with hairlines: 12+ Languages, 300ms Response time, 95% Transcription accuracy", composition: "split-text-visual", why_here: "Quantified credibility"}
+  - {order: 6, y: [5470, 5870], type: faq, summary: "6 collapsed questions, hairline rows 1216 wide, chevrons right, no heading", composition: "list", why_here: "Objections (free? undetectable? languages?)"}
+  - {order: 7, y: [5960, 6560], type: final-cta, summary: "Page fades to lavender; left-aligned 'Meeting AI that helps during the call, not after. Try Cluely on your next meeting today.' with Get for Mac; right two tilted glass keycaps (command, return) with glow", composition: "left text, right 3D objects", why_here: "Keyboard shortcut is the product gesture, so the keys are the closing image"}
+  - {order: 8, y: [6560, 6946], type: footer, summary: "Logo; columns Product, Resources (Mobile 'New'), Compare (Cluely vs Otter / Granola, Otter Alternatives), Support; 'All systems operational' status pill; socials; copyright", composition: "multi-column", why_here: "Comparison and SEO links, trust via status"}
+visual_assets:
+  - {type: sky-clouds, where: "hero background: painted blue sky with bright horizon, snowy mountain silhouettes, sun glow", purpose: "Aspirational lightness behind the headline", essential: true, creation_hypothesis: "Rendered/painted sky gradient with mountain layer images and glow", implementation_candidates: ["layered PNG/WebP sky + mountains", "CSS gradient + SVG mountains"], confidence: STRONG}
+  - {type: device-mockup, where: "hero macOS desktop window 1152 wide with halo shadow", purpose: "Show product in context during a real call", essential: true, creation_hypothesis: "Composed screenshot of desktop wallpaper, video call and overlay with two-colour glow", implementation_candidates: ["static image", "HTML mock over wallpaper image"], confidence: STRONG}
+  - {type: product-ui-html, where: "dark Cluely overlay (also repeated in card 2)", purpose: "Demonstrate the assistant UI", essential: true, creation_hypothesis: "Designed mock UI, likely HTML or exported image", implementation_candidates: ["HTML/CSS component", "PNG"], confidence: WEAK}
+  - {type: product-ui-screenshot, where: "notes document, participants list, code editor split, transcript", purpose: "Concrete outputs", essential: true, creation_hypothesis: "Real app screenshots on lavender gradients", implementation_candidates: ["PNG with rounded panel"], confidence: STRONG}
+  - {type: glass-3d, where: "tilted command and return keycaps near final CTA", purpose: "Product gesture as an object; adds depth to a flat footer", essential: false, creation_hypothesis: "Rendered frosted glass objects with blue glow", implementation_candidates: ["PNG render", "CSS 3D transform + blur"], confidence: STRONG}
+  - {type: avatars, where: "meeting participants card (4 small circles)", purpose: "Social realism", essential: false, creation_hypothesis: "Stock portraits", implementation_candidates: ["img"], confidence: STRONG}
+surfaces:
+  radii_px: [8, 12, 28, 32, 999]   # button ~8, small inner cards ~12, panels ~28-32, pills round (estimates +-4)
+  shadows: "Hero window: wide coloured halo (blue left, orange right) plus a soft grey drop; panels: faint soft shadow; keycaps: blue glow"
+  borders: "1px white/very light hairline around the glass-like right card in section 2; hairline dividers in stats and FAQ"
+  glass: "Right card in section 2 is a frosted light-lavender glass; overlay window in hero is a translucent dark glass panel over video; keycaps are frosted glass"
+  textures: "none"
+motion:
+  observed: false
+  inferred:
+    - {pattern: "Recording timer and waveform animate in the blue card", evidence: "00:00 Recording with a dotted waveform line and a vertical playhead at the right end", confidence: WEAK}
+    - {pattern: "Slider divider in 'Visible to you / Invisible to others' card is draggable", evidence: "Circular handle with <> arrows on a vertical split", confidence: STRONG}
+    - {pattern: "Hero demo reveals Assist answers (typing)", evidence: "Overlay shows quoted answer and 'What should I say?' chip", confidence: WEAK}
+    - {pattern: "Keycaps float or tilt on scroll or hover", evidence: "Two 3D keys at angles with glow", confidence: WEAK}
+    - {pattern: "FAQ accordion", evidence: "Chevrons on 6 rows", confidence: STRONG}
+capture_artifacts:
+  - "Nav has no CTA and shows only 3 links; right side empty (CTA may be hidden until scroll or absent)"
+  - "Footer and CTA merge into the same #d5dbeb background; the lavender fade starts at y~5960"
+  - "Nav not repeated on later tiles: not sticky in capture"
+  - "FAQ section has no heading (may be missing or lazy-loaded)"
+copy:
+  headline_formula: "Ranking claim + differentiator: '#1 Undetectable AI for Meetings'. Section heads are short plain statements: 'Instant meeting notes', 'Undetectable in every way', 'Real-time transcription'."
+  voice: "Confident, plain, benefit-first; slightly provocative ('Undetectable', 'Invisible to others')"
+  cta_language: ["Get for Mac"]
+  proof_devices: ["#1 ranking claim", "300ms response", "95% accuracy", "12+ languages", "5 meeting-app names", "'All systems operational' status pill", "No bots detected UI"]
+  narrative_arc: "Claim + demo > how it helps (listen, assist) > notes > undetectable proof > transcription stats > FAQ > repeat promise with keyboard shortcut"
+signature_moves:
+  - "Serif headline on painted blue sky above a halo-lit demo window"
+  - "Gradient-text H2s fading from black to slate"
+  - "One saturated blue card among lavender-grey ones"
+  - "Frosted glass keycaps as the closing image"
+  - "Inline pill highlights inside card headings (listens, assists)"
+expensive_because:
+  - "Restraint: one CTA label used twice, one idea per section"
+  - "Coloured halo shadow behind the hero window ties product to sky"
+  - "Very slow vertical rhythm (270-360 px gaps)"
+  - "Soft lavender-grey panel palette, all with similar large radii"
+removable_without_harm:
+  - "Compatible-with-every-tool row (5 text names, tiny logos)"
+  - "One of the three undetectable cards"
+  - "FAQ rows beyond 4"
+essential_to_identity:
+  - "Serif H1 on blue sky"
+  - "Dark overlay UI repeated as the product face"
+  - "Lavender-grey panels with large radii"
+  - "Glass keycaps closing image"
+weaknesses:
+  - "Serif H1 vanishes after the hero: H2s are generic grotesque, so the identity gesture is not carried"
+  - "Only one CTA label ('Get for Mac'), no secondary path, and no CTA in nav"
+  - "Hero sky stops at the window and the page turns plain white: the atmosphere is not reused"
+  - "Mid-page panels are low-contrast and the screenshots inside are tiny (notes panel text about 10 px)"
+  - "App-compatibility row uses tiny logos with plain text and no weight"
+  - "No testimonials or customer proof; stats are unsupported claims"
+  - "FAQ has no heading and sits without a card, so it reads as an afterthought"
+reusable_principles:
+  - "Use a painted sky gradient in the hero and let the product window carry a coloured halo that matches it"
+  - "Use a single serif for the H1 only to make the claim feel editorial"
+  - "Mark an inline highlighted word inside a card heading with a pill and an icon"
+  - "Put one saturated card among desaturated ones to create a focal point"
+  - "Use large light numerals with small units for stat rows separated by hairlines"
+  - "Close with the product's keyboard gesture rendered as 3D keys"
+  - "Fade the page into a tinted footer rather than cutting"
+reference_specific:
+  - "#1 Undetectable claim and the invisible-to-screen-share demo"
+  - "Cluely overlay UI"
+  - "Cmd+Enter gesture keys"
+implementation_complexity: medium
+observation_ids: ["OBS-008-001", "OBS-008-002", "OBS-008-003", "OBS-008-004", "OBS-008-005", "OBS-008-006", "OBS-008-007", "OBS-008-008", "OBS-008-009", "OBS-008-010", "OBS-008-011", "OBS-008-012", "OBS-008-013", "OBS-008-014", "OBS-008-015", "OBS-008-016", "OBS-008-017", "OBS-008-018", "OBS-008-019", "OBS-008-020", "OBS-008-021", "OBS-008-022", "OBS-008-023", "OBS-008-024", "OBS-008-025", "OBS-008-026", "OBS-008-027", "OBS-008-028", "OBS-008-029", "OBS-008-030", "OBS-008-031", "OBS-008-032", "OBS-008-033", "OBS-008-034", "OBS-008-035", "OBS-008-036", "OBS-008-037"]
+limitations:
+  - "Hero sky layers (mountains, sun) described from pixels; asset type is a hypothesis"
+  - "Motion not provable from stills"
+  - "Radii estimated from corner curves (+-4 px)"
+  - "Nav CTA absence may be a capture state"

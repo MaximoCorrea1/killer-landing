@@ -1,0 +1,90 @@
+id: REF-027
+identity:
+  site: "Windows XP (fan concept)"
+  site_confidence: VERIFIED (wordmark and copy read)
+  url: null
+  category: os-concept
+  source_type: design-concept
+  files: {original: "15cf30fa602a8f422b19eb1627aa1831.jpg", tiles_dir: null, overview: null, crops: ["research/crops/REF-027/REF-027_headline_pill.png", "research/crops/REF-027/REF-027_glass_desktop.png", "research/crops/REF-027/REF-027_nav.png"]}
+  viewport: {width_css: 1440, confidence: WEAK (828 px wide social crop normalized x1.74; not a viewport)}
+  page_height_px: 589
+aesthetic:
+  primary: [atmospheric-sky, retro-nostalgic]
+  secondary: [glass-3d]
+  mode: light
+  one_line: "A nostalgic wallpaper-as-hero: periwinkle sky, olive green hill, white glowing headline, XP-glossy green pill, desktop icons inside a translucent glass window."
+hero:
+  composition: framed-scene
+  alignment: center
+  dominant_focal_point: "Headline A new kind of bliss over the sky"
+  eye_path: ["White glowing headline", "Glass desktop window with icons and cursor", "Green Get Started pill"]
+  headline: {text: "A new kind of bliss", lines: 1, cap_height_px: 37, font_size_est_px: 53, line_height_est: 1.0, max_width_px: 301, confidence: "VERIFIED cap/width at 828 px; ~92 px @1440 is WEAK"}
+  subheadline: {text: "Introducing Windows XP, the most powerful operating system ever built. With the brand-new Internet Explorer 6, new Windows Media Player, and lightning-fast performance, you'll experience a whole new kind of bliss.", font_size_est_px: 11, max_width_px: 530}
+  ctas: [{label: "Get Started (hero)", role: primary, style: "XP-style glossy green pill #43923e with flag glyph, 99x25", height_px: 25, radius: "full"}, {label: "Get Started (nav)", role: primary, style: "same green gloss pill 83x23", height_px: 23, radius: "full"}, {label: "Read about our launch", role: secondary, style: "glass outline chip 130x23", height_px: 23, radius: "full"}]
+  nav: {style: transparent-over-hero, height_px: 30, items: 3, cta_in_nav: "green Get Started", logo: "Windows XP wordmark with flag"}
+  fold: "Glass desktop window is cut by the bottom edge at y589 mid icon column."
+typography:
+  display: {classification: geometric-sans, character: "round, medium weight, soft cyan outer glow", weight_est: "500-600", tracking: normal, case: "sentence case"}
+  body: {classification: geometric-sans, size_est_px: 11, line_height_est: 1.4, color: "white, 2.4:1 on sky"}
+  accents: ["cyan glow on headline", "XP icon labels in tiny white sans"]
+  scale_observed_px: [53, 11, 9, 8]
+  candidate_fonts: []
+  confidence: "WEAK (low resolution, blurred text)"
+color:
+  background: ["sky #6495fe top to #8cb0ff near hill (H221)", "hill #648130 to #719620 olive green"]
+  text: ["#ffffff headline and body"]
+  accents: ["#43923e / #3e913d XP green gloss pill"]
+  gradients: ["sky vertical periwinkle gradient with white clouds at the edges"]
+  distribution: "The whole palette comes from one wallpaper image: sky blue (80 percent of pixels blue-hue), green hill (bottom ~18 percent), white text, one green CTA."
+  confidence: VERIFIED (sampled)
+layout:
+  container_px: 828
+  content_width_px: 608
+  grid: "centred stack; glass window x110-718"
+  gutter_px: 0
+  section_padding_px: [0, 0]
+  density_profile: "Light and open; icons in the lower left and right of the window"
+  rhythm: "chip y135, headline y181, body y235, CTA y282, window y349"
+sections:
+  - {order: 1, y: [0, 589], type: hero, summary: "Nav, chip, headline, body, CTA, glass desktop window on wallpaper", composition: "centred stack over wallpaper", why_here: "Single hero crop"}
+visual_assets:
+  - {type: photography, where: "full hero", purpose: "Wallpaper as brand identity and background", essential: true, creation_hypothesis: "XP-Bliss-style photographic wallpaper or close recreation", implementation_candidates: ["optimised WebP/AVIF background with art direction", "CSS gradient fallback"], confidence: STRONG}
+  - {type: icon-set-flat, where: "desktop icons in glass window", purpose: "Show the OS as a desktop", essential: true, creation_hypothesis: "Original XP icon set placed in HTML", implementation_candidates: ["PNG/SVG icon set"], confidence: STRONG}
+surfaces: {radii_px: [20, 999], shadows: "none visible", borders: "2 px translucent white outline on the window and chips", glass: "outlined translucent white window over the wallpaper", textures: "photographic grass and cloud"}
+motion:
+  observed: false
+  inferred:
+    - {pattern: "cursor in the window suggests an interactive desktop demo", evidence: "mouse pointer placed at (368,490)", confidence: WEAK}
+capture_artifacts: ["828x589 social crop, text blurred by compression", "window cut at the bottom edge"]
+copy:
+  headline_formula: "A new kind of [noun]"
+  voice: "deadpan period-accurate marketing"
+  cta_language: ["Get Started", "Read about our launch"]
+  proof_devices: ["none"]
+  narrative_arc: "Introduce > features in one sentence > act"
+signature_moves:
+  - "Wallpaper is both background and product visual"
+  - "XP glossy green pill inside a modern pill-and-glass template"
+  - "Desktop icons inside a glass window with a cursor"
+expensive_because:
+  - "one image does all the work; nothing else competes"
+removable_without_harm:
+  - "nav links (Pricing, Blog, Careers) in a fan concept"
+essential_to_identity:
+  - "the wallpaper"
+  - "glossy green pill"
+weaknesses:
+  - "White text on sky: 2.3 to 2.4:1; body about 11 px on clouds"
+  - "Hero relies on a cyan glow to survive; legibility varies with the cloud"
+  - "Joke without structure; no content beyond the hero"
+reusable_principles:
+  - "When the brand is the image, use it as both background and product visual"
+  - "Skin a standard template with one era-specific control (the gloss pill) for identity"
+reference_specific:
+  - "XP wallpaper, icons and copy"
+implementation_complexity: low
+observation_ids: [OBS-027-001, OBS-027-002, OBS-027-003, OBS-027-004, OBS-027-005, OBS-027-006, OBS-027-007, OBS-027-008, OBS-027-009, OBS-027-010, OBS-027-011, OBS-027-012, OBS-027-013]
+limitations:
+  - "Fan concept using a third-party trademark and wallpaper; licensing not assessed"
+  - "Low resolution; text sizes WEAK; no second fold, no responsive proof"
+  - "Motion not observable"

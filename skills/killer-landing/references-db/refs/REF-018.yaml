@@ -1,0 +1,146 @@
+id: REF-018
+identity:
+  site: "dusk bot"
+  site_confidence: STRONG   # wordmark, hero headline and footer legible; inventory confirmed
+  url: null                 # hello@dusk.bot visible in FAQ/footer; no page URL shown
+  category: "ai-saas"       # desktop app for AI agents ('bots'); also consumer-app / dev-tool
+  source_type: live-capture
+  files:
+    original: "full-page-screenshot (17).jpeg"
+    tiles_dir: "research/tiles/REF-018"
+    overview: "research/overviews/REF-018_overview.jpg"
+    crops:
+      - research/crops/REF-018/REF-018_nav-hero-head_y0-560.jpg
+      - research/crops/REF-018/REF-018_demo-frame_y550-1430.jpg
+      - research/crops/REF-018/REF-018_job-panel_y1960-2890.jpg
+      - research/crops/REF-018/REF-018_bento-cards_y3190-4070.jpg
+      - research/crops/REF-018/REF-018_tape-band_y5240-5620.jpg
+      - research/crops/REF-018/REF-018_free-pixel_y5740-6220.jpg
+      - research/crops/REF-018/REF-018_pricing_y6340-7260.jpg
+      - research/crops/REF-018/REF-018_hills-band_y7400-7880.jpg
+      - research/crops/REF-018/REF-018_steps_y8100-8460.jpg
+      - research/crops/REF-018/REF-018_final-cta-footer_y10180-11487.jpg
+  viewport: {width_css: 1920, confidence: STRONG}
+  page_height_px: 11487
+aesthetic:
+  primary: [retro-nostalgic, minimal-typographic]
+  secondary: [painterly-illustrative, other:pixel-art]
+  mode: light
+  one_line: "A white, lowercase, tightly-set page whose only colour comes from 8-bit pixel-art landscapes and a cast of pixel bot mascots, so a serious agent tool feels like a handheld game."
+hero:
+  composition: "centered-stack-over-product"
+  alignment: center
+  dominant_focal_point: "Single-line 108 px lowercase headline 'meet [pixel cat] dusk bot' with the purple pixel mascot inline as a word"
+  eye_path: ["Headline with purple cat (y219-295)", "Black split-button 'download for free' (y424-471)", "Sky/lime framed app window (y561+)"]
+  headline: {text: "meet [pixel cat] dusk bot", lines: 1, cap_height_px: 77, font_size_est_px: 108, line_height_est: 1.0, max_width_px: 725, confidence: "STRONG (ascender 77 / x-height 57 VERIFIED, size derived)"}
+  subheadline: {text: "your own crew of ai helpers, on the [chatgpt] [claude] [gemini] or [grok] you already use. each has its own computer and memory, so it gets real work done.", font_size_est_px: 20, max_width_px: 773}
+  ctas:
+    - {label: "download for free (split button with chevron)", role: primary, style: "solid black pill", height_px: 48, radius: "full pill (24)"}
+    - {label: "star on github", role: secondary, style: "light grey pill #f2f2f0", height_px: 48, radius: "full pill (24)"}
+  nav: {style: "minimal-text", height_px: 75, items: 3, cta_in_nav: "black pill 'sign in' (39 px high)", logo: "36 px blue-to-lime rounded-square app icon + 'dusk bot' wordmark, left x364"}
+  fold: "y1080 cuts through the middle of the app window (6th of 7 bot rows); the whole sky-and-lime frame is visible from y561, so the fold shows product, not a pixel hill."
+typography:
+  display: {classification: "grotesque", character: "all lowercase, very tight negative tracking at display sizes, medium weight, wide round bowls; heading sentences end with a period", weight_est: "500", tracking: tight, case: "lowercase"}
+  body: {classification: "grotesque", size_est_px: 17, line_height_est: 1.45, color: "#36353a-ish grey (sub), #111 titles"}
+  accents: ["monospace for meta/labels ('a live demo. click around.', 'pause the tape', timestamps, footer headers, 'forever. no card, no account.')", "pixel-built display word 'free' 316 px tall", "pixel mascots used as inline icons inside headlines"]
+  scale_observed_px: [316, 108, 56, 52, 44, 24, 20, 17, 16, 14, 12]
+  candidate_fonts: []       # UNKNOWN
+  confidence: "STRONG for classification, UNKNOWN for family"
+color:
+  background: ["#ffffff page (most of height)", "#f2f2f0 cards, FAQ rows, platform pill", "#17aefc sky", "#b7ec3c lime", "#cab9f3 lilac tape", "#2784ed -> #1ab8fb final section", "#f7e9c9 sand"]
+  text: ["#111111 headings/titles", "#4a4a4a-ish body", "#ffffff on final blue"]
+  accents: ["#2563eb-ish chat bubbles/toggles", "#7b2fe0-ish purple mascot (sampled around #aa80f0 inside antialias; STRONG purple)", "pixel cast: blue, orange, green, pink, yellow, purple"]
+  gradients:
+    - "app icon: sky blue -> lime (diag)"
+    - "'free' letters: #16adfc top -> lilac/green/lime pixel bands at the bottom"
+    - "final section: #2784ed (y10300) -> #1ab8fb (y10600), then pixel sea + sand fade to white by y11100"
+  distribution: "Colour is contained in illustration blocks (hero frame, job scene, 3 cards, tape, 'free', hills, steps bars, desk scene, final scene) while UI, text and cards remain neutral. Roughly 9 saturated pixel moments in 11,487 px."
+  confidence: "VERIFIED (sampled, JPEG +-3)"
+layout:
+  container_px: 1160        # 380-1540; nav 364-1556 (1192); hero demo 290-1630 (1340); bands full-bleed
+  content_width_px: 1160
+  grid: "heading left + optional right paragraph aligned x1083; 2x2 cards (572, gap 16); 3-up cards (376, gap 16); 4-up steps (278, gap 16); FAQ 2-col"
+  gutter_px: 16
+  section_padding_px: [77, 220]
+  density_profile: "Dense: 'work with many bots' 2x2 mini-UIs (y3199-4063) and pricing. Airy: statement (y1640-1820), 'bring the ai' (3 text columns), 'free' word, hero."
+  rhythm: "Long white stretches punctuated by saturated pixel scenes at ~1500 px intervals: demo frame -> statement -> job scene -> bento -> where-live scenes -> tape -> 'free' -> pricing scenes -> hills band -> steps -> desk scene -> FAQ -> blue sea CTA."
+sections:
+  - {order: 1, y: [0, 1440], type: "hero", summary: "Platform pill, 108 px headline with inline mascot, sub with brand chips, 2 CTAs, live-demo app window in a pixel sky/lime frame", composition: "centred stack over framed product", why_here: "Show the actual product UI in colour"}
+  - {order: 2, y: [1440, 1500], type: "logo-wall", summary: "'works with' + 8 coloured model logos + 'or your own api key'", composition: "left label, right-aligned row", why_here: "Reassures about model choice"}
+  - {order: 3, y: [1590, 1830], type: "manifesto-statement", summary: "3-line 56 px statement with 5 inline pixel icons", composition: "full-width paragraph at heading scale", why_here: "Plain-language explanation of the product"}
+  - {order: 4, y: [1970, 2886], type: "use-cases", summary: "'give each bot a job.' white panel over a pixel beach scene: six jobs with avatars", composition: "scene card 1160x916 with overlaid white panel", why_here: "Makes agents tangible as roles"}
+  - {order: 5, y: [3000, 4064], type: "feature-bento", summary: "'work with many bots at once.' 2x2 grey cards with mini-UIs (own computer, routines, memory, group)", composition: "split header + 2x2 cards", why_here: "Core capabilities with real UI snippets"}
+  - {order: 6, y: [4140, 4260], type: "integrations", summary: "'you can call them too. and they plug into 60+ apps.' pixel phone + 9 app icons", composition: "breather row, centred", why_here: "Quick breadth line"}
+  - {order: 7, y: [4480, 5100], type: "feature-card-grid", summary: "'where your bots live.' 3 cards: computer / dusk cloud / own server", composition: "3-up cards with pixel scene tops and text links", why_here: "Deployment choice (and upsell to cloud)"}
+  - {order: 8, y: [5200, 5620], type: "integrations", summary: "'bring the ai you already pay for.' lilac tilted tape of 11 model chips + 3 text columns", composition: "rotated full-bleed band", why_here: "Model-agnostic claim as a motion strip"}
+  - {order: 9, y: [5740, 6200], type: "manifesto-statement", summary: "'for personal use, dusk bot is' + giant pixel 'free' + 3 bullet claims", composition: "centred oversized pixel word", why_here: "Price promise as the memorable moment"}
+  - {order: 10, y: [6340, 7260], type: "pricing", summary: "'start free. add dusk cloud...' toggle + 3 cards (free $0, plus $20, pro $50) with pixel landscape headers; team note", composition: "3-up cards, identical white CTAs", why_here: "After the free promise, show upsell"}
+  - {order: 11, y: [7430, 7850], type: "gallery", summary: "Full-bleed pixel hills band with 4 bots climbing and task chips", composition: "100% viewport illustrated divider", why_here: "Rest and delight before onboarding"}
+  - {order: 12, y: [7960, 8442], type: "how-it-works-steps", summary: "'from download to a working bot in about two minutes.' 4 pixel-notched cards with offset colour bars", composition: "4-up numbered cards", why_here: "Reduce perceived effort"}
+  - {order: 13, y: [8600, 9283], type: "download-platforms", summary: "'the same bots on every computer.' pixel meadow with laptop + monitor showing same chat UI, mac / windows+linux pills", composition: "split header + scene card", why_here: "Cross-platform proof"}
+  - {order: 14, y: [9430, 10033], type: "faq", summary: "'questions.' + purple pixel cat + 8 pill rows, all collapsed", composition: "2-col", why_here: "Objection handling"}
+  - {order: 15, y: [10190, 11100], type: "final-cta", summary: "Blue sky/sea: 'meet your first bot.' + 2 CTAs + sea with ~20 mini bots and sailboats", composition: "centred stack over scene", why_here: "Mirror of the hero line"}
+  - {order: 16, y: [11130, 11487], type: "footer", summary: "Logo, tagline, 5 mono-headed link columns, sample-data disclaimer", composition: "left brand / right columns", why_here: "Utility and honesty line"}
+visual_assets:
+  - {type: "painterly-illustrative", where: "hero frame, job scene, where-live tops, pricing headers, desk scene, final sea", purpose: "Brand world and colour", essential: true, creation_hypothesis: "AI- or hand-made pixel-art landscapes (sky, sea, meadow, mountains) with dithered pixel edges", implementation_candidates: ["pre-rendered PNG/WebP pixel art with image-rendering: pixelated", "canvas pixel renderer"], confidence: "STRONG that it is pixel-art raster; UNKNOWN how made"}
+  - {type: "character-mascot", where: "headline, avatars, list bullets, FAQ cat, steps, hills", purpose: "Bots as a cast (cat, heart, robot, star, drop, cherry, jelly...)", essential: true, creation_hypothesis: "Small pixel sprites (~16x16 up-scaled) in 6+ colour variants", implementation_candidates: ["SVG rect sprites", "PNG sprites"], confidence: "STRONG"}
+  - {type: "product-ui-html", where: "demo window, bento cards, where-live lists, desk laptops", purpose: "Show real UI states with mono meta text", essential: true, creation_hypothesis: "HTML/CSS mini-UIs (hero window labelled 'a live demo. click around.')", implementation_candidates: ["HTML components"], confidence: "STRONG"}
+  - {type: "other:pixel-type", where: "'free' (859x316 px)", purpose: "Price as image", essential: false, creation_hypothesis: "Blocky pixel letters filled with scene gradient", implementation_candidates: ["SVG rects with gradient fill / mask"], confidence: "WEAK"}
+surfaces:
+  radii_px: [24, 28, 32, 34]   # buttons full pill; panel ~24; pricing ~28; bento/scene cards ~32; hero frame ~34; FAQ rows ~34 (pill-ended); steps use pixel-stepped corners
+  shadows: "Practically none; depth from colour blocks. Steps have flat coloured offset bars (not blurred shadows)."
+  borders: "None on cards; hairlines only inside mini-UIs"
+  glass: "none"
+  textures: "Dithered pixel edges at section borders and illustrations; raster-pixel grain"
+motion:
+  observed: false
+  inferred:
+    - {pattern: "Marquee tape", evidence: "Tilted chip band clipped at both viewport edges + mono 'pause the tape' control", confidence: "STRONG"}
+    - {pattern: "Interactive live demo", evidence: "Label 'a live demo. click around.' in hero window", confidence: "STRONG"}
+    - {pattern: "Animated bots (walking up hills, floating on sea, sleeping cat with z)", evidence: "Mascots placed with task chips mid-slope; tiny 'z' next to cat; trio of bots cut at the top of the demo window", confidence: "WEAK"}
+capture_artifacts:
+  - "Trio of bots clipped at the top of the hero demo window (y~590-610) = likely mid-animation"
+  - "Right panel of hero demo is truncated ('Did' column wraps, text cut at x1490) - live demo content in transient state"
+  - "No visible sticky nav duplicate: header appears once"
+copy:
+  headline_formula: "Lowercase plain-speech fragments ending in a period: 'meet dusk bot', 'give each bot a job.', 'questions.'"
+  voice: "Warm, plain, a little wry ('the bots did most of it'); no jargon; honest disclaimers ('samples')"
+  cta_language: ["download for free", "star on github", "get started", "start 3-day free trial", "get dusk cloud", "meet your first bot."]
+  proof_devices: ["Real-looking UI states with names/times", "'$0, forever / every feature, no trial timer' claims", "60+ apps, 11 model logos", "Honest footer: 'bots, chats and numbers shown on this page are samples.'"]
+  narrative_arc: "Meet -> what it is in one paragraph -> jobs -> capabilities -> where it lives -> any model -> it's free -> plans -> two-minute setup -> every computer -> FAQ -> meet your first bot (loop)."
+signature_moves:
+  - "Pixel-art world as the only colour; neutral UI inside it"
+  - "Inline pixel mascots inside headlines and paragraphs (rebus text)"
+  - "Pixel-built 'free' as the page's biggest glyph"
+  - "Tilted lilac tape band as the only rotation"
+  - "Lowercase everything incl. nav, buttons, legal"
+  - "Pricing tiers ranked by pixel scenery (sea, meadow, mountain)"
+expensive_because:
+  - "Absolute consistency: one voice (lowercase), one cast, one illustration style, one card radius family"
+  - "Restraint: no gradients, no shadows, all neutral UI"
+  - "Detail: dithered edges, pixel-notched step cards, orange cat sleeping on a card"
+removable_without_harm:
+  - "Phone-call row (y4140-4260), thin content"
+  - "Hills band (illustration only) or the 'same bots on every computer' scene: 2 of the 4 scene blocks repeat the same idea"
+  - "Third FAQ-adjacent cat mascot"
+weaknesses:
+  - "Pricing CTAs are all identical white pills; no recommended tier"
+  - "Heavy use of grey cards (#f2f2f0) makes the middle of the page (y3000-4260) flat and text-dense"
+  - "Pixel art edges look slightly soft/painterly (JPEG-resampled), not crisp 1:1 pixels"
+  - "Lowercase everywhere reduces scannability of long body copy and nav buttons"
+  - "Mono micro-type (12 px) in mini-UIs is small"
+reusable_principles:
+  - "Make the one illustration style carry all colour; keep UI neutral"
+  - "Use a mascot cast as the icon system (avatars, bullets, inline glyphs)"
+  - "Turn the price promise into the largest visual element on the page"
+  - "Break the grid exactly once (tilted tape) to add energy"
+  - "Close the page by repeating the hero line over an expanded scene"
+reference_specific:
+  - "Pixel-art/8-bit identity and bot names"
+  - "'free for personal use' promise and lowercase voice"
+implementation_complexity: high
+observation_ids: [OBS-018-001, OBS-018-002, OBS-018-003, OBS-018-004, OBS-018-005, OBS-018-006, OBS-018-007, OBS-018-008, OBS-018-009, OBS-018-010, OBS-018-011, OBS-018-012, OBS-018-013, OBS-018-014, OBS-018-015, OBS-018-016, OBS-018-017, OBS-018-018, OBS-018-019, OBS-018-020, OBS-018-021, OBS-018-022, OBS-018-023, OBS-018-024, OBS-018-025, OBS-018-026, OBS-018-027, OBS-018-028, OBS-018-029, OBS-018-030, OBS-018-031, OBS-018-032, OBS-018-033, OBS-018-034, OBS-018-035, OBS-018-036, OBS-018-037]
+limitations:
+  - "Still image: motion inferred only; fonts UNKNOWN"
+  - "Radii estimated (+-4 px)"
+  - "Collapsed FAQ rows; hover and dropdown (download chevron) states not seen"

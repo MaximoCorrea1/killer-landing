@@ -1,0 +1,161 @@
+id: REF-001
+identity:
+  site: "dashline"                     # logotype read in hero card and in the dashboard mock (VERIFIED)
+  site_confidence: VERIFIED
+  url: null                            # no URL visible
+  category: agency-services            # custom software / business-systems consultancy; footer shows phone and a New York address
+  source_type: live-capture
+  files:
+    original: "full-page-screenshot.jpeg"
+    tiles_dir: "research/tiles/REF-001"
+    overview: "research/overviews/REF-001_overview.jpg"
+    crops:
+      - research/crops/REF-001/REF-001_nav-hero_y0-1080.jpg
+      - research/crops/REF-001/REF-001_type-headline_y100-440.jpg
+      - research/crops/REF-001/REF-001_scene2-3d-tiles_y1080-2160.jpg
+      - research/crops/REF-001/REF-001_void-to-trust_y4700-5130.jpg
+      - research/crops/REF-001/REF-001_logo-grid_y4975-5520.jpg
+      - research/crops/REF-001/REF-001_case-studies_y5520-6720.jpg
+      - research/crops/REF-001/REF-001_feature-stack-dashboard_y7100-8200.jpg
+      - research/crops/REF-001/REF-001_feature-right-cards_y8160-9830.jpg
+      - research/crops/REF-001/REF-001_fast-results_y10340-11100.jpg
+      - research/crops/REF-001/REF-001_cta-footer_y11100-11742.jpg
+  viewport: {width_css: 1920, confidence: STRONG}
+  page_height_px: 11742                # VERIFIED (PIL size)
+inventory_check: "Inventory row (dashline, 'Software for business, reimagined.', 1920x11742, 12 tiles) matches. No correction."
+aesthetic:
+  primary: [clean-light-saas, bold-color-block]
+  secondary: [glass-3d, minimal-typographic]
+  mode: light
+  one_line: "Everything is a rounded card on a cool-grey canvas with 7 px gutters; one electric blue (#0852ff) is used for the logo chip, accent words, one stat card and the final CTA, and a glass-cube 3D scene supplies the only depth."
+hero:
+  composition: split-text-visual
+  alignment: left
+  dominant_focal_point: "Glass cube/tile 3D object (x 950-1700, y 280-780) with a blue accent block; competes with the 103 px black/blue headline in the white card."
+  eye_path:
+    - "Three-line bold headline with blue 'reimagined.' (high contrast on white card)"
+    - "Glass cube with blue core at right"
+    - "'What we do' card with 28 px body at bottom-left, then nav 'LET'S TALK' pill top-right"
+  headline: {text: "Software for business, reimagined.", lines: 3, cap_height_px: 72, font_size_est_px: 103, line_height_est: 0.86, max_width_px: 526, confidence: "VERIFIED cap height (S y150-222); size STRONG"}
+  subheadline: {text: "Our engineers streamline customized solutions to make your business work better, faster, and most importantly, for you.", font_size_est_px: 28, max_width_px: 590}
+  ctas:
+    - {label: "LET'S TALK (nav)", role: primary, style: "solid navy #060e19-ish pill, uppercase 15 px label", height_px: 49, radius: "full pill"}
+    - {label: "HELP DESK (nav)", role: secondary, style: "white pill", height_px: 49, radius: "full pill"}
+    - {label: "hamburger (nav)", role: secondary, style: "navy circle 48 px", height_px: 48, radius: "full"}
+  nav: {style: "floating-pill (white logo card at top-left of a card stack + three detached pills top-right); no bar", height_px: 94, items: 2, cta_in_nav: "LET'S TALK navy pill", logo: "'dashline' lowercase wordmark, 40 px, navy, white card 7-727 x 7-94"}
+  fold: "y=1080 cuts exactly between the hero's second white card (bottom 1073) and the next 3D scene; the left card stack fills the viewport height; no content below the 3D object competes."
+typography:
+  display: {classification: grotesque, character: "Heavy (semibold-bold) geometric-leaning grotesque, very tight tracking and line-height 0.86-0.9, single-storey g, rounded-feeling terminals", weight_est: "600-700", tracking: tight, case: "sentence case; buttons uppercase"}
+  body: {classification: grotesque, size_est_px: 22, line_height_est: 1.4, color: "#060e19 navy; muted #aeb1b6 on step card 2"}
+  accents:
+    - "Accent phrase in brand blue inside every H2 ('reimagined.', 'impact', 'all-in-one', 'We work fast.')"
+    - "Uppercase 15 px button labels (LET'S TALK, READ MORE, HELP DESK)"
+    - "Section label = blue 38 px square chip + 22 px label ('What we do', 'Case studies', 'Solutions', 'Fast results', 'Next step')"
+  scale_observed_px: [103, 100, 69, 60, 36, 28, 24, 22, 20, 15, 11]
+  candidate_fonts:
+    - {name: "unidentified geometric grotesque", reason: "Tight bold display with single-storey g and wide round letters; family UNKNOWN"}
+  confidence: "STRONG for classes; family UNKNOWN"
+color:
+  background: ["#eceff4 canvas (VERIFIED sampled)", "#ffffff content cards", "#f2f6f7 hero 3D backdrop", "#0852ff blue CTA card and stat card", "#657181 slate stat card"]
+  text: ["#060e19 navy headlines", "#070e14 body", "#aeb1b6 muted card text", "#ffffff on blue"]
+  accents: ["#0852ff brand blue (VERIFIED, footer card); chip icons #0952fc", "#6e7d95/#657181 slate used once"]
+  gradients: ["3D scenes only: ice-white to pale blue glass; blue tile has cyan-to-royal gradient with light-leak glow"]
+  distribution: "Canvas and cards are neutral; blue appears 1) as small chips, 2) in one accent phrase per headline, 3) as two full-colour blocks (400% stat card, final CTA). The CTA card is the single largest saturated area."
+  confidence: "VERIFIED (sampled, JPEG +-3)"
+layout:
+  container_px: 1906                   # x 7 -> 1913, cards run almost edge to edge
+  content_width_px: 1906
+  grid: "Card mosaic on a 7-8 px gutter. Hero: left 720 px card stack | right full-bleed scene. Case studies: 3 columns 516 / 516 / 858. Features: left visual 1136 | right text 755. Inner text padding 40-46 px."
+  gutter_px: 8
+  section_padding_px: [7, 8]           # gaps between cards; one 2815 px void (artifact)
+  density_profile: "Medium-dense, evenly distributed. Densest = case-study mosaic (y 5913-6713, 6 cards in 800 px) and logo grid. Airiest inside single cards (label top, headline bottom, 150-400 px of empty card between)."
+  rhythm: "Constant card tempo: white / outlined-grey / white / grey / blue. No section background changes; rhythm comes from card colour and from two big blocks (blue stat, blue CTA). The page ends in the same blue as the one accent used earlier."
+sections:
+  - {order: 1, y: [0, 1080], type: hero, summary: "Logo card + headline card + 'What we do' card at left; glass cube 3D scene right; floating nav pills", composition: "left card stack + full-bleed visual", why_here: "Claim and the story of 'what we do' in a single screen"}
+  - {order: 2, y: [1080, 2160], type: product-showcase, summary: "Second full-bleed 3D scene (blue glass calendar tile on white tile floor) with step card '2 Get things done' bottom-left", composition: "full-bleed render + small step card", why_here: "Numbered storytelling (steps) in the hero scroll"}
+  - {order: 3, y: [2160, 4975], type: other:void, summary: "2815 px empty #eceff4", composition: "none", why_here: "Capture artifact: pinned/scrubbed sequence or unrevealed content"}
+  - {order: 4, y: [4975, 5513], type: logo-wall, summary: "Caption card 'Trusted by leading companies in various industries. Small to enterprise.' + 2 rows x 4 outlined logo cells (8 client logos, recoloured navy)", composition: "grid, row 2 offset +10 px, both rows overflow edges", why_here: "Social proof before case studies"}
+  - {order: 5, y: [5520, 6713], type: metrics-proof, summary: "'Proven solutions: the impact we deliver.' header card, then case-study mosaic: MRI photo, blue '400% Orders growth', slate 'Wider reach', white RapidX copy card + READ MORE, accordion list Healthcare/Management/Education/Behavioral Health", composition: "3-column bento", why_here: "Evidence directly after logos"}
+  - {order: 6, y: [6720, 7108], type: other:section-header, summary: "'Goodbye cluttered structures, hello all-in-one solutions.' in outlined card", composition: "label top, headline bottom", why_here: "Pivots from proof to services"}
+  - {order: 7, y: [7115, 10339], type: feature-sticky-scroll, summary: "Left 1136 px visual card (dashboard mock for feature 1; empty for 2 and 3) + right pairs of cards: 'From apps to ops', 'Intelligent dashboards', 'Scale with confidence', each with icon chip, 69 px title bottom-aligned, copy, LET'S TALK", composition: "sticky left visual / scrolling right cards", why_here: "Three services told with one visual slot"}
+  - {order: 8, y: [10349, 11094], type: other:value-statement, summary: "'The best part? We work fast. Think weeks and months.' with a thin node-timeline diagram and a bolt icon", composition: "heading top-left, decorative diagram", why_here: "Differentiator (speed) before the CTA"}
+  - {order: 9, y: [11102, 11615], type: final-cta, summary: "Full-width #0852ff card: 'Next step' chip, 100 px 'Let's talk', circle arrow, phone and address", composition: "headline bottom-left, arrow right", why_here: "Single conversion destination in brand colour"}
+  - {order: 10, y: [11623, 11735], type: footer, summary: "Blue bar: About us / Case studies / Zoho / Blog + LinkedIn / Facebook / X icons", composition: "single row", why_here: "Minimal footer"}
+visual_assets:
+  - {type: 3d-render-scene, where: "Hero (950-1700 x 280-780) and scene 2 (0-1920 x 1080-2160)", purpose: "Brand metaphor: modular glass tiles = business modules; blue tile = the solution", essential: true, creation_hypothesis: "Pre-rendered 3D (translucent glass, caustics, grain) delivered as video or sequence; scene changes per step", implementation_candidates: ["MP4/WebM loop per step", "Lottie/sprite sequence", "WebGL (heavy)"], confidence: "STRONG that it is 3D render; delivery UNKNOWN"}
+  - {type: product-ui-html, where: "Dashboard mock in card (157-1009 x 7340-7945)", purpose: "Shows BI dashboard deliverable", essential: false, creation_hypothesis: "Real chart UI screenshot/HTML with brand wordmark; tiny text (9-11 px)", implementation_candidates: ["static PNG", "coded HTML + chart lib"], confidence: "STRONG"}
+  - {type: photography, where: "MRI patient photo (7-523 x 5913-6713)", purpose: "Case-study human anchor", essential: false, creation_hypothesis: "Stock-like photograph, cropped to card", implementation_candidates: ["photo asset"], confidence: "STRONG"}
+  - {type: logo-wall, where: "Trust grid", purpose: "Client proof", essential: true, creation_hypothesis: "Client logos tinted navy inside outlined cells; looks like a marquee (cropped at x=1920 and x=0)", implementation_candidates: ["CSS marquee of SVG/PNG"], confidence: "STRONG"}
+  - {type: icon-set-flat, where: "Feature icon chips 56 px white squares with shadow, label chips", purpose: "Anchors for cards", essential: false, creation_hypothesis: "Line icons in white tiles", implementation_candidates: ["SVG icons"], confidence: "STRONG"}
+  - {type: grid-paper-texture, where: "Corners of feature cards (faint hairline tile grid)", purpose: "Subtle blueprint texture echoing tile motif", essential: false, creation_hypothesis: "Tiny low-contrast grid pattern in bottom-right, fading", implementation_candidates: ["CSS gradient lines", "SVG pattern"], confidence: "STRONG"}
+surfaces:
+  radii_px: [8, 16, 20, 24, 999]       # icon chips ~8-10; cards ~16-20 (+-4); logo cells ~20-24; buttons full pill (48-49 px tall)
+  shadows: "Almost none. Icon tiles carry a very soft 1-2 px ring shadow. Cards separated by gutter and colour only."
+  borders: "1 px #dde0e5 hairlines on grey cards and logo cells; white cards unbordered."
+  glass: "Only inside 3D renders (translucent tiles)."
+  textures: "Faint grid texture in card corners; film-grain-like speckle on glass tiles in render"
+motion:
+  observed: false
+  inferred:
+    - {pattern: "Scroll-driven stepped hero (steps 1, 2, ... with left step cards and changing 3D scene)", evidence: "'2 Get things done' numbered card over scene 2; left cards share the viewport; 2815 px empty after", confidence: STRONG}
+    - {pattern: "Sticky left visual with right text cards scrolling", evidence: "Left card holds dashboard mock only beside feature 1; left is empty beside features 2 and 3", confidence: STRONG}
+    - {pattern: "Carousel on stat cards", evidence: "Dot indicators bottom-right of blue card (4 dots fading) and two progress bars on slate card", confidence: STRONG}
+    - {pattern: "Accordion rows", evidence: "Healthcare, Management, Education, Behavioral Health with down-arrow circle buttons", confidence: STRONG}
+    - {pattern: "Logo rows scroll horizontally", evidence: "Cells cropped at both edges, row 2 offset by 10 px", confidence: STRONG}
+capture_artifacts:
+  - "y 2160-4975 (2815 px): empty canvas. Pinned/scrubbed or unrevealed content."
+  - "y 8188-10339: left half empty beside 'Intelligent dashboards' and 'Scale with confidence' (visual not painted or sticky)."
+  - "Blue stat card shows 4 dots; slate card progress bars: carousel mid-state captured."
+  - "Header absent below hero: nav not repeated (no sticky bar in capture; STRONG that nav is not a fixed bar, or it is hidden)."
+copy:
+  headline_formula: "Short claim with one blue payoff word: 'Software for business, reimagined.' / 'Proven solutions: the impact we deliver.' / 'The best part? We work fast. Think weeks and months.'"
+  voice: "Plain, benefit-first, slightly casual ('operation of your dreams', 'take your mind off admin'); consultancy tone."
+  cta_language: ["LET'S TALK", "READ MORE", "Let's talk (final)"]
+  proof_devices: ["8 client logos", "One case study with stat (400% orders growth)", "Second stat 'Wider reach / Markets activated worldwide' (no number)", "Dashboard mock with invented numbers"]
+  narrative_arc: "What we do -> get things done -> trusted -> proven -> cluttered-to-all-in-one -> 3 services -> speed -> talk."
+signature_moves:
+  - "Whole page as a mosaic of rounded cards on 7 px gutters, white and outlined-grey, including the nav and footer."
+  - "Label-top / headline-bottom card composition repeated in every section."
+  - "One blue accent phrase per headline plus the blue chip icon."
+  - "Glass tile-cube 3D hero that doubles as visual metaphor."
+  - "Entire page ends in a blue block (CTA + footer bar)."
+expensive_because:
+  - "Tight, heavy display type with 0.86 line-height at 100 px."
+  - "Consistent 7-8 px gutters and radii across 40+ cards; nothing breaks the system."
+  - "Restrained one-blue colour discipline."
+  - "High-quality translucent 3D render with grain."
+removable_without_harm:
+  - "'Fast results' bolt/timeline diagram (decorative, 745 px tall for one sentence)."
+  - "Dashboard mock text-level detail (illegible at 9-11 px)."
+  - "Slate 'Wider reach' card (no figure, off-palette)."
+  - "Faint grid textures in card corners."
+essential_to_identity:
+  - "Card mosaic + gutter system."
+  - "Blue #0852ff + navy #060e19 + canvas #eceff4."
+  - "Glass tile 3D motif."
+  - "Heavy tight display type."
+weaknesses:
+  - "Hero has no primary CTA in content; only a nav pill. Hero left cards carry heavy empty space (card 1: 320 px blank under the headline)."
+  - "Very generic template feel of the mosaic: label chip + headline + paragraph + button repeated identically for every service."
+  - "Slate stat card breaks the blue/neutral palette and has no number."
+  - "Case-study carousel hides the second and third studies; proof is one story."
+  - "Small text in dashboard mock (9-11 px) cannot be read; mock adds little."
+  - "Logos tinted navy and of uneven quality/size (RapidX, Elevate tiny sub-lines)."
+  - "If the 2815 px void is real, the page loses momentum between hero and trust; if artifact, the scroll story is unverifiable."
+reusable_principles:
+  - "Treat every block, including nav and footer, as a card on one gutter so the page reads as one object."
+  - "Use a single saturated colour in three weights: chip, accent phrase, one full-bleed block (CTA)."
+  - "Anchor every section with label-at-top and headline-at-bottom so the eye has a fixed route."
+  - "Put a numbered step card over a full-bleed 3D scene to turn a hero into a story."
+  - "End on a full-width colour CTA card with a giant two-word prompt (100 px)."
+reference_specific:
+  - "Glass tile-cube metaphor."
+  - "Blue chip with white dash glyph."
+  - "Montebello address and phone in footer."
+implementation_complexity: high
+observation_ids: ["OBS-001-001 .. OBS-001-032 in research/analysts/A4-batch.md"]
+limitations:
+  - "Motion and pinned scroll behaviour cannot be verified from a still; the 2815 px void and the missing left visuals are interpreted, not proven."
+  - "Corner radii estimated (+-4 px); the first-row sampling gave ~17 px but visual read is closer to 20."
+  - "Font family UNKNOWN."
+  - "Which logos/brands are real clients is not verified."

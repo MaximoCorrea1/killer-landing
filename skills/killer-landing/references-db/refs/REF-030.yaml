@@ -1,0 +1,88 @@
+id: REF-030
+identity:
+  site: "Gabrun (hero shot of the REF-019 design)"
+  site_confidence: VERIFIED
+  url: null
+  category: fintech-payments
+  source_type: design-concept
+  files: {original: "7691a7608cb6cd8bea1975417261e75c.jpg", tiles_dir: null, overview: null, crops: ["research/crops/REF-030/REF-030_corner_tl.png", "research/crops/REF-030/REF-030_cta_email.png", "research/crops/REF-030/REF-030_cards_bottom.png", "research/crops/REF-030/REF-030_nav.png"]}
+  viewport: {width_css: 1044, confidence: WEAK (hero panel width of a 4:3 Dribbble shot, not a viewport)}
+  page_height_px: 900
+aesthetic:
+  primary: [atmospheric-sky, glass-3d]
+  secondary: [clean-light-saas]
+  mode: light
+  one_line: "The Gabrun hero at 1.173x on a vignetted grey canvas: light-to-deep blue, white glass cards cropped at the base, black email button."
+hero:
+  composition: centered-stack-atmospheric
+  alignment: center
+  dominant_focal_point: "White glass card stacks along the bottom with the taller centre card; white headline above"
+  eye_path: ["Headline over the lightest part of the gradient", "Email pill with black button", "Centre card $3,050.00"]
+  headline: {text: "Make Your Business Payment Fast and Secure, with [logo] Gabrun", lines: 2, cap_height_px: 37, font_size_est_px: 53, line_height_est: 1.27, max_width_px: 763, confidence: "VERIFIED cap/width; font STRONG; 73 percent of panel width"}
+  subheadline: {text: "none", font_size_est_px: 0, max_width_px: 0}
+  ctas: [{label: "Get Started", role: primary, style: "black glossy pill with cursor-in-ring icon inside frosted email field (448x80)", height_px: 64, radius: "full"}, {label: "Menu", role: secondary, style: "black pill 98x43 with grid icon", height_px: 43, radius: "full"}]
+  nav: {style: other:logo-plus-menu-pill, height_px: 43, items: 1, cta_in_nav: "Menu pill", logo: "blue disc glyph + ghost wordmark, 112x42"}
+  fold: "Panel and frame end at y816/834; card stacks are cropped at the panel edge, only the top ~55 percent shown."
+typography:
+  display: {classification: geometric-sans, character: "wide, round, medium weight", weight_est: "500-600", tracking: normal, case: "Title Case"}
+  body: {classification: geometric-sans, size_est_px: 11, line_height_est: 1.3, color: "grey on white cards"}
+  accents: ["inline logo disc in headline", "eyebrow chip 172x30"]
+  scale_observed_px: [53, 22, 16, 14, 9, 7]
+  candidate_fonts: []
+  confidence: "STRONG sizes; UNKNOWN family"
+color:
+  background: ["canvas #d9dde0 top to #a8b6c2 bottom", "frame #fdfcfe", "hero #dbebfa top, #b7d7f5 y150, #89c1f5 y400, #4992eb y540"]
+  text: ["#ffffff headline", "near-black on cards"]
+  accents: ["#3b6fdc blue range", "green chip #bfe9c9 range (+6%)"]
+  gradients: ["hero vertical light-to-deep blue with diagonal beams from top centre"]
+  distribution: "56.8 percent of the hero panel is blue-hue; white appears in cards and headline only; black in two pills."
+  confidence: VERIFIED (sampled)
+layout:
+  container_px: 1044
+  content_width_px: 990
+  grid: "centred; three-card fan: centre card x430-770 (33 percent of panel), side stacks x108-420 and x783-1093"
+  gutter_px: 18
+  section_padding_px: [0, 0]
+  density_profile: "Light upper half, dense bottom third"
+  rhythm: "headline y264-376, email pill y410-490, cards from y535"
+sections:
+  - {order: 1, y: [84, 816], type: hero, summary: "Nav, eyebrow chip, 2-line headline, email pill, three card stacks", composition: "centred stack", why_here: "single section shot"}
+visual_assets:
+  - {type: glass-3d, where: "cards, chips, pills", purpose: "UI stand-in", essential: true, creation_hypothesis: "Figma frosted components", implementation_candidates: ["CSS backdrop-filter + layered borders"], confidence: STRONG}
+  - {type: gradient-mesh, where: "hero panel", purpose: "atmosphere with light beams", essential: true, creation_hypothesis: "gradient + white beam overlays", implementation_candidates: ["CSS gradients + masked pseudo-elements"], confidence: STRONG}
+  - {type: grid-paper-texture, where: "behind the email pill", purpose: "tech texture", essential: false, creation_hypothesis: "hairline grid at about 135 px pitch", implementation_candidates: ["CSS background grid"], confidence: STRONG}
+surfaces: {radii_px: [16, 26, 999], shadows: "soft shadows under cards", borders: "double white strokes", glass: "lower cards translucent into the blue", textures: "grid hairlines, ghost tilted cards at both edges"}
+motion:
+  observed: false
+  inferred: []
+capture_artifacts: ["Dribbble-style 4:3 canvas with vignette and white frame", "card stacks cropped by the panel edge"]
+copy:
+  headline_formula: "Make Your [noun] [adjective pair] with [Brand]"
+  voice: "generic fintech promise"
+  cta_language: ["Get Started", "Menu"]
+  proof_devices: ["+10k chip card"]
+  narrative_arc: "n/a (one section)"
+signature_moves:
+  - "Card stacks cropped at the hero base and dissolving into the blue"
+  - "Black glossy button inside a frosted input"
+expensive_because:
+  - "single hue gradient, soft layered shadows, high-resolution glass edges"
+removable_without_harm:
+  - "grid hairlines, ghost silhouettes"
+essential_to_identity:
+  - "blue-to-white glass relation, cropped card fan"
+weaknesses:
+  - "White headline over #b7d7f5 to #9fccf4 is about 1.5 to 1.7:1"
+  - "Nav has no links; first screen has no proof"
+  - "Shows nothing below the fold"
+reusable_principles:
+  - "A frosted input with a dark inner button is the highest-contrast object on a pale blue field"
+  - "Crop the product cluster at the hero edge"
+reference_specific:
+  - "Gabrun logo and card content"
+implementation_complexity: medium
+observation_ids: [OBS-030-001, OBS-030-002, OBS-030-003, OBS-030-004, OBS-030-005, OBS-030-006, OBS-030-007, OBS-030-008, OBS-030-009, OBS-030-010, OBS-030-011, OBS-030-012, OBS-030-013, OBS-030-014]
+limitations:
+  - "Design concept; one section only; no scroll, no responsive proof"
+  - "CROSS-LINK: REF-019 is the full-page source (hero panel 890x625, scale 1.173x here); REF-020 is the rotated mockup. This variant adds high-resolution detail (micro labels, glass strokes, grid and beams) and a third presentation skin (vignetted grey)."
+  - "Sizes are artboard px; none are CSS-verifiable"

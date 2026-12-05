@@ -1,0 +1,99 @@
+id: REF-026
+identity:
+  site: "CentryAI (concept, mid-page crop)"
+  site_confidence: VERIFIED
+  url: null
+  category: ai-saas
+  source_type: design-concept
+  files: {original: "HYCNdNzbQAAgCLI.jfif", tiles_dir: "research/tiles/REF-026", overview: "research/overviews/REF-026_overview.jpg", crops: ["research/crops/REF-026/REF-026_steps_cards.png", "research/crops/REF-026/REF-026_feature_cards.png", "research/crops/REF-026/REF-026_inbox_scanner.png"]}
+  viewport: {width_css: 1440, confidence: WEAK (0.422x of a 1440 artboard)}
+  page_height_px: 1200
+aesthetic:
+  primary: [clean-light-saas, apple-product-marketing]
+  secondary: [minimal-typographic]
+  mode: light
+  one_line: "Mid-page CentryAI: a stepper, a clipped feature carousel and an alternating inbox-scanner section, all white surfaces on neutral paper with colour only inside product vignettes."
+hero:
+  composition: other:no-hero-mid-page-crop
+  alignment: center
+  dominant_focal_point: "Large white Inbox card on the right of the scanner section"
+  eye_path: ["H2 Up and running in 3 minutes.", "Expanded step card 1 with mini UI", "Inbox scanner card with blue scan line"]
+  headline: {text: "Up and running in 3 minutes.", lines: 2, cap_height_px: 0, font_size_est_px: 50, line_height_est: 1.0, max_width_px: 320, confidence: "WEAK: pitch 21 px at 0.422x = ~50 @1440"}
+  subheadline: {text: "Connect your inbox, see every charge, cut what you don't use. No bank login, no spreadsheets, no manual entry.", font_size_est_px: 19, max_width_px: 600}
+  ctas: []
+  nav: {style: other:not-visible, height_px: 0, items: 0, cta_in_nav: "not visible", logo: "not visible"}
+  fold: "No hero; the crop is a mid-page strip."
+typography:
+  display: {classification: grotesque, character: "tight, LH 1.0, sentence case with full stops used as rhythm", weight_est: "500-600", tracking: tight, case: "sentence case"}
+  body: {classification: grotesque, size_est_px: 19, line_height_est: 1.4, color: "grey"}
+  accents: ["ghost numerals 2 and 3 about 290 px tall @1440, hairline weight, very light grey", "01 / 02 tab labels with underline progress", "tiny caps eyebrows"]
+  scale_observed_px: [290, 50, 40, 19, 14]
+  candidate_fonts: []
+  confidence: "WEAK (0.422x derived)"
+color:
+  background: ["#f6f6f6 page", "#d9dde7 canvas", "white cards"]
+  text: ["near-black headings", "grey body"]
+  accents: ["blue glows #d5e4fe / #eff4ff inside cards", "green-orange-red gauge 99", "red chip $12.99/mo", "blue scan line and Reading 3 of 5 pill"]
+  gradients: ["radial glows inside cards; gauge arc green to red"]
+  distribution: "Page neutral; colour appears only in product vignettes (gauge, chips, scan line, app tiles)."
+  confidence: VERIFIED (sampled)
+layout:
+  container_px: 1440
+  content_width_px: 1250
+  grid: "stepper: 276 + 125 + 125 px at 0.422x; carousel of 3 cards with the third clipped at the page edge; alternating 2-column feature (text left, card right)"
+  gutter_px: 0
+  section_padding_px: [213, 218]
+  density_profile: "Cards dense inside, ~215 px pauses between sections"
+  rhythm: "stepper > 90 px (about 213 @1440) > asymmetric header + carousel > 92 px (about 218) > alternating feature"
+sections:
+  - {order: 1, y: [112, 486], type: how-it-works-steps, summary: "Up and running in 3 minutes.; step 1 expanded, 2 and 3 collapsed with ghost numerals", composition: "centred header over stepper", why_here: "Reduce effort"}
+  - {order: 2, y: [576, 844], type: feature-card-grid, summary: "What CentryAI does: Find it. Score it. Cut it.; carousel of Inbox scanner, Zombie detector, Spending dashboard", composition: "asymmetric header, clipped horizontal carousel", why_here: "Explain the four tools"}
+  - {order: 3, y: [936, 1200], type: feature-alternating, summary: "You forgot you had them. Your inbox didn't.; check list; large Inbox card mid-scan; 01/02 tab strip", composition: "text left, UI card right", why_here: "Deep dive on the core capability"}
+visual_assets:
+  - {type: product-ui-html, where: "all vignettes", purpose: "process-in-one-frame demonstrations", essential: true, creation_hypothesis: "designed HTML components with explicit state (scan line, fading rows, toast)", implementation_candidates: ["HTML/CSS components with keyframes for scan state"], confidence: STRONG}
+  - {type: data-viz, where: "zombie score gauge; spending bars", purpose: "make the metric tangible", essential: true, creation_hypothesis: "SVG gauge and simple bars", implementation_candidates: ["SVG arcs", "CSS bars"], confidence: STRONG}
+surfaces: {radii_px: [14, 18, 999], shadows: "very soft, near invisible", borders: "none", glass: "none", textures: "none"}
+motion:
+  observed: false
+  inferred:
+    - {pattern: "tab or step auto-advance", evidence: "underline progress under 01 Inbox scanner / 02 Zombie alert and dashes on step card 1", confidence: WEAK}
+    - {pattern: "scan animation in the Inbox card", evidence: "frozen state: rows fade down the list, blue scan line, Reading 3 of 5 pill", confidence: WEAK}
+    - {pattern: "horizontal carousel", evidence: "third card clipped at x668", confidence: WEAK}
+capture_artifacts: ["canvas around a 608 px page frame", "crop starts at the stepper heading and ends mid inbox section"]
+copy:
+  headline_formula: "Short sentence. Short sentence. (Find it. Score it. Cut it.)"
+  voice: "plain, wry, direct"
+  cta_language: []
+  proof_devices: ["Gmail & iCloud supported", "Read-only access, emails never stored", "90+ services detected automatically", "Scans complete in under 60 seconds"]
+  narrative_arc: "Steps > what it does > deep dive"
+signature_moves:
+  - "Frozen mid-scan Inbox card shows the process in one frame"
+  - "Collapsed steps with giant ghost numerals"
+  - "Asymmetric header breaking the centred rhythm"
+expensive_because:
+  - "colour confined to UI vignettes on neutral paper"
+  - "tight LH 1.0 headings repeated"
+  - "consistent 215 px pauses"
+removable_without_harm:
+  - "01/02 tab strip above the scanner section"
+  - "ghost numeral glows"
+essential_to_identity:
+  - "process vignettes with real states"
+  - "paper surfaces and spacing"
+weaknesses:
+  - "Surfaces are 1-2 value points off the page; looks washed out"
+  - "Ghost numerals nearly invisible: decoration at 290 px"
+  - "Clipped carousel card is a touch-device risk and cannot be defended in a still"
+reusable_principles:
+  - "Show a process in one frame with a visible state (scan line, fading rows, counter toast)"
+  - "Break a centred section run with one asymmetric header"
+  - "Clip the last carousel card at the container edge to signal scroll"
+reference_specific:
+  - "inbox scanner and zombie score"
+implementation_complexity: high
+observation_ids: [OBS-026-001, OBS-026-002, OBS-026-003, OBS-026-004, OBS-026-005, OBS-026-006, OBS-026-007, OBS-026-008, OBS-026-009, OBS-026-010, OBS-026-011, OBS-026-012, OBS-026-013, OBS-026-014]
+limitations:
+  - "Design concept; portrait crop at 0.422x so all px are WEAK"
+  - "CROSS-LINK: REF-024 is the hero and REF-025 the hero + stats; this crop overlaps REF-025 at the Up and running heading and adds the carousel and the alternating tabbed feature (mid-page section)"
+  - "INVENTORY CORRECTION: crop is not only how-it-works; it spans the stepper, a feature carousel and an alternating AI inbox scanner section; 2 tiles exist in research/tiles/REF-026"
+  - "Motion inferred only"

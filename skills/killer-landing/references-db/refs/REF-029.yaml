@@ -1,0 +1,95 @@
+id: REF-029
+identity:
+  site: "Capsule (concept)"
+  site_confidence: VERIFIED
+  url: null
+  category: travel
+  source_type: design-concept
+  files: {original: "3efeadb61d5e07a56f7f6e8d3e6fd3e9.jpg", tiles_dir: null, overview: null, crops: ["research/crops/REF-029/REF-029_hero_headline_cards.png", "research/crops/REF-029/REF-029_nav_pill.png", "research/crops/REF-029/REF-029_bottom_cta.png"]}
+  viewport: {width_css: 1440, confidence: WEAK (1199 px concept crop normalized x1.2; not a viewport)}
+  page_height_px: 666
+aesthetic:
+  primary: [atmospheric-sky, glass-3d]
+  secondary: [minimal-typographic]
+  mode: light
+  one_line: "A cloud-framed azure sky with a huge thin white headline whose last line fades into the cloud, overlapped by a fan of tilted white and black ticket cards and one white download pill."
+hero:
+  composition: centered-stack-floating-objects
+  alignment: center
+  dominant_focal_point: "3-line white headline"
+  eye_path: ["Place for your tickets, booking and documents", "Fan of tilted cards with the black USA 25 Days card in front", "White Download for IOS pill"]
+  headline: {text: "Place for your tickets, booking and documents", lines: 3, cap_height_px: 56, font_size_est_px: 80, line_height_est: 0.93, max_width_px: 463, confidence: "VERIFIED cap/width at 1199 px; ~96 px @1440 WEAK"}
+  subheadline: {text: "Everything related to travelling stored in one place. Never forget anything important.", font_size_est_px: 22, max_width_px: 270}
+  ctas: [{label: "Download for IOS", role: primary, style: "white pill with Apple glyph, 188x46", height_px: 46, radius: "full"}, {label: "Log in", role: secondary, style: "translucent chip in the nav pill", height_px: 26, radius: "full"}]
+  nav: {style: floating-pill, height_px: 51, items: 3, cta_in_nav: "Log in chip", logo: "two overlapping translucent circles + Capsule"}
+  fold: "Full-bleed canvas; the CTA is the last element at y584-630 of 666."
+typography:
+  display: {classification: geometric-sans, character: "thin-to-regular weight at huge size, LH 0.93, tight", weight_est: "300-400", tracking: tight, case: "sentence case"}
+  body: {classification: geometric-sans, size_est_px: 22, line_height_est: 1.3, color: "pale cyan #d6feff over cloud"}
+  accents: ["line tint steps down over three lines: #fefeff, #eafbfe, #bfe8fe", "card micro text with colour accents green times and blue plane icons"]
+  scale_observed_px: [80, 22, 18, 16, 12]
+  candidate_fonts: []
+  confidence: "STRONG sizes on the concept crop; UNKNOWN family"
+color:
+  background: ["#046ad2 top", "#0e84e3 y100 sides", "#2794e7 y300", "#3e9fe8 y400", "#168dd9 bottom", "cloud highlights up to #bfe8fe"]
+  text: ["#fefeff L1", "#eafbfe L2", "#bfe8fe L3", "#d6feff sub"]
+  accents: ["black front card #1a1a1a range", "blue plane glyphs", "green flight times"]
+  gradients: ["vertical azure with photographic cloud banks mirrored left and right"]
+  distribution: "88 percent of pixels are blue-hue; white is the accent (headline, cards, CTA) and black appears once on the front card."
+  confidence: VERIFIED (sampled)
+layout:
+  container_px: 1199
+  content_width_px: 463
+  grid: "single axis x599; cloud banks at the left and right edges leave a centre lane about 460-500 px wide"
+  gutter_px: 0
+  section_padding_px: [20, 111]
+  density_profile: "Open top; dense card cluster mid-lower; compact sub and CTA"
+  rhythm: "top 111 > headline (3 lines, 74 pitch) overlapping cards > sub ~20 below cards > CTA ~24 below sub"
+sections:
+  - {order: 1, y: [0, 666], type: hero, summary: "Glass pill nav, 3-line headline, fan of 4 cards, 3-line sub, Download for IOS pill", composition: "centred stack with product mid-stack", why_here: "Full-bleed hero concept"}
+visual_assets:
+  - {type: sky-clouds, where: "left and right edge banks", purpose: "Atmosphere and a clear text lane", essential: true, creation_hypothesis: "photoreal cumulus composite, probably mirrored or generated", implementation_candidates: ["single WebP hero image", "layered cloud PNGs with parallax"], confidence: WEAK}
+  - {type: product-ui-html, where: "fan of four cards", purpose: "Show trips, flights and documents", essential: true, creation_hypothesis: "rotated HTML cards (about -6, +5 degrees) with one black front card", implementation_candidates: ["CSS transforms on HTML cards"], confidence: STRONG}
+surfaces: {radii_px: [24, 999], shadows: "soft drop shadows under cards", borders: "light border on the nav pill", glass: "translucent nav pill; cards are opaque white or black", textures: "cloud texture"}
+motion:
+  observed: false
+  inferred:
+    - {pattern: "cards may float or tilt on load", evidence: "rotated cards in a fan", confidence: WEAK}
+capture_artifacts: ["full-bleed concept crop, no frame or canvas", "cards occlude the third headline line (design choice)", "byte-identical duplicate file exists (ignored)"]
+copy:
+  headline_formula: "Place for your [a], [b] and [c]"
+  voice: "plain, helpful"
+  cta_language: ["Download for IOS", "Add your stuff", "Check it live", "Log in"]
+  proof_devices: ["none"]
+  narrative_arc: "Name the job > show cards > one-line reassurance > download"
+signature_moves:
+  - "Headline line tints step toward the cloud so line 3 dissolves"
+  - "Cards overlapping the headline base for depth"
+  - "White as the only accent, black used once"
+expensive_because:
+  - "huge thin type with tight leading"
+  - "depth by occlusion and type opacity instead of effects"
+removable_without_harm:
+  - "Company and Help dropdowns, Log in chip"
+essential_to_identity:
+  - "headline fade into clouds"
+  - "card fan"
+  - "white download pill"
+weaknesses:
+  - "The line that carries the noun (documents) has the lowest contrast: L3 about 2.0:1"
+  - "Cloud banks look mirrored and generated"
+  - "Sub copy only reads because a dark cloud shadow sits behind it"
+  - "One screen: no proof, features or second fold"
+reusable_principles:
+  - "Create depth by letting UI cards occlude the base of the headline"
+  - "Step headline opacity or tint down over lines only if the last line is not the key word"
+  - "Keep clouds at the edges so the centre lane stays clear"
+  - "Use white as the single accent on a one-hue field"
+reference_specific:
+  - "ticket and document cards"
+implementation_complexity: medium
+observation_ids: [OBS-029-001, OBS-029-002, OBS-029-003, OBS-029-004, OBS-029-005, OBS-029-006, OBS-029-007, OBS-029-008, OBS-029-009, OBS-029-010, OBS-029-011, OBS-029-012, OBS-029-013, OBS-029-014]
+limitations:
+  - "Design concept; static; no responsive proof"
+  - "NOT CHECKED: nav pill and bottom CTA crops were produced but not zoomed beyond 1.6x"
+  - "INVENTORY NOTE: the ' (1)' copy is byte-identical (verified with cmp) and was ignored"

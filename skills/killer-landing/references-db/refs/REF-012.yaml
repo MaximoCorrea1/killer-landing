@@ -1,0 +1,161 @@
+id: REF-012
+identity:
+  site: "Rayon"                         # wordmark "Rayon" in nav logo, footer, desktop collage; confirms inventory
+  site_confidence: VERIFIED
+  url: null
+  category: design-tool                 # browser/desktop interior-design software (floor plans, 3D, AI visualisation)
+  source_type: live-capture
+  files:
+    original: "full-page-screenshot (11).jpeg"
+    tiles_dir: "research/tiles/REF-012"
+    overview: "research/overviews/REF-012_overview.jpg"
+    crops:
+      - research/crops/REF-012/REF-012_nav-hero-type_y0-480.jpg
+      - research/crops/REF-012/REF-012_hero-orange-panel_y520-1170.jpg
+      - research/crops/REF-012/REF-012_trusted-gallery_y1440-2520.jpg
+      - research/crops/REF-012/REF-012_toolbox-chips_y2930-3260.jpg
+      - research/crops/REF-012/REF-012_panel-plan-to-space_y3400-4060.jpg
+      - research/crops/REF-012/REF-012_panel-ai_y4050-4710.jpg
+      - research/crops/REF-012/REF-012_feature-cards_y5090-6400.jpg
+      - research/crops/REF-012/REF-012_academy_y7290-8130.jpg
+      - research/crops/REF-012/REF-012_community_y9740-10930.jpg
+      - research/crops/REF-012/REF-012_desktop-footer_y11330-12530.jpg
+  viewport: {width_css: 1920, confidence: STRONG}
+  page_height_px: 12804                 # VERIFIED image size; real content ends at y=12523, ~281 px white tail is an artifact
+aesthetic:
+  primary: [bold-color-block, warm-paper-tactile]
+  secondary: [clean-light-saas, minimal-typographic, editorial]
+  mode: light                           # with a black footer, a maroon academy block and a beige community band
+  one_line: "Architect's graph paper in warm off-white, a heavy grotesque, and huge saturated blocks of vermilion, maroon, olive and acid lime with canvas-selection handles at the corners."
+hero:
+  composition: centered-stack-over-product
+  alignment: center
+  dominant_focal_point: "Two-line heavy grotesque headline 'Interior Design, All In One Place.' (cap 62 px, about 88 px type) over a huge vermilion #fc3e0c inset panel (1128 px wide) which is the largest colour area in the viewport."
+  eye_path:
+    - "Headline (largest black type on cream)"
+    - "Vermilion panel below, then the orange 'Try Rayon for free' button which matches it"
+    - "Tab switcher pill (Draw / Visualize / Present / Specify) at the panel's foot"
+  headline: {text: "Interior Design, All In One Place.", lines: 2, cap_height_px: 62, font_size_est_px: 88, line_height_est: 85, max_width_px: 669, confidence: "cap 62 px VERIFIED (I and A glyphs, y 160-222 and 245-307); size = cap/0.70 STRONG +-8 %"}
+  subheadline: {text: "Do it all, much faster, with AI", font_size_est_px: 24, max_width_px: 307}
+  ctas:
+    - {label: "Try Rayon for free", role: primary, style: "solid vermilion #fc3b0a, dark label, 176x48, no border", height_px: 48, radius: "~10 px"}
+    - {label: "Book a demo", role: secondary, style: "pale grey #edeee9 fill, dark label, 154x48", height_px: 48, radius: "~10 px"}
+  nav: {style: "floating-pill (912x58 centred, #efeee9 on #f6f5f0, very low contrast)", height_px: 58, items: 7, cta_in_nav: "Try Rayon (black pill 99x41)", logo: "black 'R' glyph mark at left of the pill, no wordmark"}
+  fold: "At y=1080 the vermilion panel is cut off near its bottom: the tab switcher (y 964-1018) is visible, the panel continues to y 1160. The panel is empty (flat vermilion with one small white square), so the above-fold payoff is colour, not product."
+typography:
+  display: {classification: "neo-grotesque", character: "heavy, tight tracking, large x-height, Title Case ('Interior Design, All In One Place.'), tabular Swiss feel", weight_est: "bold-extrabold (700-800)", tracking: tight, case: "Title Case in hero, sentence case in some H2s"}
+  body: {classification: "neo-grotesque", size_est_px: 17, line_height_est: 23, color: "#1a1a1a on feature cards; #6b6b6b for 20-24 px subtitles"}
+  accents:
+    - "underlined 'Learn more ->' links with arrow in cards (14-15 px)"
+    - "small uppercase-free labels; badge 'BETA' in a pill"
+    - "pill tab switcher, black pill buttons"
+  scale_observed_px: [88, 82, 50, 48, 40, 24, 20, 17, 15, 14]
+  candidate_fonts:
+    - {name: "Neue Haas / Helvetica-Now-like neo-grotesque (candidate only)", reason: "double-storey 'a', single-storey 'g', flat horizontal terminals, tight tracking, straight-leg 'R'; family not verifiable from a raster"}
+  confidence: "STRONG for classes; UNKNOWN for families"
+color:
+  background: ["#f6f5f0 cream with 25-px grid lines (hero and toolbox zone)", "#ffffff plain white (trusted, gallery, features, academy surround, portraits, desktop)", "#efeee9 / #edeee9 pale grey cards", "#e3d6b6 beige community band", "#050505 footer", "#4d0a13 maroon panels", "#4c5119 olive panel"]
+  text: ["#050505 headlines", "#6b6b6b subtitles (estimated)", "#ffffff on dark"]
+  accents: ["vermilion #fc3e0c", "acid lime #dff23e", "olive #4c5119", "maroon #4d0a13"]
+  gradients: []
+  distribution: "White/cream pages with colour concentrated in a few huge blocks: vermilion hero panel, olive+lime panel, vermilion+maroon panel, maroon academy block, beige community band; the palette is a closed set of 5 colours repeated; the final area (desktop + footer) goes monochrome black/white."
+  confidence: VERIFIED (sampled, JPEG +-3)
+layout:
+  container_px: 1376                    # panels, trusted band, academy: x 272-1648
+  content_width_px: 1376
+  grid: "centred container 1376 for blocks; narrower 852 px grid (x 534-1386) for feature cards; hero panel 1128 (396-1524); portraits scatter within 320-1610; 3-col community cards 412 px"
+  gutter_px: 24
+  section_padding_px: [120, 260]
+  density_profile: "Densest = feature cards (6 cards, each with icon, title, paragraph, link and image) and the footer link grid; airiest = 'Hear it from our users' (about 1460 px, 7 small portraits) and the hero grid area."
+  rhythm: "Cream hero, white proof, grid-paper 'toolbox' zone with two big colour slabs, white cards, dark academy slab, white portrait field, beige community band, white desktop, black footer."
+sections:
+  - {order: 1, y: [0, 1424], type: hero, summary: "Pill nav, 2-line headline, subline, two buttons, vermilion product panel (1128x634) with a tab switcher (Draw, Visualize, Present, Specify) and an empty centre; cream grid-paper background.", composition: "centred stack + inset panel", why_here: "Establishes the 'canvas' idea and brand colour."}
+  - {order: 2, y: [1454, 1714], type: logo-wall, summary: "Rounded grey band 1376x260: 'Trusted by teams who design real spaces.' left, three logos (The Engine, morning., Virgin).", composition: "left statement + 3 logos in a card", why_here: "Early proof, short."}
+  - {order: 3, y: [1860, 2504], type: gallery, summary: "'Made by interior designers with Rayon.' H2, subline, black 'Explore all projects' button and a strip of 5 project-presentation tiles (22 Mercer: building photo, plan, contents, interior, furniture set) bleeding off both edges.", composition: "centred H2 + edge-to-edge image strip 283 px tall", why_here: "Output proof: real deliverables."}
+  - {order: 4, y: [2722, 3240], type: other:toolbox-intro, summary: "'A new and complete design toolbox' H2, a row of 15 rounded icon chips fading at both ends, subline. Grid-paper background returns.", composition: "centred", why_here: "Sets up the feature slabs; chips act as tool palette."}
+  - {order: 5, y: [3409, 4049], type: feature-alternating, summary: "Olive slab (640 tall) with a rounded 3D plan render left (820 wide) and a lime card right: 'Move from plan to space.' + BETA + 'Learn more about 3D'; selection-handle squares at corners.", composition: "2-col 66/34 inside a colour slab", why_here: "3D hero feature."}
+  - {order: 6, y: [4061, 4700], type: feature-alternating, summary: "Vermilion slab: maroon rounded card left 'Bring your ideas to life with AI.' (orange text), room photo right with an 'Edit with AI' annotation and prompt box 'Add a person with a macbook'.", composition: "mirror of slab 5 (card left, image right)", why_here: "AI feature, the second selling pillar."}
+  - {order: 7, y: [4900, 7151], type: feature-card-grid, summary: "'More features' H2 + 2x3 grid of cards (414x623, #efeee9) each with square coloured icon, bold title, paragraph, 'Learn more' link, and a full-bleed image or UI crop at the bottom; black 'Explore all features' button.", composition: "2-col, 24 px gutter, 852 px wide", why_here: "Depth for evaluators."}
+  - {order: 8, y: [7301, 8118], type: video, summary: "Maroon 1376x817 rounded block containing a framed video of a presenter (left) and a vermilion 'Rayon Academy' tile with copy and 'Start learning' button; orange corner handles and two orange rules cross the frame.", composition: "centred framed media pair", why_here: "Education hub; signals support depth."}
+  - {order: 9, y: [8250, 9740], type: testimonial-wall, summary: "'Hear it from our users' with 'See customer stories' link; 7 small portrait photos (135x187) scattered around, no quote text visible.", composition: "scattered portraits around a centred heading, ~1460 px tall", why_here: "Human faces as proof; whitespace as a pause."}
+  - {order: 10, y: [9738, 10929], type: community, summary: "Beige band: 'Welcome to the Rayon Community' + subline + three tall rounded cards (Student / User / Creator Community); centre card raised and photographic, side cards brown texture with Discord/Rayon icons and vermilion duotone portrait.", composition: "3 portrait cards, centre offset by ~75 px", why_here: "Warm human interlude before the download."}
+  - {order: 11, y: [11050, 12033], type: download-platforms, summary: "Collage of cut-out furniture + 'Rayon V4' tile + 3D/2D/AI badges; 'Rayon for Desktop' H2, subline, black 'Download for macOS' and 'Download for Windows' buttons, 'Open Rayon in the browser' link.", composition: "centred stack under collage", why_here: "Primary conversion section."}
+  - {order: 12, y: [12033, 12523], type: footer, summary: "Black footer: tagline 'Interior Design, All in one place' + white 'Try Rayon for free' + dark 'Book a demo'; 5 link columns (Rayon, Resources, Company, Socials, Alternative to) and copyright/terms.", composition: "left statement + 5 columns", why_here: "Navigation and SEO-style 'alternative to' links."}
+  - {order: 13, y: [12523, 12804], type: "other:blank-tail", summary: "281 px of white below the footer.", composition: "none", why_here: "Capture artifact."}
+visual_assets:
+  - {type: product-ui-screenshot, where: "3D plan render + Canvases panel, feature card crops (floor-plan tool palette, asset library, section menu, multiplayer cursors Jeanne/Chris/Thomas)", purpose: "Show real product states in tight crops", essential: true, creation_hypothesis: "Product screenshots/crops placed full-bleed inside rounded cards", implementation_candidates: ["WebP/AVIF screenshots", "short looping video clips"], confidence: STRONG}
+  - {type: photography, where: "AI room visualisation, gallery strip, academy video still, portraits, community photos", purpose: "Warm, architectural, believable output", essential: true, creation_hypothesis: "Mix of AI-generated interiors (rendered by the product) and portrait photography; warm tungsten palette", implementation_candidates: ["optimized photography", "AI-generated renders"], confidence: "STRONG for photography; WEAK for AI-generated origin"}
+  - {type: grid-paper-texture, where: "hero and toolbox zone", purpose: "Drafting-sheet metaphor", essential: true, creation_hypothesis: "Two 1-px lines at ~3 % darker than the cream, 25 px pitch", implementation_candidates: ["CSS repeating-linear-gradient", "SVG pattern"], confidence: STRONG}
+  - {type: icon-set-flat, where: "15 toolbox chips; 6 feature-card icons", purpose: "Tool palette and feature markers", essential: false, creation_hypothesis: "Line icons in rounded-square chips; feature icons are filled maroon/olive squares with lime/orange glyphs", implementation_candidates: ["SVG"], confidence: STRONG}
+  - {type: abstract-shapes, where: "selection-handle squares at corners of slabs and academy video, orange rules across academy block", purpose: "Make the page feel like a canvas being edited", essential: false, creation_hypothesis: "12-px solid squares positioned at element corners", implementation_candidates: ["absolutely positioned divs/pseudo-elements"], confidence: STRONG}
+  - {type: 3d-render-object, where: "desktop collage (black marble table, wooden chair)", purpose: "Product-category flavour", essential: false, creation_hypothesis: "Cutout furniture renders with shadows", implementation_candidates: ["PNG with transparency"], confidence: STRONG}
+  - {type: video, where: "hero vermilion panel (blank in capture), academy video", purpose: "Product demo", essential: true, creation_hypothesis: "Looping hero demo that did not load in the capture", implementation_candidates: ["HTML video / Lottie / canvas"], confidence: "WEAK (hero) / STRONG (academy still)"}
+surfaces:
+  radii_px: [10, 16, 28, 36, 40, 12, 999]   # buttons ~10, nav ~16, trusted ~28, hero panel ~36, feature cards ~40, community cards ~60 (estimated, +-4)
+  shadows: "None found on cards or panels; contrast comes from colour fields. Collage furniture has soft contact shadows."
+  borders: "None on cards; hairline underlines on links; 12 px solid corner handles on big slabs."
+  glass: "None."
+  textures: "Graph-paper grid on cream (25 px pitch, about 3 % darker lines); brown linen texture on the Student Community card (visible weave)."
+motion:
+  observed: false
+  inferred:
+    - {pattern: "hero panel is a looping demo or animation", evidence: "flat vermilion with a small white square (loader glyph) and a tab switcher (Draw/Visualize/Present/Specify)", confidence: STRONG that content did not render; WEAK on mechanism}
+    - {pattern: "tool chips marquee or scroll", evidence: "chips fade at both ends of the row and first/last are cut", confidence: WEAK}
+    - {pattern: "gallery strip horizontal carousel", evidence: "tiles cut at both viewport edges", confidence: STRONG}
+    - {pattern: "testimonial portraits float or parallax, quotes appear on hover", evidence: "scattered portraits at irregular offsets with no copy", confidence: WEAK}
+    - {pattern: "slab panels sticky-stack on scroll", evidence: "two slabs separated by a 12 px gap with identical geometry", confidence: WEAK}
+capture_artifacts:
+  - "Hero vermilion panel (y 526-1160) is empty except a small white square: video/animation not loaded."
+  - "Portrait field (y 8250-9740) shows faces but no quotes: reveal-on-hover/scroll or lazy-loaded text not rendered."
+  - "12 px white gap between slabs and 281 px white tail below the footer (y 12523-12804)."
+  - "Nav pill appears once at y 15-73; no repeat in later tiles (sticky not evidenced)."
+copy:
+  headline_formula: "Declarative noun phrase, Title Case with full stop ('Interior Design, All In One Place.'); feature H2s are imperative or promise phrases ('Move from plan to space.', 'Bring your ideas to life with AI.')"
+  voice: "Plain, confident, professional, short."
+  cta_language: ["Try Rayon for free", "Book a demo", "Try Rayon", "Explore all projects", "Learn more", "Learn more about 3D", "Learn more about AI", "Explore all features", "Start learning", "See customer stories", "Download for macOS", "Download for Windows", "Open Rayon in the browser"]
+  proof_devices: ["3 client logos (The Engine, morning., Virgin)", "real project deliverables (22 Mercer presentation set)", "7 user portraits", "community cards (Discord, student/creator)", "academy video"]
+  narrative_arc: "Promise, proof (clients and outputs), tool palette, two flagship features (3D, AI), long feature list, education, people, community, download."
+signature_moves:
+  - "Drafting-sheet grid paper with selection-handle squares at corners: the page behaves like the canvas of the product."
+  - "Huge flat colour slabs (vermilion, olive+lime, maroon) with rounded media cards inside, a closed 5-colour palette."
+  - "Heavy tight neo-grotesque headlines in Title Case."
+  - "Slab pairs mirror each other (media left/card right then card left/media right)."
+  - "Beige community band with a raised centre card."
+expensive_because:
+  - "Closed palette repeated with discipline (vermilion, maroon, olive, lime, cream)."
+  - "Large radii and consistent 24 px gutters."
+  - "Architectural photography with warm light; project presentation tiles that look like real deliverables."
+  - "Graph-paper texture is subtle (3 % contrast) so it adds depth without noise."
+  - "Generous whitespace in the testimonials zone."
+removable_without_harm:
+  - "Chips row (15 icons) which is decorative."
+  - "'Alternative to' footer column (SEO)."
+  - "Second Explore button after feature grid (two black buttons in 200 px)."
+  - "The 7-portrait field could be tightened by 600 px."
+essential_to_identity:
+  - "Vermilion + maroon + lime colour slabs."
+  - "Graph paper with corner handles."
+  - "Heavy grotesque headline."
+weaknesses:
+  - "Hero panel is the biggest element above the fold and carries no content in the capture; if the video fails the first screen is a flat orange block."
+  - "Hero subline #6b6b6b and nav pill on cream have weak contrast (pill #efeee9 on #f6f5f0)."
+  - "Testimonials section has no quotes in the capture: 1460 px used for 7 unlabeled faces (no names, roles, or numbers)."
+  - "Feature card grid is a standard 2x3 with identical anatomy, and the bottom images are cropped at different scales (UI vs photo) so the grid feels uneven."
+  - "Two big slabs lean heavily on colour; orange text on maroon (AI card paragraph) is low-contrast and small."
+  - "Footer ends with 281 px of blank white and a long 'Alternative to' competitor list."
+reusable_principles:
+  - "Turn the page background into the product's metaphor: a faint drafting grid plus corner selection handles tells the story without illustration."
+  - "Spend colour in large flat slabs from a closed palette of 4-5 hues and keep everything else white."
+  - "Mirror consecutive feature slabs (media left, card right; card left, media right) to build rhythm."
+  - "Use a heavy, tightly tracked grotesque for Title Case promise headlines and keep body copy 17 px grey."
+  - "Place a raised centre card in a 3-card row to give a static row a focal point."
+reference_specific:
+  - "Interior/architecture domain: graph paper, floor plans, project presentation tiles."
+  - "Vermilion R logo colour."
+implementation_complexity: high
+observation_ids: ["OBS-012-001 to OBS-012-043 (research/analysts/A3-batch.md)"]
+limitations:
+  - "Hero panel content (video) NOT CHECKED: blank in capture."
+  - "Quotes in 'Hear it from our users' NOT CHECKED."
+  - "Fonts unknown; motion not provable from a still."
+  - "Radii estimated from native crops (+-4 px)."

@@ -1,0 +1,169 @@
+id: REF-017
+identity:
+  site: "Calendly"                     # logotype in nav and footer (VERIFIED)
+  site_confidence: VERIFIED
+  url: null                            # only an email domain ('callie@calendly.com') appears in copy; no page URL visible
+  category: productivity
+  source_type: live-capture
+  files:
+    original: "full-page-screenshot (16).jpeg"
+    tiles_dir: "research/tiles/REF-017"
+    overview: "research/overviews/REF-017_overview.jpg"
+    crops:
+      - research/crops/REF-017/REF-017_nav-hero_y0-1190.jpg
+      - research/crops/REF-017/REF-017_hero-product-card_y560-1100.jpg
+      - research/crops/REF-017/REF-017_four-up-cards_y1230-2400.jpg
+      - research/crops/REF-017/REF-017_void-to-callie_y2300-4800.jpg
+      - research/crops/REF-017/REF-017_type-serif-callie_y4690-5300.jpg
+      - research/crops/REF-017/REF-017_payments-sheet-edge_y6330-7100.jpg
+      - research/crops/REF-017/REF-017_gradient-interlude_y7040-8140.jpg
+      - research/crops/REF-017/REF-017_get-started-photos_y9320-10170.jpg
+      - research/crops/REF-017/REF-017_footer_y10290-11314.jpg
+  viewport: {width_css: 1920, confidence: STRONG}
+  page_height_px: 11314                # VERIFIED (PIL size)
+inventory_check: "Inventory row (Calendly, 'All the work around meetings, handled.', 1920x11314, 11 tiles) matches. No correction."
+aesthetic:
+  primary: [clean-light-saas, atmospheric-sky]
+  secondary: [editorial, warm-paper-tactile]
+  mode: mixed
+  one_line: "Warm cream (#fbfaf6) page with one inset dusk-gradient hero card (navy to lilac to coral), editorial serif section headings and a deep navy footer card; friendly human photography cut out of colourful grain backgrounds."
+hero:
+  composition: centered-stack-over-product
+  alignment: center
+  dominant_focal_point: "White 72 px headline on the gradient (navy upper-left, bright pink-lilac right); the cream product card below acts as second anchor."
+  eye_path:
+    - "Two-line white headline 'All the work around meetings, handled.'"
+    - "Two white sign-up buttons (Google, Microsoft)"
+    - "Icon tab selector, then the cream 'Notetaker' product card"
+  headline: {text: "All the work around meetings, handled.", lines: 2, cap_height_px: 51, font_size_est_px: 73, line_height_est: 1.1, max_width_px: 572, confidence: "VERIFIED cap height (A y202-252); size STRONG"}
+  subheadline: {text: "From AI-powered scheduling to automated meeting recaps and follow-ups, get the busywork done with fewer tools and less effort.", font_size_est_px: 20, max_width_px: 550}
+  ctas:
+    - {label: "Sign up with Google", role: primary, style: "white fill, dark text, brand icon", height_px: 50, radius: "~10 px (rounded rectangle, not pill)"}
+    - {label: "Sign up with Microsoft", role: primary, style: "white fill, dark text, brand icon", height_px: 50, radius: "~10 px"}
+    - {label: "Sign up with email (underlined) - No credit card required", role: secondary, style: "13 px white text link", height_px: 14, radius: "n/a"}
+    - {label: "Get started for free (nav)", role: primary, style: "navy #0a1526", height_px: 48, radius: "~8 px"}
+  nav: {style: "full-width-bar (cream, transparent edge, 68 px, above the hero card)", height_px: 68, items: 4, cta_in_nav: "Get started for free (navy) + Log in (outlined) + Talk to sales (text)", logo: "Calendly 'C' ring icon + wordmark, left"}
+  fold: "At y=1080 the cream product card (ends y=1062) is completely visible, the gradient continues to y=1184; the fold lands inside the gradient's pink bottom, so card + tabs + headline + buttons are all above the fold."
+typography:
+  display: {classification: neo-grotesque, character: "Semi-bold sans, tight tracking, hero 73 px, line-height 1.1; footer slogan same sans in light weight at 63 px", weight_est: "600 hero / 300 footer", tracking: tight, case: "sentence case"}
+  body: {classification: grotesque, size_est_px: 16, line_height_est: 1.45, color: "#394143 body; #7a7c7b muted list rows"}
+  accents:
+    - "Section headings set in a high-contrast transitional/old-style serif (cap ~36 px => ~52 px, line-height ~1.0, tight): 'Meet Callie, your AI assistant', 'Actionable recaps for every meeting', 'Flexible payment options that fit your business'"
+    - "Sans + serif mixed in one pill label ('Meeting' sans / 'Summarized' serif) on the photo"
+    - "13 px uppercase tracked eyebrow 'GET STARTED'"
+    - "'New' / 'Beta' grey badge chips 24 px high"
+  scale_observed_px: [73, 63, 60, 52, 36, 28, 24, 20, 18, 16, 15, 14, 13]
+  candidate_fonts:
+    - {name: "unidentified grotesque (sans) + unidentified transitional serif", reason: "Visible stroke contrast and wedge serifs in headings 'Meet Callie' vs even-stroke sans elsewhere; no match claimed"}
+  confidence: "STRONG for classes; families UNKNOWN"
+color:
+  background: ["#fbfaf6 cream page (VERIFIED sampled)", "#f0eeea slightly darker container under the 4-up cards (gradient from page cream)", "#091525 / #0a1526 navy footer card and nav CTA", "#ffffff / #f9f8f4 cards", "#e5daf8 lilac panel"]
+  text: ["#0a1526-ish near-black navy headings (darkest sampled #000104, JPEG overshoot)", "#394143 body", "#7a7c7b muted", "#ffffff on gradient and footer"]
+  accents: ["#8972cf purple (Notetaker icon)", "lime #d4ef8a-like Callie chip, teal Payments chip, blue Scheduling chip: each product has one chip colour", "#273141 footer link grey"]
+  gradients:
+    - "Hero card: #213a74 (top-left navy) -> #4e6ec6 (blue, mid) -> #b993ee (violet, right-bottom) -> #c987e9 (magenta, right-mid) -> #f3a4a9 (coral, bottom). Diagonal mesh, grain"
+    - "Interlude band y 7073-8130: #254a85 (top-left) -> #d4a0d5 (right) -> #f0e6cf (cream-yellow centre) -> fades to #fbfaf6"
+    - "Cards in four-up: pastel lime/lilac/mint gradients behind collapsed visuals"
+  distribution: "Colour is concentrated in two places: the hero card (1100 px) and the interlude band; rest of the page is cream, white and navy. Photography adds the third burst near the end. Mid-page (features) is almost colourless."
+  confidence: "VERIFIED (sampled, JPEG +-3)"
+layout:
+  container_px: 1200                   # features, four-up, footer content x 360 -> 1560
+  content_width_px: 1200
+  grid: "Hero card inset 24 px each side (1872 wide); content 1200 centred; features 580 visual + 80 gap + 540 list (alternating); four cards 384 / 248 / 248 / 248 with 24 px gaps"
+  gutter_px: 24
+  section_padding_px: [224, 237]       # between feature rows; excludes voids of 2309 and 1200 px
+  density_profile: "Densest = footer (6 link columns) and hero card. Features are airy (580 px visual + a short 3-row list). Four-up cards are dense only in the first (expanded) card."
+  rhythm: "Gradient burst, cream, cards, void, three identical feature rows, gradient band, void, photo+CTA, navy footer. Feature rows are metronomic (580 px high, 235 px gap); the colour jump back at the end (photos, footer) is the only second peak."
+sections:
+  - {order: 1, y: [0, 68], type: other:nav, summary: "Cream bar with logo, 3 dropdowns + Pricing, Talk to sales, Log in, Get started for free", composition: "full-width bar", why_here: "Standard SaaS nav with two-tier CTA"}
+  - {order: 2, y: [68, 1184], type: hero, summary: "Inset gradient card 24-1896: headline, sub, Google/Microsoft buttons, email link, 4 icon tabs, cream product card (Notetaker) with lilac visual", composition: "centered stack over product card", why_here: "Sign-up first; product proof in-hero"}
+  - {order: 3, y: [1230, 2391], type: feature-tabs, summary: "Container with 4 accordion-like cards: Book (expanded, 384 px) / Prep / Capture / Follow up (248 px each); top 500 px empty", composition: "centred 1200 px row", why_here: "Story of meeting lifecycle"}
+  - {order: 4, y: [2391, 4700], type: other:void, summary: "2309 px of cream", composition: "none", why_here: "Capture artifact most likely"}
+  - {order: 5, y: [4702, 5283], type: feature-alternating, summary: "Callie (Beta): empty 580 square left, serif H2 + 4-row accordion list right", composition: "visual left / text right", why_here: "AI assistant feature"}
+  - {order: 6, y: [5520, 6102], type: feature-alternating, summary: "Notetaker (New): serif H2 + list left, empty 580 square right", composition: "mirrored", why_here: "Meeting recap feature"}
+  - {order: 7, y: [6337, 6924], type: feature-alternating, summary: "Payments (New): visual left, list right", composition: "same as 5", why_here: "Monetisation feature"}
+  - {order: 8, y: [6924, 7073], type: other:sheet-edge, summary: "Cream sheet ends with ~40 px bottom radii over a gradient", composition: "page-as-card", why_here: "Reveals gradient behind"}
+  - {order: 9, y: [7073, 8130], type: other:gradient-interlude, summary: "1050 px of blue-lilac-cream gradient, no content", composition: "ambient", why_here: "Likely backdrop for something not painted or a deliberate colour break"}
+  - {order: 10, y: [8130, 9328], type: other:void, summary: "1200 px cream", composition: "none", why_here: "Artifact"}
+  - {order: 11, y: [9328, 10160], type: final-cta, summary: "'GET STARTED' eyebrow, 60 px two-line heading, 3-line body, 'Start for free'; below, three cut-out portrait cards on grainy gradients (two bleed off the edges)", composition: "centered text over 3-up image row", why_here: "Conversion plus human warmth"}
+  - {order: 12, y: [10300, 11314], type: footer, summary: "Navy card inset 24: slogan 'Make space for what matters.' 63 px, logo, 6 link groups, downloads and social icon tiles, legal row", composition: "left slogan+logo, right 3 columns", why_here: "Dense utility at the end after emotional CTA"}
+visual_assets:
+  - {type: gradient-mesh, where: "Hero card (24-1896 x 68-1184) and interlude band (0-1920 x 7073-8130)", purpose: "Atmosphere/brand mood; white text carrier", essential: true, creation_hypothesis: "Blurred multi-stop mesh with grain overlay, possibly animated", implementation_candidates: ["CSS layered radial-gradients + SVG grain", "pre-rendered WebP", "canvas/WebGL animated gradient"], confidence: "STRONG that it is a blurred mesh; method UNKNOWN"}
+  - {type: product-ui-html, where: "Notetaker card in hero (924-1372 x 713-1002); Callie email card in 'Book'", purpose: "Show real output (recap, times)", essential: true, creation_hypothesis: "Illustrated mock UI (avatars + text lines + waveform bars)", implementation_candidates: ["HTML/CSS mock", "SVG", "Lottie"], confidence: "STRONG"}
+  - {type: photography, where: "Three cut-out portraits (y 9736-10160)", purpose: "Human warmth; heads break out of card top edge", essential: true, creation_hypothesis: "Cut-out stock/commissioned photos layered over grain gradient + graphic patterns (stripes, triangles, bars)", implementation_candidates: ["PNG cutouts over CSS gradient/pattern", "pre-composed JPG"], confidence: "STRONG"}
+  - {type: icon-set-flat, where: "Tabs, list icons, product chips", purpose: "Product identity (one chip colour each)", essential: true, creation_hypothesis: "Rounded line icons", implementation_candidates: ["SVG"], confidence: "STRONG"}
+  - {type: abstract-shapes, where: "Four-up collapsed cards (quarter-circle/N-shape arcs in pastel)", purpose: "Placeholder-looking graphic art for Prep/Capture/Follow up", essential: false, creation_hypothesis: "Partially revealed masked artwork; white notches look like a mid-animation state", implementation_candidates: ["SVG masks + animation"], confidence: "WEAK"}
+surfaces:
+  radii_px: [8, 10, 20, 24, 28, 32, 40]   # buttons ~8-10; four-up cards ~20; placeholder squares ~24-28; hero card ~32; footer card ~32; product card ~32; cream sheet bottom ~40 (+-4)
+  shadows: "Soft diffuse drop shadows under hero product card (~30 px blur, low alpha) and under four-up cards. Everything else flat."
+  borders: "2 px grey hairlines separate list rows; no card borders."
+  glass: "Hero tab icons: translucent lilac tiles with white ring on active; connector notch to the card"
+  textures: "Grain over gradients and photo backgrounds"
+motion:
+  observed: false
+  inferred:
+    - {pattern: "Icon tab carousel switching hero product card (Notetaker active, arrows left/right)", evidence: "Active tab with white ring + notch connecting to card; prev/next chevrons", confidence: STRONG}
+    - {pattern: "Accordion lists: first row expanded with description and arrow button, other rows greyed", evidence: "#7a7c7b rows vs dark expanded row in all 3 feature blocks", confidence: STRONG}
+    - {pattern: "Four-up cards expand on hover/scroll (Book open, others collapsed)", evidence: "384 vs 248 widths, interlocking notches", confidence: STRONG}
+    - {pattern: "Scroll-reveal/lazy media never fired", evidence: "Three blank 580 px squares, half-masked art in cards 2-4, 2309 px and 1200 px voids", confidence: STRONG}
+    - {pattern: "Photo row is a horizontal carousel or marquee", evidence: "Left and right cards cropped at viewport edges, centre card whole", confidence: STRONG}
+    - {pattern: "Animated gradient hero", evidence: "Blurred mesh with grain", confidence: WEAK}
+capture_artifacts:
+  - "y 2391-4700 and 8130-9328: empty cream (reveal not fired / pinned)."
+  - "y 4702, 5522, 6342: three 580 x 580 near-white gradient squares with no content (lazy visuals)."
+  - "y 1980-2250: cards 2-4 show partially masked abstract art with hard white notches (mid-reveal)."
+  - "y 1230-1748: empty top half of the four-up container (probably a heading that never revealed)."
+  - "Nav not repeated below the hero (fixed/sticky not evidenced)."
+copy:
+  headline_formula: "Outcome-in-one-line with a verb ending: 'All the work around meetings, handled.' Features then use short noun heads ('Book / Prep / Capture / Follow up') and benefit sentences ('Meet Callie, your AI assistant')."
+  voice: "Friendly, plain, task-oriented; AI framed as an assistant with a name (Callie). Quiet reassurance ('No credit card required')."
+  cta_language: ["Sign up with Google", "Sign up with Microsoft", "Sign up with email", "Get started for free", "Start for free", "Learn more", "Talk to sales", "Log in"]
+  proof_devices: ["Product UI mocks with real-looking copy ('Q2 Hiring Review', '$150 deposit')", "No logo wall, no testimonials, no numbers in the captured page"]
+  narrative_arc: "Claim -> sign up -> product tabs -> meeting lifecycle (Book/Prep/Capture/Follow up) -> Callie -> Notetaker -> Payments -> colour break -> 'From the first meeting to the follow-up' CTA -> navy footer."
+signature_moves:
+  - "Inset rounded gradient hero card holding headline, buttons, tabs and a product card in one composition."
+  - "Hero icon tabs with a notch connecting the active tab to the product card."
+  - "Serif headings in a sans product, with sans/serif mixed inside one label."
+  - "Cut-out photos breaking the top edge of grainy colour cards."
+  - "Page sheets with big radii that reveal colour behind (cream sheet over gradient; footer as navy card)."
+expensive_because:
+  - "Two-typeface system (sans hero, serif section heads) with exact scale and tight line-height."
+  - "Grainy mesh gradient with a believable dusk palette instead of flat brand blue."
+  - "Cream base (#fbfaf6) instead of white; softens everything."
+  - "Consistent 24 px outer gutter and radius family."
+  - "Product cards with real copy, not lorem-style filler."
+removable_without_harm:
+  - "Third feature row (Payments) or Notetaker duplicate: Notetaker already appears in hero and lifecycle cards."
+  - "Gradient interlude (nothing in it in capture)."
+  - "'Sign up with email' microcopy duplication with 'No credit card required' (two micro-items on one line)."
+  - "Downloads icon row in footer (7 tiles) if goal is conversion."
+essential_to_identity:
+  - "Dusk gradient hero card + cream page."
+  - "Callie / Notetaker / Payments chip colours."
+  - "Serif H2 voice."
+  - "Cut-out people on colour."
+weaknesses:
+  - "Most media in the capture is blank: three 580 px squares and two voids (2309 px, 1200 px) make the mid-page unverifiable and, if real, empty."
+  - "Three feature rows are identical templates (badge, serif H2, 4-row list, square visual); only the side flips."
+  - "Body copy 14-16 px on a 1920 canvas is small; list rows #7a7c7b on cream ~4.1:1 contrast (computed from sampled hex)."
+  - "No social proof (logos, quotes, numbers) anywhere in the captured page."
+  - "Hero has 3 sign-up options plus 3 nav CTAs: crowded decision, and the gradient left side is dead space."
+  - "Interlude gradient has no content; reads as an unfinished transition."
+reusable_principles:
+  - "Inset the hero in a rounded gradient card with 24 px margin so the nav and page cream frame it."
+  - "Pair a clean sans for claims with a serif for explanation headings."
+  - "Put the product card inside the hero and let tabs swap it, so the fold already shows a feature."
+  - "Give every product a single chip colour and reuse it for icon, badge and accent."
+  - "Use a cream, not white, page ground for warmth."
+  - "Break the top edge of a colour card with a cut-out photo for depth."
+reference_specific:
+  - "Callie / Notetaker / Payments names and chips."
+  - "Google/Microsoft sign-up as primary hero CTA."
+implementation_complexity: high
+observation_ids: ["OBS-017-001 .. OBS-017-033 in research/analysts/A4-batch.md"]
+limitations:
+  - "Motion and interactivity are inferred only."
+  - "Whether voids and blank squares are artifacts is not provable; capture shows them as empty."
+  - "Font families UNKNOWN."
+  - "Radii estimated (+-4 px)."
+  - "Colours sampled from JPEG (+-3)."

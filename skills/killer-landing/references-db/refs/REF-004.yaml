@@ -1,0 +1,190 @@
+id: REF-004
+identity:
+  site: "Cap (cap.so screen recorder)"
+  site_confidence: VERIFIED   # wordmark 'Cap' in nav/footer, hello@cap.so and Cap.so links visible in copy
+  url: null                   # not shown as browser chrome; cap.so only appears inside body copy
+  category: dev-tool          # open-source screen recorder with CLI/MCP; also productivity
+  source_type: live-capture
+  files:
+    original: "full-page-screenshot (3).jpeg"
+    tiles_dir: "research/tiles/REF-004"
+    overview: "research/overviews/REF-004_overview.jpg"
+    crops:
+      - "research/crops/REF-004/REF-004_nav-hero_y0-760.jpg"
+      - "research/crops/REF-004/REF-004_hero-product_y760-1600.jpg"
+      - "research/crops/REF-004/REF-004_instant-mode-panel_y1960-2760.jpg"
+      - "research/crops/REF-004/REF-004_studio-mode_y3300-4300.jpg"
+      - "research/crops/REF-004/REF-004_screenshot-split_y5300-6040.jpg"
+      - "research/crops/REF-004/REF-004_cap-ai_y6200-7240.jpg"
+      - "research/crops/REF-004/REF-004_platform-cards_y9340-10000.jpg"
+      - "research/crops/REF-004/REF-004_pricing_y13100-13960.jpg"
+      - "research/crops/REF-004/REF-004_final-cta-footer_y15550-16851.jpg"
+  viewport: {width_css: 1920, confidence: STRONG}
+  page_height_px: 16851       # VERIFIED (PIL size)
+aesthetic:
+  primary: [clean-light-saas, atmospheric-sky]
+  secondary: [editorial, painterly-illustrative]
+  mode: light
+  one_line: "A calm, pale-cool product catalogue: one cloud-sky hero card, then a long column of pastel-tinted mode panels, serif body copy and soft white cards. No dark section anywhere; colour is rationed as a different pastel per product mode."
+hero:
+  composition: centered-stack-over-product
+  alignment: center
+  dominant_focal_point: "Two-line headline (sans line + serif italic line) centred on a cloud-sky gradient; the laptop mockup rises from the bottom of the same card."
+  eye_path:
+    - "Headline 'The open source screen recorder for everyone.' (largest, darkest element on a soft sky)"
+    - "Pale-blue gradient primary button 'Download free for Linux' (only saturated-ish control)"
+    - "Laptop mockup with painterly SF wallpaper and the Cap recorder popup, cut by the fold"
+  headline: {text: "The open source screen recorder for everyone.", lines: 2, cap_height_px: 43, font_size_est_px: 62, line_height_est: 63, max_width_px: 904, confidence: "VERIFIED (cap 43 px, T bbox 309-351; size STRONG +-8%)"}
+  subheadline: {text: "Record your screen, then share it as a link the moment you stop or polish it in the built-in editor. Trusted by 100,000+ teams and creators, and free to start.", font_size_est_px: 20, max_width_px: 480}
+  ctas:
+    - {label: "Download free for Linux", role: primary, style: "pale-blue vertical gradient with 1px blue border, OS icon, bevel/inner highlight", height_px: 52, radius: "~10px"}
+    - {label: "See how Cap works", role: secondary, style: "white fill, hairline border, circular arrow-down chip", height_px: 52, radius: "~10px"}
+  nav: {style: full-width-bar, height_px: 76, items: 12, cta_in_nav: "Sign Up (outlined, 94x43) + Download (solid #181818, 109x41)", logo: "Blue ring glyph in a white rounded square + 'Cap' wordmark, left"}
+  fold: "y=1080 cuts through the laptop mockup mid-screen (the recorder popup is sliced at ~y 970-1080). The product visual begins above the fold, so the page promises a continuation."
+typography:
+  display: {classification: "neo-grotesque / grotesque sans, quirky terminals (UNKNOWN family)", character: "Light-to-regular weight at large size, very tight tracking, near-solid leading (~0.95-1.1)", weight_est: "400", tracking: tight, case: "sentence case"}
+  body: {classification: "transitional or old-style serif for sub-headlines, testimonials and card descriptions; grotesque sans for feature bullets and UI", size_est_px: 20, line_height_est: 28, color: "mid-grey on pale blue-grey, with a section-accent colour on emphasised phrases"}
+  accents:
+    - "Hero line 2 is a serif italic ('for everyone.') under a sans line 1"
+    - "Per-section serif emphasis phrases in mode accent colour (blue / purple / orange / teal / green)"
+    - "Mono for CLI block, share URL, coupon chip MIGRATE20"
+    - "Bold sans lead-in + grey sans description in every feature cell"
+  scale_observed_px: [80, 62, 48, 44, 36, 20, 16, 14, 12]
+  candidate_fonts: []          # no family legible; deliberately not guessed
+  confidence: "STRONG for classes; UNKNOWN for families"
+color:
+  background:
+    - "#fbfbfb page / outer margin and nav"
+    - "#f1f5f8 inner rounded container behind all sections (cool grey-blue)"
+    - "#92addb sky top of hero, easing to #e6ebf1 at card bottom"
+    - "#efefef footer, full-bleed"
+    - "white cards (#ffffff) for pricing, testimonials, banners"
+  text:
+    - "near-black #181818-#000 headlines (darkest px 0,0,0)"
+    - "mid grey serif sub-copy (darkest sampled px ~#1a for hero sub; rendered lighter by antialiasing, visually ~#6b7280)"
+  accents:
+    - "Instant blue #4064d7"
+    - "Studio purple #9469da (panel top #ede5fb)"
+    - "Screenshot green #489d7c (panel top #e3f3ec)"
+    - "AI orange/peach (panel #fbefdb to #f7c2b1)"
+    - "Storage sky-blue (panel #e2f0f9) and Agents mint (panel #e3f5e9)"
+  gradients:
+    - "Hero: vertical sky gradient #92addb to #e6ebf1 with painted cloud layers and a warm diagonal light shaft top-right"
+    - "Each mode panel: pastel tint at top fading to #fbfbfb at bottom (top-to-bottom, ~100% to 0%)"
+    - "Pale-blue CTA buttons: light #eff6fc to #cee1f4 vertical"
+  distribution: "Colour is a theme-per-section device: each product mode owns one pastel hue used in its pill, emphasised serif phrases, icon chips and panel tint. The remaining page is neutral. The only dark fills are the announcement pill, Download buttons, coupon chip and Linux button."
+  confidence: VERIFIED (sampled, JPEG +-3)
+layout:
+  container_px: 1120          # main column 400-1520 (VERIFIED from panel edges)
+  content_width_px: 1120
+  grid: "Single centred column; feature lists 3-up (pitch 387) or 4-up (pitch 290); testimonials 3-col masonry in a 1200 box (359-1560); pricing 3-up in a 1180 box (369-1551); FAQ two-column (heading 410, list 830-1510); footer 1536 (192-1728). Outer rounded page container spans 32-1888."
+  gutter_px: 15
+  section_padding_px: [120, 275]
+  density_profile: "Dense: Studio 9-item grid (y~4500-4900), Cap AI + Storage feature rows, pricing feature lists, FAQ (10 rows). Airy: hero, final CTA, each section opener (pill + h2 + sub with ~60px between elements)."
+  rhythm: "Repeating module: pill chip > H2 > serif sub > pastel panel with tab switcher > one-line caption > hairline > feature grid, then ~250px of empty space. Broken once by the Screenshot split layout, by the Try-it banner, and by the OS cards."
+sections:
+  - {order: 1, y: [0, 1595], type: hero, summary: "Nav bar over an inset rounded sky card containing announcement pill, mode switcher, headline, serif sub, two CTAs, Loom switcher line, platform icons and the laptop mockup", composition: "centered-stack-over-product", why_here: "Establishes calm and polish before any detail; the sky card is the only photographic/atmospheric moment"}
+  - {order: 2, y: [1723, 3115], type: feature-tabs, summary: "Instant Mode: pill, H2 'Stop recording. The link is already copied.', serif sub, blue-tinted panel with Record / Stop and paste / Watch tabs, caption, 6 features in 3x2", composition: "centered header, wide panel, 3-col list", why_here: "Primary use case first; the headline is a result not a feature"}
+  - {order: 3, y: [3370, 4890], type: feature-tabs, summary: "Studio Mode in purple: 'Polish it before anyone sees it', panel with Zoom/Camera/Captions/Blur/Background tabs, 9 features in 3x3", composition: "same module, new hue", why_here: "Depth for people who edit; repetition teaches the page grammar"}
+  - {order: 4, y: [5027, 5180], type: final-cta, summary: "Mid-page 'Try it on your next recording' banner card with Download free button", composition: "left text, right button inside white card", why_here: "Conversion checkpoint after about 5000px of features"}
+  - {order: 5, y: [5348, 5985], type: feature-alternating, summary: "Screenshot Mode in green: left text + 4 hairline rows, right mint panel with screenshot", composition: "split-text-visual", why_here: "Layout break to reset reading rhythm; smaller feature so given half width"}
+  - {order: 6, y: [6240, 7575], type: feature-tabs, summary: "Cap AI in orange: 'Every recording, understood', peach double-gradient panel with video player and Summary pane, 6 features", composition: "centered header, wide panel, 3-col list", why_here: "Differentiator vs plain recorders"}
+  - {order: 7, y: [7832, 8835], type: security-compliance, summary: "Storage you own: 'Your recordings. Actually yours.' dotted-grid blue panel with file-to-Cap-Cloud diagram and storage tabs, 4 trust features (open source, SOC 2, HIPAA, no lock-in)", composition: "centered header, diagram panel, 4-col list", why_here: "Answers the open-source/privacy objection with proof"}
+  - {order: 8, y: [9108, 9917], type: download-platforms, summary: "Native on Mac, Windows and Linux: 3 OS cards (detected OS has black button and 'Your device'), Chrome extension card, developer CLI card with mono code", composition: "bento 3 + 2 cards", why_here: "Platform reassurance and second download point"}
+  - {order: 9, y: [10172, 11322], type: feature-card-grid, summary: "Cap for Agents in green: H2, serif sub naming Claude Code / Cursor / Codex, large EMPTY mint panel (content not rendered), 4 features, 'Explore Cap for Agents' ghost button", composition: "centered header, wide panel, 4-col list", why_here: "Forward-looking developer audience hook"}
+  - {order: 10, y: [11565, 12618], type: testimonial-wall, summary: "Loved by builders, trusted by teams: 9 text-only quote cards in 3 columns, Read more button", composition: "masonry 3-col", why_here: "Social proof after features, before price"}
+  - {order: 11, y: [12840, 13943], type: pricing, summary: "Simple, honest pricing: Annual/Monthly toggle, three white cards (Free / Desktop License one-time $58 / Cap Pro $12 per user per month, Best value)", composition: "3 equal cards", why_here: "Price after proof; honest framing supports open-source identity"}
+  - {order: 12, y: [14170, 15057], type: faq, summary: "Questions? We've got answers: heading left, 10 collapsed accordion rows right", composition: "split 2-col", why_here: "Objection handling before the final ask"}
+  - {order: 13, y: [15177, 15446], type: other:migration-banner, summary: "Bring your whole Loom library with you: white card, Import from Loom button, 20% off code chip MIGRATE20", composition: "left text, right CTA cluster", why_here: "Competitor-switching offer, targeted"}
+  - {order: 14, y: [15610, 16085], type: final-cta, summary: "Ready to upgrade how you communicate? 80px two-line headline, serif sub, Upgrade to Cap Pro (blue) + Download for free", composition: "centered-stack", why_here: "Largest type on the page closes the container"}
+  - {order: 15, y: [16100, 16851], type: footer, summary: "Full-bleed #efefef footer: logo + blurb + socials, 5 link columns, compliance seals, legal links, giant faint blue arch watermark", composition: "multi-column", why_here: "Return to neutral; the watermark echoes the ring logo"}
+visual_assets:
+  - {type: sky-clouds, where: "hero card background", purpose: "Mood: lightness, calm, 'cloud' recording; sets premium atmosphere", essential: true, creation_hypothesis: "Rendered or AI-generated soft 3D cloud layers with a sunlight gradient", implementation_candidates: ["static WebP background", "layered PNG clouds with slow parallax", "CSS gradient + 3 cloud sprites"], confidence: STRONG}
+  - {type: device-mockup, where: "hero laptop, x 400-1520, y 780-1513", purpose: "Show product in context from the fold", essential: true, creation_hypothesis: "Flat-lit MacBook-style frame illustration with a live UI composite", implementation_candidates: ["PNG/WebP frame with HTML overlay", "SVG frame + video"], confidence: STRONG}
+  - {type: painterly-illustration, where: "wallpapers inside hero laptop and all mode-panel mockups (SF, Brooklyn bridge, Rome)", purpose: "Gives every product screenshot a warm, illustrated backdrop; differentiates from grey SaaS screenshots", essential: true, creation_hypothesis: "AI-generated stylised city paintings", implementation_candidates: ["optimised JPG backdrops behind the HTML mock"], confidence: STRONG}
+  - {type: product-ui-html, where: "Ledgerly invoice mock repeated in panels 2, 3, 5, 6, 7", purpose: "One consistent fake app to show recording, editing, AI summary", essential: true, creation_hypothesis: "Designed mock UI, possibly HTML or exported image reused in each panel", implementation_candidates: ["HTML/CSS component", "static PNG"], confidence: WEAK}
+  - {type: icon-set-flat, where: "32px tinted rounded chips in every feature cell", purpose: "Scan anchor per feature, coloured by section accent", essential: false, creation_hypothesis: "Line icons (lucide-like) on tinted square", implementation_candidates: ["inline SVG icon set"], confidence: STRONG}
+  - {type: grid-paper-texture, where: "Storage panel dotted grid", purpose: "Diagram canvas feel", essential: false, creation_hypothesis: "CSS radial-gradient dots", implementation_candidates: ["CSS background"], confidence: STRONG}
+  - {type: light-effects, where: "footer arch watermark", purpose: "Brand echo of the ring logo", essential: false, creation_hypothesis: "Blurred concentric ring graphic", implementation_candidates: ["SVG + blur"], confidence: STRONG}
+  - {type: avatars, where: "testimonial cards, 36px circles", purpose: "Social proof authenticity (X/Twitter quotes)", essential: false, creation_hypothesis: "Real profile images", implementation_candidates: ["img"], confidence: STRONG}
+surfaces:
+  radii_px: [8, 10, 16, 24, 28, 32, 999]   # icon chips ~8, buttons ~10-12, testimonial cards ~16-20, pricing/panels 24-32, pills fully round (estimates +-4)
+  shadows: "Panels carry a large soft low-opacity drop shadow (~40px blur, offset down) beneath the tab pill and panel; tab pills have a tiny shadow; cards are mostly flat with hairline border"
+  borders: "1px hairline in light grey-blue on white cards, inputs and secondary buttons; hairline dividers between feature rows and FAQ rows"
+  glass: "none observed; the tab-switcher pill is opaque white"
+  textures: "Subtle noise/grain on the #f1f5f8 container may exist (slight mottling in tiles, WEAK); dot grid in Storage panel"
+motion:
+  observed: false
+  inferred:
+    - {pattern: "Tabs switch panel content (Record / Stop and paste / Watch etc.)", evidence: "Segmented pill with one selected state under every mockup", confidence: STRONG}
+    - {pattern: "Hero mode-switcher plus 'Click me' bubble drives an interactive demo", evidence: "Pill and bubble with cursor glyph above headline", confidence: STRONG}
+    - {pattern: "Typing / generation animation in the Summary pane", evidence: "Pane shows 'Writing' dot with empty Title and Summary fields", confidence: STRONG}
+    - {pattern: "Agents panel hosts an animation or terminal that had not rendered", evidence: "485px tall blank mint panel with no content", confidence: STRONG}
+    - {pattern: "Cloud parallax or slow drift", evidence: "layered cloud sprites and light shaft", confidence: WEAK}
+    - {pattern: "Accordion open/close", evidence: "Plus icons on all 10 FAQ rows", confidence: STRONG}
+capture_artifacts:
+  - "Agents section panel (y 10490-10977, x 400-1520) is empty: lazy or scroll-triggered content did not render"
+  - "Summary pane in Cap AI shows blank Title/Summary with 'Writing' badge: mid-animation state"
+  - "Footer link column 'Tools' is clipped ('MOV to MP4' half hidden at y~16280): likely a height-clamped or animating list"
+  - "Chat widget (black circle, 56px) appears once at x 1872, y 1032: fixed element captured at first viewport only"
+  - "Nav does not repeat on tiles: not sticky in this capture (or absolute)"
+copy:
+  headline_formula: "Result or identity statement in plain words, 4-8 words, sentence case: 'Stop recording. The link is already copied.' / 'Polish it before anyone sees it' / 'Your recordings. Actually yours.' Short sentence pairs with a full stop twist."
+  voice: "Plain, confident, slightly wry; developer-friendly honesty ('Simple, honest pricing', 'a human answers')."
+  cta_language: ["Download free for Linux", "See how Cap works", "Download free", "Get Started", "Upgrade to Cap Pro", "Import from Loom", "Read more testimonials", "Explore Cap for Agents"]
+  proof_devices: ["GitHub star count in nav (25.8k)", "100,000+ teams and creators", "9 real-looking X quotes with handles", "SOC 2 Type II / ISO 27001 / HIPAA seals", "Open source claim"]
+  narrative_arc: "Promise > three product modes (instant, studio, screenshot) > AI > ownership/compliance > platforms > agents > social proof > pricing > FAQ > migration offer > final ask"
+signature_moves:
+  - "Hero line 2 swaps to a serif italic under a sans line"
+  - "Cloud-sky card hero with laptop rising out of it"
+  - "Each product mode gets its own pastel hue, pill, panel tint and emphasised phrases"
+  - "Same fake 'Ledgerly invoice' app shown against different painterly cities"
+  - "Floating segmented tab pill under every panel"
+  - "Serif for reading copy against sans for headings"
+  - "Final CTA headline set bigger (80px) than hero (62px)"
+expensive_because:
+  - "Restraint: one column, no dark sections, no stock icons, generous 120-275px gaps"
+  - "Warm painterly wallpapers lift every screenshot above grey-on-grey SaaS UI"
+  - "Soft, large-radius pastel panels with long, faint shadows read as one coherent material"
+  - "Two-typeface pairing (tight sans + book serif) feels editorial"
+removable_without_harm:
+  - "Chat widget"
+  - "Try-it banner at y 5027 (duplicates hero + final CTAs)"
+  - "Half of the 9-item Studio grid and 6-item AI grid (many near-duplicates)"
+  - "Compliance seals duplicated in Storage row, pricing, FAQ and footer"
+  - "Empty Agents panel until content is ready"
+essential_to_identity:
+  - "Sky hero card with the serif-italic second line"
+  - "Pastel mode panels + tab pills"
+  - "Serif reading copy"
+  - "Ring logo and its footer arch echo"
+weaknesses:
+  - "Page is 16851px, far too long: at least 3 consecutive sections share an identical grammar, so scanning fatigues"
+  - "Feature grids are 12-15px grey body text under 32px icon chips: low contrast, no hierarchy within a cell"
+  - "Primary CTA is pale blue with grey-ish text: weaker than the dark Download in the nav; hierarchy between buttons is muddy"
+  - "Agents panel is empty in capture; if it ever loads slowly it leaves a 485px hole"
+  - "Testimonials are text-only quotes without logos or numbers; no visual weight"
+  - "Pricing cards are equal weight; the recommended Pro card is only marked by a tinted button"
+  - "All colour hues are pastel and similar in value, so mode colour differentiation is subtle and decorative"
+reusable_principles:
+  - "Give each major product mode a single pastel hue and apply it to pill, emphasis phrases, icon chips and panel tint"
+  - "Set section openers as pill > H2 > serif sub with accent emphasis, then a rounded tinted panel"
+  - "Put a segmented tab pill under a demo panel to imply interaction without extra copy"
+  - "Break a repeating centred module with one split layout and one banner card to reset rhythm"
+  - "Use a serif for explanatory copy to add warmth against a tight display sans"
+  - "Make the final CTA headline the largest type on the page"
+  - "Show the product above the fold edge so the fold sits inside the visual"
+  - "Use one fake app scene repeatedly, changing only the backdrop, so the visual language stays consistent"
+reference_specific:
+  - "Ring/cap logo echo in the footer arch"
+  - "Open-source claim and GitHub star count in nav"
+  - "Loom migration offer"
+  - "Painted city wallpapers (SF, NYC, Rome)"
+implementation_complexity: high
+observation_ids: ["OBS-004-001", "OBS-004-002", "OBS-004-003", "OBS-004-004", "OBS-004-005", "OBS-004-006", "OBS-004-007", "OBS-004-008", "OBS-004-009", "OBS-004-010", "OBS-004-011", "OBS-004-012", "OBS-004-013", "OBS-004-014", "OBS-004-015", "OBS-004-016", "OBS-004-017", "OBS-004-018", "OBS-004-019", "OBS-004-020", "OBS-004-021", "OBS-004-022", "OBS-004-023", "OBS-004-024", "OBS-004-025", "OBS-004-026", "OBS-004-027", "OBS-004-028", "OBS-004-029", "OBS-004-030", "OBS-004-031", "OBS-004-032", "OBS-004-033", "OBS-004-034", "OBS-004-035", "OBS-004-036", "OBS-004-037", "OBS-004-038", "OBS-004-039", "OBS-004-040"]
+limitations:
+  - "Motion, hover and tab behaviour not provable from a still"
+  - "Font families, framework and animation library UNKNOWN"
+  - "Grey text colours estimated visually; antialiased thin text samples read lighter than true CSS colour"
+  - "Radii estimated from corner curves (+-4 px)"
+  - "Agents panel content not captured"

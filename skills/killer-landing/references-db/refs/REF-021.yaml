@@ -1,0 +1,101 @@
+id: REF-021
+identity:
+  site: "UIXSHUVO (nav wordmark) / SkyWings (body copy) travel concept"
+  site_confidence: STRONG (two names visible; wordmark reads UIXSHUVO, copy says SkyWings)
+  url: null
+  category: travel
+  source_type: design-concept
+  files: {original: "descarga (1).png", tiles_dir: "research/tiles/REF-021", overview: "research/overviews/REF-021_overview.jpg", crops: ["research/crops/REF-021/REF-021_hero.png", "research/crops/REF-021/REF-021_notch_know_more.png", "research/crops/REF-021/REF-021_steps_cards.png", "research/crops/REF-021/REF-021_promo.png"]}
+  viewport: {width_css: 888, confidence: WEAK (white page width on a phone-viewer style screenshot; 1440 values x1.62)}
+  page_height_px: 2048
+aesthetic:
+  primary: [atmospheric-sky, clean-light-saas]
+  secondary: [cinematic-photographic]
+  mode: light
+  one_line: "A travel landing page where a photographic airliner breaks the hero panel and the page edge over a pale cloud sky, with one UI blue and black heavy type."
+hero:
+  composition: inset-card-hero
+  alignment: left
+  dominant_focal_point: "Airliner cut-out crossing the right edge of the sky panel"
+  eye_path: ["Plane (large diagonal, upper right)", "3-line black headline (left column)", "Blue Book A Trip Now pill"]
+  headline: {text: "Experience The Magic Of Flight!", lines: 3, cap_height_px: 31, font_size_est_px: 44, line_height_est: 1.1, max_width_px: 278, confidence: "VERIFIED cap/width; font STRONG; ~72 px @1440 (WEAK)"}
+  subheadline: {text: "none (8 px uppercase eyebrow ELEVATE YOUR TRAVEL JOURNEY above the headline)", font_size_est_px: 8, max_width_px: 150}
+  ctas: [{label: "Book A Trip Now", role: primary, style: "blue pill #368cf7, white text", height_px: 36, radius: "full"}, {label: "play button", role: secondary, style: "white circle with blue play icon", height_px: 36, radius: "full"}, {label: "Book Trip (nav)", role: primary, style: "black pill", height_px: 30, radius: "full"}]
+  nav: {style: transparent-over-hero, height_px: 30, items: 4, cta_in_nav: "Book Trip black pill", logo: "UIXSHUVO ring glyph + wordmark"}
+  fold: "Hero panel y155-600 with 'Know More' tab carved into its bottom right; partner row follows at y652."
+typography:
+  display: {classification: geometric-sans, character: "heavy, round, tight leading; ALL CAPS variant in the promo block", weight_est: "700", tracking: normal, case: "Title Case in hero; ALL CAPS in promo"}
+  body: {classification: geometric-sans, size_est_px: 8, line_height_est: 1.45, color: "grey"}
+  accents: ["uppercase 8 px eyebrow", "ALL CAPS heavy promo headline with tiny interleaved copy"]
+  scale_observed_px: [44, 31, 26, 22, 14, 8]
+  candidate_fonts: []
+  confidence: "STRONG sizes; UNKNOWN family"
+color:
+  background: ["#ffffff page", "#e5e9f1 lavender frame", "#808080 viewer letterbox (not design)", "sky panel #d5e6f2 to #b0d3df"]
+  text: ["#1a1a1a headline", "grey body"]
+  accents: ["#368cf7 hero CTA", "#2a85fd step card and rating pills", "#1f1f1f Book Trip"]
+  gradients: ["none in UI; the sky photo carries the gradient"]
+  distribution: "Photographs carry colour (sky, sea, beach); UI uses one blue; blue-hue pixels are 5 percent of the hero panel (S12-21 sky) and 9.7 percent of the page."
+  confidence: VERIFIED (sampled)
+layout:
+  container_px: 888
+  content_width_px: 740
+  grid: "page x132-1020 with content x206-946 (740); hero panel x151-1020 (bleeds right); 3-column card rows"
+  gutter_px: 24
+  section_padding_px: [51, 85]
+  density_profile: "Dense hero and promo block; airy partner row and heading blocks"
+  rhythm: "hero 445 tall, then 51/85/77/84 px gaps between rows"
+sections:
+  - {order: 1, y: [106, 601], type: hero, summary: "Nav, sky panel with airliner, headline, CTAs, stepper, Know More tab", composition: "left text, right photo cut-out", why_here: "Emotional promise via photography"}
+  - {order: 2, y: [652, 677], type: logo-wall, summary: "Follow pill and four greyed partner logos", composition: "left and right groups", why_here: "Borrowed credibility"}
+  - {order: 3, y: [762, 1026], type: gallery, summary: "Popular Destination with arrows and three photo cards", composition: "3-card row", why_here: "Shows offer"}
+  - {order: 4, y: [1103, 1484], type: how-it-works-steps, summary: "Journey To The Skies Made Simple; three steps, centre blue card raised", composition: "card trio", why_here: "Explain booking"}
+  - {order: 5, y: [1568, 1952], type: final-cta, summary: "Beach photo, ALL CAPS UNLEASH WANDERLUST headline, 20 percent off, Book A Flight Now", composition: "photo left, type right", why_here: "Offer plus closing CTA"}
+visual_assets:
+  - {type: photography, where: "hero sky and airliner cut-out; destination cards; promo portrait", purpose: "Emotional proof in place of product UI", essential: true, creation_hypothesis: "Stock photography, airliner masked and overlapped on the panel", implementation_candidates: ["WebP/AVIF art-directed crops", "cut-out PNG with CSS overflow past the card"], confidence: STRONG}
+  - {type: avatars, where: "Know More tab thumbnails", purpose: "Preview of destinations", essential: false, creation_hypothesis: "circular photo crops", implementation_candidates: ["CSS border-radius 50 percent images"], confidence: STRONG}
+surfaces: {radii_px: [20, 28, 999], shadows: "almost none; separation by value (#f7f7fb on white)", borders: "none visible", glass: "none", textures: "cloud-textured pill under Book A Flight Now"}
+motion:
+  observed: false
+  inferred:
+    - {pattern: "hero slider or steps indicator", evidence: "1-2-3 circle stepper beside the headline", confidence: WEAK}
+    - {pattern: "destination carousel", evidence: "prev/next arrows with one active (dark)", confidence: WEAK}
+capture_artifacts: ["grey #808080 letterbox from the viewer", "lavender frame and page cut at y2010 with no footer", "heavy JPEG softening: copy under 10 px blurred"]
+copy:
+  headline_formula: "Experience The Magic Of [noun]!"
+  voice: "brochure enthusiasm, exclamation marks"
+  cta_language: ["Book A Trip Now", "Know More", "Book A Flight Now", "Learn More"]
+  proof_devices: ["4.7 rating pills", "20 percent off offer", "partner logo row"]
+  narrative_arc: "Dream > partners > destinations > how to book > offer"
+signature_moves:
+  - "Airliner photo breaks the hero panel and the page edge"
+  - "Know More tab with concave corners carved into the photo"
+  - "Raised blue centre card in the steps row"
+expensive_because:
+  - "real photography with a desaturated sky and 12.9:1 headline"
+  - "asymmetric bleed (right inset 0 against left 19)"
+removable_without_harm:
+  - "left 1-2-3 stepper in a still"
+  - "Follow social pill"
+  - "second ALL CAPS type voice"
+essential_to_identity:
+  - "plane cut-out crossing the panel edge"
+  - "one blue against photographic blues"
+weaknesses:
+  - "Brand mismatch: UIXSHUVO wordmark vs SkyWings copy"
+  - "Placeholder repetition (three cards titled Forest Wild Life), stock beach photo"
+  - "Tiny 8 px copy; responsive behaviour of the plane crop unknown"
+reusable_principles:
+  - "Let one photographic subject break the frame to create depth without effects"
+  - "Dark ink on a desaturated sky keeps the headline at 12.9:1"
+  - "Attach the secondary CTA to the image via a carved tab instead of a floating chip"
+  - "Show selection as height: centre step card taller than flanks"
+reference_specific:
+  - "airliner subject and travel copy"
+implementation_complexity: medium
+observation_ids: [OBS-021-001, OBS-021-002, OBS-021-003, OBS-021-004, OBS-021-005, OBS-021-006, OBS-021-007, OBS-021-008, OBS-021-009, OBS-021-010, OBS-021-011, OBS-021-012, OBS-021-013, OBS-021-014, OBS-021-015, OBS-021-016]
+limitations:
+  - "Design concept: page cut at y2010, no footer, no mobile layout, no states"
+  - "Grey letterbox is a viewer artifact"
+  - "INVENTORY CORRECTION: nav wordmark reads UIXSHUVO while body copy says SkyWings; brand of the product is ambiguous"
+  - "Source image licences unknown"
