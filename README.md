@@ -104,7 +104,7 @@ pip install websockets pillow
 
 ## Use
 
-Ask for what you want; the skills trigger on their own. You can also call one by name, e.g. `/killer-landing`.
+Ask for what you want; the skills trigger on their own. You can also call one by name: `/killer-landing`. Installed as a plugin, the name is prefixed: `/killer-landing:killer-landing`.
 
 | You want to… | Use |
 |---|---|
